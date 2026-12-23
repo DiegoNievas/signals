@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-23T09:06:25Z",
+ "updated_at": "2026-12-23T10:04:12Z",
  "errors": {
-  "fuel": "RuntimeError: MBIE's site refuses automated requests (HTTP 403 from its bot protection)"
+  "fuel": "RuntimeError: the site's bot protection refuses automated reads, directly (HTTP 403) and through the relay (a bot-protection challenge)"
  },
  "counts": {
-  "normal": 8,
+  "normal": 9,
   "watch": 2,
   "act": 0,
   "stale": 1

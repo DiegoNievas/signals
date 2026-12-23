@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:06:25Z",
+ "generated_at": "2026-12-23T10:04:12Z",
  "layers": [
   {
    "id": "global",
@@ -22,20 +22,20 @@
    "id": "global-grids",
    "layer": "global",
    "area": "Power grids overseas",
-   "source_name": "Utility Dive, on NERC's 2026-2027 Winter Reliability Assessment",
-   "source_url": "https://utilitydive.com/news/el-nino-challenge-grid-operators-winter-nerc/875156",
+   "source_name": "NERC 2026–2027 Winter Reliability Assessment (Figure 1)",
+   "source_url": "https://www.nerc.com/globalassets/programs/rapa/ra/2026-2027_wra.pdf",
    "threshold": "Watch if the latest NERC seasonal assessment rates any North American area at high risk of supply shortfall. Elevated risk alone stays normal.",
    "reach": "No direct path. New Zealand's grid isn't connected to any other country's grid. Effects would come indirectly, through prices or supply chains.",
    "level": "normal",
-   "what": "NERC's 2026-2027 Winter Reliability Assessment found no area at high risk of supply shortfall. It rated New England, SERC-East, parts of SPP and MISO, and Québec and the Maritimes at elevated risk during extreme cold.",
-   "as_of": "2026-11-18",
+   "what": "NERC's 2026–2027 Winter Reliability Assessment rates no area at high risk of supply shortfall. It rates Québec, the Maritimes, New England, SERC-East and parts of SPP and MISO at elevated risk.",
+   "as_of": "2026-11",
    "glance": {
     "big": "0",
     "label": "North American areas at high risk this winter",
     "viz": null
    },
    "details": {},
-   "last_ok": "2026-12-23T00:00:00Z",
+   "last_ok": "2026-12-23T10:00:00Z",
    "error": null,
    "not_meaning": "It doesn't mean no blackouts overseas: local outages happen every season."
   },
@@ -92,7 +92,7 @@
     "mom_pct": -1.3,
     "yoy_pct": 5.4
    },
-   "last_ok": "2026-12-23T09:06:25Z",
+   "last_ok": "2026-12-23T10:04:12Z",
    "error": null,
    "not_meaning": "It doesn't mean prices here are falling: local costs also drive supermarket prices."
   },
@@ -148,7 +148,7 @@
     "value": 119.0,
     "p90_10y": 167.7
    },
-   "last_ok": "2026-12-23T09:06:25Z",
+   "last_ok": "2026-12-23T10:04:12Z",
    "error": null,
    "not_meaning": "It doesn't mean the world is calm. It means news coverage of conflict and threats is within its usual range."
   },
@@ -162,7 +162,7 @@
    "reach": "Direct for New Zealanders overseas or planning to travel. \"Do not travel\" advice affects travel insurance and how much help MFAT can give there.",
    "in_review_until": "2027-01-06",
    "level": "normal",
-   "what": "MFAT advises New Zealanders not to travel to 23 destinations; the next readings will show any destination raised to Do not travel.",
+   "what": "MFAT advises New Zealanders not to travel to 23 destinations; none raised to Do not travel in the last 7 days.",
    "as_of": "2026-12-22",
    "glance": {
     "big": "23",
@@ -694,9 +694,207 @@
      }
     ]
    },
-   "last_ok": "2026-12-23T09:06:25Z",
+   "last_ok": "2026-12-23T10:04:12Z",
    "error": null,
    "not_meaning": "It doesn't mean everywhere is safe. Many destinations already carry \"Do not travel\" advice; this light changes only when one is added."
+  },
+  {
+   "id": "outbreaks",
+   "layer": "global",
+   "area": "Disease outbreaks",
+   "source_name": "WHO Disease Outbreak News",
+   "source_url": "https://www.who.int/emergencies/disease-outbreak-news",
+   "threshold": "Watch if a WHO Disease Outbreak News report published in the last 30 days assesses the global risk as high or very high.",
+   "reach": "Outbreaks reach New Zealand mainly through travel. Health New Zealand and the Ministry of Health lead the response here.",
+   "in_review_until": "2027-01-06",
+   "level": "normal",
+   "what": "WHO published 10 Disease Outbreak News reports in the last 30 days. The highest global risk WHO stated in them is moderate.",
+   "as_of": "2026-12-20",
+   "glance": {
+    "big": "Moderate",
+    "label": "highest global risk WHO stated in the last 30 days (watch at high)",
+    "viz": {
+     "type": "bars",
+     "bad": "none",
+     "items": [
+      {
+       "label": "Very high",
+       "value": 0,
+       "mark": null,
+       "max": 5,
+       "text": "0"
+      },
+      {
+       "label": "High",
+       "value": 0,
+       "mark": null,
+       "max": 5,
+       "text": "0"
+      },
+      {
+       "label": "Moderate",
+       "value": 2,
+       "mark": null,
+       "max": 5,
+       "text": "2"
+      },
+      {
+       "label": "Low",
+       "value": 3,
+       "mark": null,
+       "max": 5,
+       "text": "3"
+      },
+      {
+       "label": "Not stated",
+       "value": 5,
+       "mark": null,
+       "max": 5,
+       "text": "5"
+      }
+     ]
+    },
+    "list": [
+     {
+      "title": "Middle East respiratory syndrome (MERS) - China (2026-12-20)",
+      "text": "WHO last assessed the global risk of MERS-CoV as moderate, as of 29 January 2026.",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+     },
+     {
+      "title": "Nipah virus infection-India (2026-12-19)",
+      "text": "Based on current evidence, characterized by rare outbreaks, limited human-to-human transmission, no sustained global spread, and improving response capacity, the overall global public health risk posed by NiV is assessed as Low.",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634"
+     },
+     {
+      "title": "Mpox clade Ia-Germany (2026-12-18)",
+      "text": "The risk at regional and global levels is assessed as low.",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633"
+     },
+     {
+      "title": "Yellow fever - WHO African Region (2026-12-18)",
+      "text": "In its rapid risk assessment conducted on 27 October 2026, WHO assessed the overall public health risk as moderate at the regional level and low at the global level.",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637"
+     },
+     {
+      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (2026-12-18)",
+      "text": "The risk in the Democratic Republic of the Congo, the only State Party with currently documented community transmission, remains very high , reflecting the intensity and geographic expansion of the outbreak, ongoing undetected transmission, community deaths, health-care transmission, insecurity, laboratory constraints, gaps in community engagement and funding, and the continued potential for national spread.",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+     },
+     {
+      "title": "WHO’s Global Public Health Intelligence Activities – 2025 (2026-12-15)",
+      "text": null,
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635"
+     },
+     {
+      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (2026-12-04)",
+      "text": "The risk in the Democratic Republic of the Congo, the only State Party with currently documented community transmission, remains very high , reflecting the intensity and geographic expansion of the outbreak, ongoing undetected transmission, community deaths, health-care transmission, insecurity, laboratory constraints, gaps in community engagement and funding, and the continued potential for national spread.",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+     },
+     {
+      "title": "Arboviral diseases (chikungunya, dengue, Zika) - Global (2026-12-03)",
+      "text": "The global public health risk associated with dengue, chikungunya, and Zika viruses is currently assessed as moderate.",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
+     },
+     {
+      "title": "Influenza A(H5N1) - United States of America (2026-11-24)",
+      "text": null,
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629"
+     },
+     {
+      "title": "Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic (2026-11-23)",
+      "text": null,
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628"
+     }
+    ],
+    "list_title": "Reports, with WHO’s own risk wording"
+   },
+   "details": {
+    "reports": [
+     {
+      "id": "2026-DON638",
+      "title": "Middle East respiratory syndrome (MERS) - China",
+      "date": "2026-12-20",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+      "global_risk": "moderate",
+      "quote": "WHO last assessed the global risk of MERS-CoV as moderate, as of 29 January 2026."
+     },
+     {
+      "id": "2026-DON634",
+      "title": "Nipah virus infection-India",
+      "date": "2026-12-19",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+      "global_risk": "low",
+      "quote": "Based on current evidence, characterized by rare outbreaks, limited human-to-human transmission, no sustained global spread, and improving response capacity, the overall global public health risk posed by NiV is assessed as Low."
+     },
+     {
+      "id": "2026-DON633",
+      "title": "Mpox clade Ia-Germany",
+      "date": "2026-12-18",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+      "global_risk": "low",
+      "quote": "The risk at regional and global levels is assessed as low."
+     },
+     {
+      "id": "2026-DON637",
+      "title": "Yellow fever - WHO African Region",
+      "date": "2026-12-18",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
+      "global_risk": "low",
+      "quote": "In its rapid risk assessment conducted on 27 October 2026, WHO assessed the overall public health risk as moderate at the regional level and low at the global level."
+     },
+     {
+      "id": "2026-DON636",
+      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+      "date": "2026-12-18",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+      "global_risk": null,
+      "quote": "The risk in the Democratic Republic of the Congo, the only State Party with currently documented community transmission, remains very high , reflecting the intensity and geographic expansion of the outbreak, ongoing undetected transmission, community deaths, health-care transmission, insecurity, laboratory constraints, gaps in community engagement and funding, and the continued potential for national spread."
+     },
+     {
+      "id": "2026-DON635",
+      "title": "WHO’s Global Public Health Intelligence Activities – 2025",
+      "date": "2026-12-15",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
+      "global_risk": null,
+      "quote": null
+     },
+     {
+      "id": "2026-DON632",
+      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+      "date": "2026-12-04",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+      "global_risk": null,
+      "quote": "The risk in the Democratic Republic of the Congo, the only State Party with currently documented community transmission, remains very high , reflecting the intensity and geographic expansion of the outbreak, ongoing undetected transmission, community deaths, health-care transmission, insecurity, laboratory constraints, gaps in community engagement and funding, and the continued potential for national spread."
+     },
+     {
+      "id": "2026-DON631",
+      "title": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
+      "date": "2026-12-03",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+      "global_risk": "moderate",
+      "quote": "The global public health risk associated with dengue, chikungunya, and Zika viruses is currently assessed as moderate."
+     },
+     {
+      "id": "2026-DON629",
+      "title": "Influenza A(H5N1) - United States of America",
+      "date": "2026-11-24",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629",
+      "global_risk": null,
+      "quote": null
+     },
+     {
+      "id": "2026-DON628",
+      "title": "Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic",
+      "date": "2026-11-23",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628",
+      "global_risk": null,
+      "quote": null
+     }
+    ]
+   },
+   "last_ok": "2026-12-23T10:04:12Z",
+   "error": null,
+   "not_meaning": "It doesn't mean there are no outbreaks: WHO reports several each month, and some are serious where they happen."
   },
   {
    "id": "space-weather",
@@ -708,7 +906,7 @@
    "reach": "Direct but rare. Strong geomagnetic storms can affect power grids, GPS and radio everywhere, including New Zealand.",
    "level": "normal",
    "what": "Now: geomagnetic G0, solar radiation S0, radio blackout R0. Highest geomagnetic level forecast for the next three days: G1.",
-   "as_of": "2026-12-23T09:05:00Z",
+   "as_of": "2026-12-23T10:01:00Z",
    "glance": {
     "big": "G0",
     "label": "geomagnetic now; G1 forecast",
@@ -746,7 +944,7 @@
     "R": 0,
     "G_forecast_max": 1
    },
-   "last_ok": "2026-12-23T09:06:25Z",
+   "last_ok": "2026-12-23T10:04:12Z",
    "error": null,
    "not_meaning": "Minor storms (G1 and G2) are common and bring auroras, not disruption."
   },
@@ -756,62 +954,65 @@
    "area": "Shipping chokepoints",
    "source_name": "IMF PortWatch",
    "source_url": "https://portwatch.imf.org/",
-   "threshold": "Watch if ship transits through the Suez Canal, Bab el-Mandeb, Strait of Hormuz, Malacca Strait or Taiwan Strait over the last 7 days of data fall below 60% of that chokepoint's average over the year before.",
+   "threshold": "Watch if ship transits through the Suez Canal, Bab el-Mandeb, Strait of Hormuz, Malacca Strait or Taiwan Strait over the last 7 days of data fall below 60% of that chokepoint's daily average for January to October 2023, a fixed baseline.",
    "reach": "Most of New Zealand's fuel and many imported goods arrive by sea. A blocked chokepoint means longer voyages, higher freight costs and delays weeks later.",
    "level": "watch",
-   "what": "Traffic is well below usual at Strait of Hormuz. Suez Canal: 104% of its usual traffic; Bab el-Mandeb: 88% of its usual traffic; Strait of Hormuz: 20% of its usual traffic; Malacca Strait: 95% of its usual traffic; Taiwan Strait: 88% of its usual traffic (last 7 days of data against the year before).",
+   "what": "Traffic is well below its 2023 level at Suez Canal, Bab el-Mandeb, Strait of Hormuz. Suez Canal: 58% of its 2023 level; Bab el-Mandeb: 38% of its 2023 level; Strait of Hormuz: 4% of its 2023 level; Malacca Strait: 97% of its 2023 level; Taiwan Strait: 85% of its 2023 level (last 7 days of data against the January to October 2023 average).",
    "as_of": "2026-12-20",
    "glance": {
-    "big": "20%",
-    "label": "Strait of Hormuz: ships passing vs the year before",
+    "big": "4%",
+    "label": "Strait of Hormuz: ships passing vs 2023",
     "viz": {
      "type": "bars",
      "bad": "below",
      "items": [
       {
        "label": "Suez Canal",
-       "value": 104,
+       "value": 58,
        "mark": 60,
        "max": 150,
-       "text": "104%"
+       "text": "58%"
       },
       {
        "label": "Bab el-Mandeb",
-       "value": 88,
+       "value": 38,
        "mark": 60,
        "max": 150,
-       "text": "88%"
+       "text": "38%"
       },
       {
        "label": "Strait of Hormuz",
-       "value": 20,
+       "value": 4,
        "mark": 60,
        "max": 150,
-       "text": "20%"
+       "text": "4%"
       },
       {
        "label": "Malacca Strait",
-       "value": 95,
+       "value": 97,
        "mark": 60,
        "max": 150,
-       "text": "95%"
+       "text": "97%"
       },
       {
        "label": "Taiwan Strait",
-       "value": 88,
+       "value": 85,
        "mark": 60,
        "max": 150,
-       "text": "88%"
+       "text": "85%"
       }
      ]
     }
    },
    "details": {
     "low": [
+     "Suez Canal",
+     "Bab el-Mandeb",
      "Strait of Hormuz"
-    ]
+    ],
+    "baseline": "2023-01-01 to 2023-10-31"
    },
-   "last_ok": "2026-12-23T09:06:25Z",
+   "last_ok": "2026-12-23T10:04:12Z",
    "error": null,
    "not_meaning": "It doesn't mean shortages here. Ships reroute; the usual effect is cost and delay, not empty shelves."
   },
@@ -821,7 +1022,7 @@
    "area": "Fuel stocks",
    "source_name": "MBIE fuel stock and shipping updates",
    "source_url": "https://www.mbie.govt.nz/building-and-energy/energy-and-natural-resources/energy-generation-and-markets/liquid-fuel-market/fuel-supply-disruption-response/fuel-stock-and-shipping-updates",
-   "threshold": "Watch if in-country stock plus ships within New Zealand waters is below the minimum stockholding level for any fuel: 28 days' cover for petrol, 21 for diesel, 24 for jet fuel.",
+   "threshold": "Watch if, in two MBIE updates in a row, in-country stock plus ships within New Zealand waters is below the level of cover the minimum stockholding obligation requires for the same fuel: 28 days for petrol, 21 for diesel, 24 for jet fuel. The obligation itself is a monthly average for each importer, so one snapshot isn't a breach.",
    "reach": "New Zealand imports all of its refined fuel. Stocks on hand are the buffer if shipping is disrupted.",
    "level": "stale",
    "what": "Not read yet.",
@@ -829,8 +1030,8 @@
    "glance": null,
    "details": {},
    "last_ok": null,
-   "error": "RuntimeError: MBIE's site refuses automated requests (HTTP 403 from its bot protection)",
-   "not_meaning": "It doesn't mean fuel is running out. More ships are usually on the way: see the figures for fuel at sea."
+   "error": "RuntimeError: the site's bot protection refuses automated reads, directly (HTTP 403) and through the relay (a bot-protection challenge)",
+   "not_meaning": "It doesn't mean fuel is running out, or that any importer has broken the rules. More ships are usually on the way: see the figures for fuel at sea."
   },
   {
    "id": "internet",
@@ -838,21 +1039,21 @@
    "area": "Internet connectivity",
    "source_name": "IODA (Georgia Tech) and Cloudflare Radar",
    "source_url": "https://ioda.inetintel.cc.gatech.edu/country/NZ",
-   "threshold": "Watch if IODA records a country-level outage event for New Zealand in the last 24 hours, or Cloudflare Radar lists a verified outage for New Zealand in the last 48 hours.",
+   "threshold": "Watch if IODA records a country-level outage event for New Zealand lasting an hour or more in the last 24 hours, or Cloudflare Radar lists a verified outage for New Zealand in the last 48 hours.",
    "reach": "New Zealand reaches the rest of the internet through a handful of undersea cables. Banking, payments and many services depend on them.",
    "level": "normal",
-   "what": "IODA: 0 country-level outage events in the last 24 hours.",
-   "as_of": "2026-12-23T09:06:25Z",
+   "what": "IODA: 0 country-level outage events of an hour or more in the last 24 hours.",
+   "as_of": "2026-12-23T10:04:12Z",
    "glance": {
     "big": "0",
-    "label": "national outages detected, last 24 hours",
+    "label": "national outages of an hour or more, last 24 hours",
     "viz": null
    },
    "details": {
     "events": 0,
     "ioda": []
    },
-   "last_ok": "2026-12-23T09:06:25Z",
+   "last_ok": "2026-12-23T10:04:12Z",
    "error": null,
    "not_meaning": "It doesn't cover outages at a single provider or in one town, which these national measures can miss."
   },
@@ -865,8 +1066,8 @@
    "threshold": "Watch if the cyber incident tracker lists two or more confirmed incidents in New Zealand in the last 7 days, or NCSC NZ has published a new alert in the last 72 hours.",
    "reach": "Direct and fast. Cyber incidents reach New Zealand organisations within hours, wherever the attacker is.",
    "level": "watch",
-   "what": "7 confirmed incidents in New Zealand in the last 7 days on the tracker; NCSC NZ alerts could not be read this time.",
-   "as_of": "2026-12-23T09:06:25Z",
+   "what": "7 confirmed incidents in New Zealand in the last 7 days on the tracker; no new NCSC NZ alert in the last 72 hours.",
+   "as_of": "2026-12-23T10:04:12Z",
    "glance": {
     "big": "7",
     "label": "confirmed NZ incidents in 7 days (watch at 2)",
@@ -910,10 +1111,60 @@
       "url": "https://www.stuff.co.nz/nz-news/361074325/acc-impacted-cyberbreach-hitting-digital-healthcare-service"
      }
     ],
-    "ncsc": [],
-    "ncsc_error": "HTTP Error 403: Forbidden"
+    "ncsc": [
+     {
+      "title": "Vulnerability alerts Threat actors exploiting Microsoft Teams to gain access to SharePoint and OneDrive data 21 December 2026",
+      "url": "https://www.ncsc.govt.nz/alerts/threat-actors-exploiting-microsoft-teams-to-gain-access-to-sharepoint-and-onedrive-data/",
+      "first_seen": null
+     },
+     {
+      "title": "Vulnerability alerts CVE-2026-131524 affecting Cisco Secure Firewall ASA and FTD 17 December 2026",
+      "url": "https://www.ncsc.govt.nz/alerts/cve-2026-131524-affecting-cisco-secure-firewall-asa-and-ftd/",
+      "first_seen": null
+     },
+     {
+      "title": "Vulnerability alerts CVE-2026-105519 affecting Microsoft Internet Information Services (IIS) 11 December 2026",
+      "url": "https://www.ncsc.govt.nz/alerts/cve-2026-105519-affecting-microsoft-internet-information-services-iis/",
+      "first_seen": null
+     },
+     {
+      "title": "Vulnerability alerts CVE-2026-142748 affecting .NET Framework ASP.NET 9 December 2026",
+      "url": "https://www.ncsc.govt.nz/alerts/cve-2026-142748-affecting-net-framework-asp-net/",
+      "first_seen": null
+     },
+     {
+      "title": "Vulnerability alerts CVE-2026-114938 affecting OpenJDK 18 November 2026",
+      "url": "https://www.ncsc.govt.nz/alerts/cve-2026-114938-affecting-openjdk/",
+      "first_seen": null
+     },
+     {
+      "title": "Vulnerability alerts SBOM security assessment: Vulnerabilities affecting third-party components 16 November 2026",
+      "url": "https://www.ncsc.govt.nz/alerts/sbom-security-assessment-vulnerabilities-affecting-third-party-components/",
+      "first_seen": null
+     },
+     {
+      "title": "Vulnerability alerts CVE-2026-123158 affecting OpenSSH on Linux 11 November 2026",
+      "url": "https://www.ncsc.govt.nz/alerts/cve-2026-123158-affecting-openssh/",
+      "first_seen": null
+     },
+     {
+      "title": "Vulnerability alerts CVE-2026-111497 affecting Brotli Decoder 29 October 2026",
+      "url": "https://www.ncsc.govt.nz/alerts/cve-2026-111497-affecting-brotli-decoder/",
+      "first_seen": null
+     },
+     {
+      "title": "Vulnerability alerts UPDATED: CVE-2026-109618 and CVE-2026-109619 affecting PHP 22 October 2026",
+      "url": "https://www.ncsc.govt.nz/alerts/cve-2026-109618-and-cve-2026-109619-affecting-php/",
+      "first_seen": null
+     },
+     {
+      "title": "Vulnerability alerts UPDATED: Multiple vulnerabilities affecting Citrix NetScaler ADC and NetScaler Gateway products 14 October 2026",
+      "url": "https://www.ncsc.govt.nz/alerts/multiple-vulnerabilities-affecting-citrix-netscaler-adc-and-netscaler-gateway-products-2/",
+      "first_seen": null
+     }
+    ]
    },
-   "last_ok": "2026-12-23T09:06:25Z",
+   "last_ok": "2026-12-23T10:04:12Z",
    "error": null,
    "not_meaning": "It doesn't mean you are at risk. Most incidents affect one organisation's data or services; follow any advice from that organisation."
   },
@@ -927,7 +1178,7 @@
    "reach": "This is New Zealand's national grid, run by Transpower.",
    "level": "normal",
    "what": "No low residual, grid emergency or warning notices from Transpower in the last 72 hours.",
-   "as_of": "2026-12-23T09:06:25Z",
+   "as_of": "2026-12-23T10:04:12Z",
    "glance": {
     "big": "0",
     "label": "grid warnings in the last 72 hours; last one 19 Aug",
@@ -1031,7 +1282,7 @@
      "date": "2026-08-19T02:54:42Z"
     }
    },
-   "last_ok": "2026-12-23T09:06:25Z",
+   "last_ok": "2026-12-23T10:04:12Z",
    "error": null,
    "not_meaning": "It doesn't cover local outages from storms or faults, which your lines company reports."
   },
@@ -1045,7 +1296,7 @@
    "reach": "New Zealand's own earthquakes and volcanoes, measured by GeoNet.",
    "level": "normal",
    "what": "No strong earthquakes (MMI 6 or more) in the last 24 hours; no volcano at alert level 3 or higher (White Island level 2, Ruapehu level 1).",
-   "as_of": "2026-12-23T09:06:25Z",
+   "as_of": "2026-12-23T10:04:12Z",
    "glance": {
     "big": "0",
     "label": "strong earthquakes in 24 hours; volcano alert levels:",
@@ -1091,7 +1342,7 @@
      }
     ]
    },
-   "last_ok": "2026-12-23T09:06:25Z",
+   "last_ok": "2026-12-23T10:04:12Z",
    "error": null,
    "not_meaning": "Small felt earthquakes happen most days and don't change this indicator."
   }
