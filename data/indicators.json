@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:30:14Z",
+ "generated_at": "2026-12-23T19:00:32Z",
  "layers": [
   {
    "id": "global",
@@ -92,7 +92,7 @@
     "mom_pct": -1.3,
     "yoy_pct": 5.4
    },
-   "last_ok": "2026-12-23T11:30:14Z",
+   "last_ok": "2026-12-23T19:00:32Z",
    "error": null,
    "not_meaning": "It doesn't mean prices here are falling: local costs also drive supermarket prices."
   },
@@ -148,7 +148,7 @@
     "value": 119.0,
     "p90_10y": 167.7
    },
-   "last_ok": "2026-12-23T11:30:14Z",
+   "last_ok": "2026-12-23T19:00:32Z",
    "error": null,
    "not_meaning": "It doesn't mean the world is calm. It means news coverage of conflict and threats is within its usual range."
   },
@@ -694,7 +694,7 @@
      }
     ]
    },
-   "last_ok": "2026-12-23T11:30:14Z",
+   "last_ok": "2026-12-23T19:00:32Z",
    "error": null,
    "not_meaning": "It doesn't mean everywhere is safe. Many destinations already carry \"Do not travel\" advice; this light changes only when one is added."
   },
@@ -708,7 +708,7 @@
    "reach": "Outbreaks reach New Zealand mainly through travel. Health New Zealand and the Ministry of Health lead the response here.",
    "in_review_until": "2027-01-06",
    "level": "normal",
-   "what": "WHO published 10 Disease Outbreak News reports in the last 30 days. The highest global risk WHO stated in them is moderate.",
+   "what": "WHO published 9 Disease Outbreak News reports in the last 30 days. The highest global risk WHO stated in them is moderate.",
    "as_of": "2026-12-20",
    "glance": {
     "big": "Moderate",
@@ -721,36 +721,36 @@
        "label": "Very high",
        "value": 0,
        "mark": null,
-       "max": 5,
+       "max": 4,
        "text": "0"
       },
       {
        "label": "High",
        "value": 0,
        "mark": null,
-       "max": 5,
+       "max": 4,
        "text": "0"
       },
       {
        "label": "Moderate",
        "value": 2,
        "mark": null,
-       "max": 5,
+       "max": 4,
        "text": "2"
       },
       {
        "label": "Low",
        "value": 3,
        "mark": null,
-       "max": 5,
+       "max": 4,
        "text": "3"
       },
       {
        "label": "Not stated",
-       "value": 5,
+       "value": 4,
        "mark": null,
-       "max": 5,
-       "text": "5"
+       "max": 4,
+       "text": "4"
       }
      ]
     },
@@ -799,11 +799,6 @@
       "title": "Influenza A(H5N1) - United States of America (2026-11-24)",
       "text": null,
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629"
-     },
-     {
-      "title": "Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic (2026-11-23)",
-      "text": null,
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628"
      }
     ],
     "list_title": "Reports, with WHO’s own risk wording"
@@ -881,18 +876,10 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629",
       "global_risk": null,
       "quote": null
-     },
-     {
-      "id": "2026-DON628",
-      "title": "Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic",
-      "date": "2026-11-23",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628",
-      "global_risk": null,
-      "quote": null
      }
     ]
    },
-   "last_ok": "2026-12-23T11:30:14Z",
+   "last_ok": "2026-12-23T19:00:32Z",
    "error": null,
    "not_meaning": "It doesn't mean there are no outbreaks: WHO reports several each month, and some are serious where they happen."
   },
@@ -905,10 +892,10 @@
    "threshold": "Watch if any current NOAA scale (geomagnetic, solar radiation or radio blackout) is at level 3 or higher, or a geomagnetic storm of G4 or higher is forecast for the next three days.",
    "reach": "Direct but rare. Strong geomagnetic storms can affect power grids, GPS and radio everywhere, including New Zealand.",
    "level": "normal",
-   "what": "Now: geomagnetic G0, solar radiation S0, radio blackout R0. Highest geomagnetic level forecast for the next three days: G1.",
-   "as_of": "2026-12-23T11:28:00Z",
+   "what": "Now: geomagnetic G1, solar radiation S0, radio blackout R0. Highest geomagnetic level forecast for the next three days: G1.",
+   "as_of": "2026-12-23T18:58:00Z",
    "glance": {
-    "big": "G0",
+    "big": "G1",
     "label": "geomagnetic now; G1 forecast",
     "viz": {
      "type": "bars",
@@ -916,10 +903,10 @@
      "items": [
       {
        "label": "Geomagnetic",
-       "value": 0,
+       "value": 1,
        "mark": 3,
        "max": 5,
-       "text": "G0"
+       "text": "G1"
       },
       {
        "label": "Solar radiation",
@@ -939,12 +926,12 @@
     }
    },
    "details": {
-    "G": 0,
+    "G": 1,
     "S": 0,
     "R": 0,
     "G_forecast_max": 1
    },
-   "last_ok": "2026-12-23T11:30:14Z",
+   "last_ok": "2026-12-23T19:00:32Z",
    "error": null,
    "not_meaning": "Minor storms (G1 and G2) are common and bring auroras, not disruption."
   },
@@ -1012,8 +999,8 @@
     ],
     "baseline": "2023-01-01 to 2023-10-31"
    },
-   "last_ok": "2026-12-23T10:04:12Z",
-   "error": "RuntimeError: no chokepoints read",
+   "last_ok": "2026-12-23T19:00:32Z",
+   "error": null,
    "not_meaning": "It doesn't mean shortages here. Ships reroute; the usual effect is cost and delay, not empty shelves."
   },
   {
@@ -1043,7 +1030,7 @@
    "reach": "New Zealand reaches the rest of the internet through a handful of undersea cables. Banking, payments and many services depend on them.",
    "level": "normal",
    "what": "IODA: 0 country-level outage events of an hour or more in the last 24 hours.",
-   "as_of": "2026-12-23T11:30:14Z",
+   "as_of": "2026-12-23T19:00:32Z",
    "glance": {
     "big": "0",
     "label": "national outages of an hour or more, last 24 hours",
@@ -1053,7 +1040,7 @@
     "events": 0,
     "ioda": []
    },
-   "last_ok": "2026-12-23T11:30:14Z",
+   "last_ok": "2026-12-23T19:00:32Z",
    "error": null,
    "not_meaning": "It doesn't cover outages at a single provider or in one town, which these national measures can miss."
   },
@@ -1066,10 +1053,10 @@
    "threshold": "Watch if the cyber incident tracker lists two or more confirmed incidents in New Zealand in the last 7 days, or NCSC NZ has published a new alert in the last 72 hours.",
    "reach": "Direct and fast. Cyber incidents reach New Zealand organisations within hours, wherever the attacker is.",
    "level": "watch",
-   "what": "7 confirmed incidents in New Zealand in the last 7 days on the tracker; no new NCSC NZ alert in the last 72 hours.",
-   "as_of": "2026-12-23T11:30:14Z",
+   "what": "8 confirmed incidents in New Zealand in the last 7 days on the tracker; no new NCSC NZ alert in the last 72 hours.",
+   "as_of": "2026-12-23T19:00:32Z",
    "glance": {
-    "big": "7",
+    "big": "8",
     "label": "confirmed NZ incidents in 7 days (watch at 2)",
     "viz": null
    },
@@ -1109,6 +1096,11 @@
       "target": "BPAC Clinical Solutions (GP clinical tools; ACC affected)",
       "date": "2026-12-23",
       "url": "https://www.stuff.co.nz/nz-news/361074325/acc-impacted-cyberbreach-hitting-digital-healthcare-service"
+     },
+     {
+      "target": "FMG (rural insurer)",
+      "date": "2026-12-23",
+      "url": "https://www.1news.co.nz/2026/12/23/rural-insurer-fmg-hit-by-cyberattack-more-than-13000-files-accessed/"
      }
     ],
     "ncsc": [
@@ -1164,7 +1156,7 @@
      }
     ]
    },
-   "last_ok": "2026-12-23T11:30:14Z",
+   "last_ok": "2026-12-23T19:00:32Z",
    "error": null,
    "not_meaning": "It doesn't mean you are at risk. Most incidents affect one organisation's data or services; follow any advice from that organisation."
   },
@@ -1178,7 +1170,7 @@
    "reach": "This is New Zealand's national grid, run by Transpower.",
    "level": "normal",
    "what": "No low residual, grid emergency or warning notices from Transpower in the last 72 hours.",
-   "as_of": "2026-12-23T11:30:14Z",
+   "as_of": "2026-12-23T19:00:32Z",
    "glance": {
     "big": "0",
     "label": "grid warnings in the last 72 hours; last one 19 Aug",
@@ -1282,7 +1274,7 @@
      "date": "2026-08-19T02:54:42Z"
     }
    },
-   "last_ok": "2026-12-23T11:30:14Z",
+   "last_ok": "2026-12-23T19:00:32Z",
    "error": null,
    "not_meaning": "It doesn't cover local outages from storms or faults, which your lines company reports."
   },
@@ -1296,7 +1288,7 @@
    "reach": "New Zealand's own earthquakes and volcanoes, measured by GeoNet.",
    "level": "normal",
    "what": "No strong earthquakes (MMI 6 or more) in the last 24 hours; no volcano at alert level 3 or higher (White Island level 2, Ruapehu level 1).",
-   "as_of": "2026-12-23T11:30:14Z",
+   "as_of": "2026-12-23T19:00:32Z",
    "glance": {
     "big": "0",
     "label": "strong earthquakes in 24 hours; volcano alert levels:",
@@ -1342,7 +1334,7 @@
      }
     ]
    },
-   "last_ok": "2026-12-23T11:30:14Z",
+   "last_ok": "2026-12-23T19:00:32Z",
    "error": null,
    "not_meaning": "Small felt earthquakes happen most days and don't change this indicator."
   }

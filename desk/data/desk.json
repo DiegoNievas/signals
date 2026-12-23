@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:30:14Z",
+ "generated_at": "2026-12-23T19:00:32Z",
  "signals": [
   {
    "id": "global-grids",
@@ -127,11 +127,11 @@
    "gauges": [
     {
      "label": "Highest scale now",
-     "value": 0,
+     "value": 1,
      "line": 3,
      "bad": "above",
      "unit": "",
-     "closeness": 0.0,
+     "closeness": 0.333,
      "week_ago": null,
      "week_ago_date": null
     },
@@ -154,7 +154,7 @@
    "level": "watch",
    "since": "2026-12-23",
    "in_review_until": null,
-   "error": "RuntimeError: no chokepoints read",
+   "error": null,
    "gauges": [
     {
      "label": "Suez Canal",
@@ -250,11 +250,11 @@
    "gauges": [
     {
      "label": "NZ incidents, 7 days",
-     "value": 7,
+     "value": 8,
      "line": 2,
      "bad": "above",
      "unit": "",
-     "closeness": 3.5,
+     "closeness": 4.0,
      "week_ago": null,
      "week_ago_date": null
     },

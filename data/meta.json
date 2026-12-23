@@ -1,7 +1,6 @@
 {
- "updated_at": "2026-12-23T11:30:14Z",
+ "updated_at": "2026-12-23T19:00:32Z",
  "errors": {
-  "shipping": "RuntimeError: no chokepoints read",
   "fuel": "RuntimeError: the site's bot protection refuses automated reads, directly (HTTP 403) and through the relay (a bot-protection challenge)"
  },
  "counts": {
