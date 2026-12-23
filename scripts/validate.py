@@ -40,6 +40,13 @@ for c in h["cards"]:
         if not str(s.get("url", "")).startswith("https://"): errs.append(f"heard {c.get('id')}: source must be https")
     if not re.fullmatch(r"[a-z0-9-]{3,60}", str(c.get("id", ""))): errs.append(f"heard {c.get('id')}: bad id")
 
+sys.path.insert(0, "scripts")
+from stamp import ASSETS, stamp  # noqa: E402
+page = open("index.html").read()
+for a in ASSETS:
+    if f'/{a}?v={stamp(a)}"' not in page:
+        errs.append(f"index.html: the link to {a} isn't stamped with its current version; run python3 scripts/stamp.py")
+
 if errs:
     print("\n".join(errs)); sys.exit(1)
 print(f"OK: {len(ids)} indicators, {len(h['cards'])} heard cards")

@@ -7,6 +7,7 @@ Confirmed signals, NZ context, no catastrophising. A calm, source-checked view o
 - Rules and thresholds: [UPDATING.md](UPDATING.md)
 - Collect: `pip install xlrd==2.0.1 && python3 scripts/collect.py`
 - Check: `python3 scripts/validate.py`
+- After editing `assets/site.css` or `assets/site.js`: `python3 scripts/stamp.py` (gives them a new address so browsers don't keep the old copy; the check fails until you do)
 
 Not an official warning service. In an emergency follow NEMA and Civil Defence, or call 111.
 
