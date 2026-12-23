@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:37:11Z",
+ "generated_at": "2026-12-23T02:43:30Z",
  "layers": [
   {
    "id": "global",
@@ -50,7 +50,7 @@
     "mom_pct": -1.3,
     "yoy_pct": 5.4
    },
-   "last_ok": "2026-12-23T02:37:11Z",
+   "last_ok": "2026-12-23T02:43:30Z",
    "error": null,
    "not_meaning": "It doesn't mean prices here are falling: local costs also drive supermarket prices."
   },
@@ -69,7 +69,7 @@
     "value": 119.0,
     "p90_10y": 167.7
    },
-   "last_ok": "2026-12-23T02:37:11Z",
+   "last_ok": "2026-12-23T02:43:30Z",
    "error": null,
    "not_meaning": "It doesn't mean the world is calm. It means news coverage of conflict and threats is within its usual range."
   },
@@ -83,14 +83,14 @@
    "reach": "Direct but rare. Strong geomagnetic storms can affect power grids, GPS and radio everywhere, including New Zealand.",
    "level": "normal",
    "what": "Now: geomagnetic G0, solar radiation S0, radio blackout R0. Highest geomagnetic level forecast for the next three days: G1.",
-   "as_of": "2026-12-23T02:36:00Z",
+   "as_of": "2026-12-23T02:41:00Z",
    "details": {
     "G": 0,
     "S": 0,
     "R": 0,
     "G_forecast_max": 1
    },
-   "last_ok": "2026-12-23T02:37:11Z",
+   "last_ok": "2026-12-23T02:43:30Z",
    "error": null,
    "not_meaning": "Minor storms (G1 and G2) are common and bring auroras, not disruption."
   },
@@ -102,12 +102,16 @@
    "source_url": "https://portwatch.imf.org/",
    "threshold": "Watch if ship transits through the Suez Canal, Bab el-Mandeb, Strait of Hormuz, Malacca Strait or Taiwan Strait over the last 7 days of data fall below 60% of that chokepoint's average over the year before.",
    "reach": "Most of New Zealand's fuel and many imported goods arrive by sea. A blocked chokepoint means longer voyages, higher freight costs and delays weeks later.",
-   "level": "stale",
-   "what": "Not read yet.",
-   "as_of": "",
-   "details": {},
-   "last_ok": null,
-   "error": "TypeError: unsupported operand type(s) for /: 'str' and 'int'",
+   "level": "watch",
+   "what": "Traffic is well below usual at Strait of Hormuz. Suez Canal: 104% of its usual traffic; Bab el-Mandeb: 88% of its usual traffic; Strait of Hormuz: 20% of its usual traffic; Malacca Strait: 95% of its usual traffic; Taiwan Strait: 88% of its usual traffic (last 7 days of data against the year before).",
+   "as_of": "2026-12-20",
+   "details": {
+    "low": [
+     "Strait of Hormuz"
+    ]
+   },
+   "last_ok": "2026-12-23T02:43:30Z",
+   "error": null,
    "not_meaning": "It doesn't mean shortages here. Ships reroute; the usual effect is cost and delay, not empty shelves."
   },
   {
@@ -123,7 +127,7 @@
    "as_of": "",
    "details": {},
    "last_ok": null,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "RuntimeError: MBIE's site refuses automated requests (HTTP 403 from its bot protection)",
    "not_meaning": "It doesn't mean fuel is running out. More ships are usually on the way: see the figures for fuel at sea."
   },
   {
@@ -136,11 +140,12 @@
    "reach": "New Zealand reaches the rest of the internet through a handful of undersea cables. Banking, payments and many services depend on them.",
    "level": "normal",
    "what": "IODA: 0 country-level outage events in the last 24 hours.",
-   "as_of": "2026-12-23T02:37:11Z",
+   "as_of": "2026-12-23T02:43:30Z",
    "details": {
-    "events": 0
+    "events": 0,
+    "ioda": []
    },
-   "last_ok": "2026-12-23T02:37:11Z",
+   "last_ok": "2026-12-23T02:43:30Z",
    "error": null,
    "not_meaning": "It doesn't cover outages at a single provider or in one town, which these national measures can miss."
   },
@@ -152,12 +157,47 @@
    "source_url": "https://cyber.diegonievas.com/",
    "threshold": "Watch if the cyber incident tracker lists two or more confirmed incidents in New Zealand in the last 7 days, or NCSC NZ has published a new alert in the last 72 hours.",
    "reach": "Direct and fast. Cyber incidents reach New Zealand organisations within hours, wherever the attacker is.",
-   "level": "stale",
-   "what": "Not read yet.",
-   "as_of": "",
-   "details": {},
-   "last_ok": null,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "level": "watch",
+   "what": "6 confirmed incidents in New Zealand in the last 7 days on the tracker; NCSC NZ alerts could not be read this time.",
+   "as_of": "2026-12-23T02:43:30Z",
+   "details": {
+    "nz_incidents": [
+     {
+      "target": "SkyCity (via gift voucher provider OmniHyper)",
+      "date": "2026-12-16",
+      "url": "https://www.1news.co.nz/2026/12/16/skycity-decjuba-latest-companies-to-be-hit-by-data-breach/"
+     },
+     {
+      "target": "Ara Institute of Canterbury",
+      "date": "2026-12-18",
+      "url": "https://www.ara.ac.nz/news-and-events/news-stories/ara-investigating-information-privacy-breach"
+     },
+     {
+      "target": "Office of the Ombudsman (Te Puna Mātauranga learning platform)",
+      "date": "2026-12-18",
+      "url": "https://insidegovernment.co.nz/chief-ombudsmans-online-learning-platform-hit-by-cyber-attack/"
+     },
+     {
+      "target": "The Warehouse Group (Warehouse Marketplace)",
+      "date": "2026-12-19",
+      "url": "https://b2bnews.co.nz/news/kmart-the-warehouse-hit-as-yotpo-breach-spreads-across-nz-retail/"
+     },
+     {
+      "target": "TradeWindow (Origin certificate of origin platform)",
+      "date": "2026-12-22",
+      "url": "https://cybersecurityhunter.com/tradewindow-origin-data-breach-december-2026/"
+     },
+     {
+      "target": "RHCNZ Medical Imaging Group (Pacific Radiology, Auckland Radiology, Bay Radiology)",
+      "date": "2026-12-22",
+      "url": "https://www.chrislynchmedia.com/news-items/patient-information-compromised-in-major-radiology-group-cyber-attack/"
+     }
+    ],
+    "ncsc": [],
+    "ncsc_error": "HTTP Error 403: Forbidden"
+   },
+   "last_ok": "2026-12-23T02:43:30Z",
+   "error": null,
    "not_meaning": "It doesn't mean you are at risk. Most incidents affect one organisation's data or services; follow any advice from that organisation."
   },
   {
@@ -165,107 +205,111 @@
    "layer": "nz",
    "area": "NZ power grid",
    "source_name": "Transpower customer advice notices",
-   "source_url": "https://www.transpower.co.nz/system-operator/notices-and-power-system-reporting/customer-advice-notices-can",
+   "source_url": "https://www.transpower.co.nz/system-operator/notices-and-reporting/customer-advice-notices-can",
    "threshold": "Watch if Transpower has issued a notice in the last 72 hours for a low residual situation, a grid emergency, insufficient generation or a warning notice.",
    "reach": "This is New Zealand's national grid, run by Transpower.",
    "level": "normal",
    "what": "No low residual, grid emergency or warning notices from Transpower in the last 72 hours.",
-   "as_of": "2026-12-23T02:37:11Z",
+   "as_of": "2026-12-23T02:43:30Z",
    "details": {
     "notices": [
      {
       "title": "CAN The System Operator advises of increased MFK bands for the period Thursday 24th December 2026 to Sunday 10th January 2027 800000531",
       "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20The%20System%20Operator%20advises%20of%20increased%20MFK%20bands%20for%20the%20period%20Thursday%2024th%20December%202026%20to%20Sunday%2010th%20January%202027%20800000531.pdf?VersionId=eaS16NwJh3Ln9hPsTKnZO9t9CJiRHnvE",
-      "first_seen": null,
+      "date": "2026-12-22T21:32:20Z",
       "flag": false
      },
      {
       "title": "CAN New Taranaki Voltage Stability Permanent Constraint 800000521",
       "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20New%20Taranaki%20Voltage%20Stability%20Permanent%20Constraint%20800000521.pdf?VersionId=WKHWsRp1Gl.ar55bi6Q_jjIa_QEBSytY",
-      "first_seen": null,
+      "date": "2026-12-20T22:32:25Z",
       "flag": false
      },
      {
       "title": "CAN Transmission Circuit Risk Reclassification 800000503",
       "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20Transmission%20Circuit%20Risk%20Reclassification%20800000503.pdf?VersionId=vGTB_6lJ162l3kCVlIgWZ2sSTmK_cRtQ",
-      "first_seen": null,
+      "date": "2026-12-04T05:24:28Z",
       "flag": false
      },
      {
       "title": "CAN Transmission Circuit Risk Reclassification 800000502",
       "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20Transmission%20Circuit%20Risk%20Reclassification%20800000502.pdf?VersionId=S1tcGeh7xW7zJUSRVxtealuee2WS1yGK",
-      "first_seen": null,
+      "date": "2026-12-04T04:28:33Z",
       "flag": false
      },
      {
       "title": "CAN Transmission Circuit Risk Reclassification 800000501",
       "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20Transmission%20Circuit%20Risk%20Reclassification%20800000501.pdf?VersionId=vWBChEVlzm4n3YZGrGenLQE8bCuBVVwC",
-      "first_seen": null,
+      "date": "2026-12-04T02:34:32Z",
       "flag": false
      },
      {
       "title": "CAN Transmission Circuit Risk Reclassification 800000493",
       "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20Transmission%20Circuit%20Risk%20Reclassification%20800000493.pdf?VersionId=AP9XPlS2r0bkmYUS1K8zIZwm1pNP3Vzr",
-      "first_seen": null,
+      "date": "2026-12-02T13:19:17Z",
       "flag": false
      },
      {
       "title": "CAN Multiple Frequency Keeping Trial 800000489",
       "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20Multiple%20Frequency%20Keeping%20Trial%20800000489.pdf?VersionId=bmQgnqaeqUY3BJ90sEryXKlNqNzH2T1q",
-      "first_seen": null,
+      "date": "2026-11-30T09:00:08Z",
       "flag": false
      },
      {
       "title": "CAN HVDC Round Power Status Change 800000487",
       "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20HVDC%20Round%20Power%20Status%20Change%20800000487.pdf?VersionId=bHbL3petTMA3Ci69KJWkUzWdvt.E5mMu",
-      "first_seen": null,
+      "date": "2026-11-27T02:05:44Z",
       "flag": false
      },
      {
       "title": "CAN HVDC Round Power Status Change 800000486",
       "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20HVDC%20Round%20Power%20Status%20Change%20800000486.pdf?VersionId=JRHIjAto_wL3gzJaC5fXmrpliSnTd28D",
-      "first_seen": null,
+      "date": "2026-11-26T22:31:52Z",
       "flag": false
      },
      {
       "title": "CAN HVDC Round Power Status Change 800000483",
       "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20HVDC%20Round%20Power%20Status%20Change%20800000483.pdf?VersionId=efpxumlJclSgjpis0IyW3T5XzuFinUxI",
-      "first_seen": null,
+      "date": "2026-11-25T23:38:54Z",
       "flag": false
      },
      {
       "title": "CAN HVDC Round Power Status Change 800000478",
       "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20HVDC%20Round%20Power%20Status%20Change%20800000478.pdf?VersionId=gqq9BGe_R8F35PB.XdgkMPPtbgyaqgJg",
-      "first_seen": null,
+      "date": "2026-11-23T21:49:04Z",
       "flag": false
      },
      {
       "title": "CAN Change to Summer ratings from 1-Dec-2026 07-00 to 15-Mar-2027 06-59 800000456",
       "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20Change%20to%20Summer%20ratings%20from%201-Dec-2026%2007-00%20to%2015-Mar-2027%2006-59%20800000456.pdf?VersionId=RQgK2xCmKGGnYSk9SAqxf5WIe3zAYN0f",
-      "first_seen": null,
+      "date": "2026-11-23T21:00:01Z",
       "flag": false
      },
      {
       "title": "CAN HVDC Round Power Status Change 800000475",
       "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20HVDC%20Round%20Power%20Status%20Change%20800000475.pdf?VersionId=ayl3liJFaV0gjaODa37ydOkEOv6xX3eE",
-      "first_seen": null,
+      "date": "2026-11-22T22:43:00Z",
       "flag": false
      },
      {
       "title": "CAN Grid Asset Information 800000473",
       "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20Grid%20Asset%20Information%20800000473.pdf?VersionId=XcPSYJHXYS9zL2u39JEsLkgaReEmOrFx",
-      "first_seen": null,
+      "date": "2026-11-19T23:03:24Z",
       "flag": false
      },
      {
       "title": "CAN Grid Asset Information 800000471",
       "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20Grid%20Asset%20Information%20800000471.pdf?VersionId=llp7KF2pUyFh4MiSVCYuxFL23BdcYyQe",
-      "first_seen": null,
+      "date": "2026-11-19T03:18:00Z",
       "flag": false
      }
-    ]
+    ],
+    "latest_flagged": {
+     "title": "CAN Low Residual Situation 800000321",
+     "date": "2026-08-19T02:54:42Z"
+    }
    },
-   "last_ok": "2026-12-23T02:37:11Z",
+   "last_ok": "2026-12-23T02:43:30Z",
    "error": null,
    "not_meaning": "It doesn't cover local outages from storms or faults, which your lines company reports."
   },
@@ -279,7 +323,7 @@
    "reach": "New Zealand's own earthquakes and volcanoes, measured by GeoNet.",
    "level": "normal",
    "what": "No strong earthquakes (MMI 6 or more) in the last 24 hours; no volcano at alert level 3 or higher (White Island level 2, Ruapehu level 1).",
-   "as_of": "2026-12-23T02:37:11Z",
+   "as_of": "2026-12-23T02:43:30Z",
    "details": {
     "quakes": [],
     "volcanoes": [
@@ -301,7 +345,7 @@
      }
     ]
    },
-   "last_ok": "2026-12-23T02:37:11Z",
+   "last_ok": "2026-12-23T02:43:30Z",
    "error": null,
    "not_meaning": "Small felt earthquakes happen most days and don't change this indicator."
   }

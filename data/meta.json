@@ -1,14 +1,12 @@
 {
- "updated_at": "2026-12-23T02:37:11Z",
+ "updated_at": "2026-12-23T02:43:30Z",
  "errors": {
-  "shipping": "TypeError: unsupported operand type(s) for /: 'str' and 'int'",
-  "fuel": "HTTPError: HTTP Error 403: Forbidden",
-  "cyber": "HTTPError: HTTP Error 403: Forbidden"
+  "fuel": "RuntimeError: MBIE's site refuses automated requests (HTTP 403 from its bot protection)"
  },
  "counts": {
   "normal": 7,
-  "watch": 0,
+  "watch": 2,
   "act": 0,
-  "stale": 3
+  "stale": 1
  }
 }
