@@ -6,7 +6,7 @@ the indicator turns "stale" once its last good read is older than its max_age_h.
 Levels come only from the written thresholds in scripts/indicators.py (also in UPDATING.md).
 "Act" is never set here: only data/manual.json can do that, by quoting an official instruction.
 """
-import csv, datetime as dt, html, io, json, os, re, statistics, sys, urllib.parse, urllib.request
+import csv, datetime as dt, html, io, json, os, re, statistics, sys, urllib.error, urllib.parse, urllib.request
 
 sys.path.insert(0, os.path.dirname(__file__))
 from indicators import INDICATORS, LAYERS  # noqa: E402
@@ -122,6 +122,13 @@ CHOKES = [("Suez", "Suez Canal"), ("Mandeb", "Bab el-Mandeb"), ("Hormuz", "Strai
 ARC = "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services"
 
 
+def day(v):
+    """PortWatch dates: a DateOnly string ("2026-12-20") today, epoch milliseconds in older layers."""
+    if isinstance(v, (int, float)):
+        return dt.datetime.fromtimestamp(v / 1000, dt.timezone.utc).strftime("%Y-%m-%d")
+    return str(v)[:10]
+
+
 def shipping(prev, manual):
     ids = get_json(f"{ARC}/PortWatch_chokepoints_database/FeatureServer/0/query?where=1%3D1&outFields=portid,portname&returnGeometry=false&f=json")
     names = {f["attributes"]["portid"]: f["attributes"]["portname"] for f in ids.get("features", [])}
@@ -138,7 +145,7 @@ def shipping(prev, manual):
         while True:
             j = get_json(f"{ARC}/Daily_Chokepoints_Data/FeatureServer/0/query?where={where}&outFields=date,n_total&orderByFields=date&resultOffset={off}&resultRecordCount=1000&f=json", timeout=60)
             feats = j.get("features", [])
-            rows += [(f["attributes"]["date"], f["attributes"]["n_total"] or 0) for f in feats]
+            rows += [(day(f["attributes"]["date"]), f["attributes"]["n_total"] or 0) for f in feats]
             if len(feats) < 1000:
                 break
             off += 1000
@@ -149,7 +156,7 @@ def shipping(prev, manual):
         last7 = [v for _, v in rows[-7:]]
         base = [v for _, v in rows[-372:-7]]
         ratio = (sum(last7) / 7) / (sum(base) / len(base)) if sum(base) else None
-        d = dt.datetime.fromtimestamp(rows[-1][0] / 1000, dt.timezone.utc).strftime("%Y-%m-%d")
+        d = day(rows[-1][0])
         latest = max(latest or d, d)
         found.append(label)
         if ratio is not None:
@@ -168,7 +175,12 @@ MSO = {"petrol": 28, "diesel": 21, "jet fuel": 24}
 
 def fuel(prev, manual):
     src = INDICATORS_BY_ID["fuel"]["source_url"]
-    page = get(src).decode("utf-8", "replace")
+    try:
+        page = get(src).decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        if e.code == 403:
+            raise RuntimeError("MBIE's site refuses automated requests (HTTP 403 from its bot protection)") from e
+        raise
     text = strip(page)
     as_of = None
     m = re.search(r"as at[^.]{0,40}?(\d{1,2} [A-Z][a-z]+(?: \d{4})?)", text)
@@ -202,7 +214,10 @@ def internet(prev, manual):
     until = int(NOW.timestamp())
     notes, hits = [], 0
     j = get_json(f"https://api.ioda.inetintel.cc.gatech.edu/v2/outages/events?entityType=country&entityCode=NZ&from={until - 86400}&until={until}&format=codf", timeout=60)
-    ev = j.get("data") or []
+    if j.get("error"):
+        raise RuntimeError(f"IODA error: {j['error']}")
+    since = until - 86400
+    ev = [e for e in (j.get("data") or []) if e.get("start", 0) + (e.get("duration") or 0) >= since and e.get("start", 0) <= until]
     hits += len(ev)
     notes.append(f"IODA: {len(ev)} country-level outage event{'s' if len(ev) != 1 else ''} in the last 24 hours")
     tok = os.environ.get("CLOUDFLARE_API_TOKEN")
@@ -215,25 +230,37 @@ def internet(prev, manual):
         except Exception as e:  # Radar is a second opinion; IODA alone still counts
             notes.append(f"Cloudflare Radar unavailable ({str(e)[:60]})")
     level = "watch" if hits else "normal"
-    return level, "; ".join(notes) + ".", ISO(NOW), {"events": hits}
+    events = [{"start": ISO(dt.datetime.fromtimestamp(e["start"], dt.timezone.utc)), "duration_min": round((e.get("duration") or 0) / 60),
+               "datasource": e.get("datasource"), "method": e.get("method")} for e in ev]
+    return level, "; ".join(notes) + ".", ISO(NOW), {"events": hits, "ioda": events}
 
 
 def cyber(prev, manual):
     inc = get_json("https://cyber.diegonievas.com/data/incidents.json")
     cut = (NOW - dt.timedelta(days=7)).date().isoformat()
     nz = [r for r in inc if r.get("country") == "New Zealand" and r.get("date", "") >= cut]
-    page = get("https://www.ncsc.govt.nz/alerts/").decode("utf-8", "replace")
-    alerts = links(page, "https://www.ncsc.govt.nz/alerts/", "/alerts/")
-    alerts = [a for a in alerts if urllib.parse.urlparse(a["url"]).path.rstrip("/") != "/alerts"][:10]
+    nz_list = [{"target": r["target"], "date": r["date"], "url": r["source_url"]} for r in nz]
+    tracker = f"{len(nz)} confirmed incident{'s' if len(nz) != 1 else ''} in New Zealand in the last 7 days on the tracker"
+    try:
+        page = get("https://www.ncsc.govt.nz/alerts/").decode("utf-8", "replace")
+        alerts = links(page, "https://www.ncsc.govt.nz/alerts/", "/alerts/")
+        alerts = [a for a in alerts if urllib.parse.urlparse(a["url"]).path.rstrip("/") != "/alerts"][:10]
+        if not alerts:
+            raise RuntimeError("no alerts found on the NCSC NZ page")
+    except Exception as e:
+        # Either half of the threshold is enough for watch, so the tracker alone can show watch.
+        # Normal needs both halves read: without NCSC NZ the error stands and the row goes stale in time.
+        if len(nz) >= 2:
+            return "watch", tracker + "; NCSC NZ alerts could not be read this time.", ISO(NOW), {"nz_incidents": nz_list, "ncsc": [], "ncsc_error": str(e)[:120]}
+        raise RuntimeError(f"NCSC NZ alerts unreadable ({str(e)[:80]}); the tracker alone can't show normal")
     seen = {a["url"]: a.get("first_seen") for a in ((prev or {}).get("details") or {}).get("ncsc", [])}
     baseline = not seen
     for a in alerts:
         a["first_seen"] = seen[a["url"]] if a["url"] in seen else (None if baseline else ISO(NOW))
     fresh = [a for a in alerts if a["first_seen"] and a["first_seen"] >= ISO(NOW - dt.timedelta(hours=72))]
     level = "watch" if len(nz) >= 2 or fresh else "normal"
-    what = f"{len(nz)} confirmed incident{'s' if len(nz) != 1 else ''} in New Zealand in the last 7 days on the tracker"
-    what += ("; new NCSC NZ alert: " + fresh[0]["title"] if fresh else "; no new NCSC NZ alert in the last 72 hours") + "."
-    return level, what, ISO(NOW), {"nz_incidents": [{"target": r["target"], "date": r["date"], "url": r["source_url"]} for r in nz], "ncsc": alerts}
+    what = tracker + ("; new NCSC NZ alert: " + fresh[0]["title"] if fresh else "; no new NCSC NZ alert in the last 72 hours") + "."
+    return level, what, ISO(NOW), {"nz_incidents": nz_list, "ncsc": alerts}
 
 
 # ---------------------------------------------------------------- New Zealand
@@ -244,24 +271,33 @@ CAN_WATCH = re.compile(r"low residual|grid emergency|insufficient generation|war
 def nz_power(prev, manual):
     url = INDICATORS_BY_ID["nz-power"]["source_url"]
     page = get(url).decode("utf-8", "replace")
-    items = links(page, url, "https://static.transpower.co.nz/public/interfaces/can/")[:15]
+    # The page lists the current year's notices in a table: a link to the PDF and a <time datetime> per row.
+    # (Around New Year the last few days of the old year sit on the previous year's view.)
+    items = []
+    for tr in re.findall(r"<tr\b[\s\S]*?</tr>", page, re.I):
+        a_ = re.search(r'<a\b[^>]*href="(https://static\.transpower\.co\.nz/public/interfaces/can/[^"]+)"[^>]*>([\s\S]*?)</a>', tr, re.I)
+        t_ = re.search(r'<time\b[^>]*datetime="([^"]+)"', tr, re.I)
+        if not (a_ and t_):
+            continue
+        title = strip(a_.group(2))
+        items.append({"title": title[:200], "url": html.unescape(a_.group(1)), "date": ISO(parse_time(t_.group(1))), "flag": bool(CAN_WATCH.search(title))})
     if not items:
-        raise RuntimeError("no notices found on Transpower page")
-    seen = {a["url"]: a.get("first_seen") for a in ((prev or {}).get("details") or {}).get("notices", [])}
-    baseline = not seen
-    for a in items:
-        a["first_seen"] = seen[a["url"]] if a["url"] in seen else (None if baseline else ISO(NOW))
-        a["flag"] = bool(CAN_WATCH.search(a["title"]))
-    recent = [a for a in items if a["flag"] and a["first_seen"] and a["first_seen"] >= ISO(NOW - dt.timedelta(hours=72))]
+        raise RuntimeError("no dated notices found on Transpower page")
+    items.sort(key=lambda a: a["date"], reverse=True)
+    recent = [a for a in items if a["flag"] and a["date"] >= ISO(NOW - dt.timedelta(hours=72))]
     level = "watch" if recent else "normal"
     what = ("Transpower notice: " + recent[0]["title"] + "." if recent else "No low residual, grid emergency or warning notices from Transpower in the last 72 hours.")
-    return level, what, ISO(NOW), {"notices": items}
+    return level, what, ISO(NOW), {"notices": items[:15], "latest_flagged": next(({"title": a["title"], "date": a["date"]} for a in items if a["flag"]), None)}
 
+
+# ---------------------------------------------------------------- New Zealand hazards
 
 def nz_hazards(prev, manual):
     hdr = {"Accept": "application/vnd.geo+json;version=2"}
     q = get_json("https://api.geonet.org.nz/quake?MMI=6", headers=hdr)
-    recent = [f["properties"] for f in q.get("features", []) if parse_time(f["properties"]["time"]) > NOW - dt.timedelta(hours=24)]
+    # GeoNet keeps withdrawn events in the feed with quality "deleted": they never count.
+    recent = [f["properties"] for f in q.get("features", [])
+              if f["properties"].get("quality") != "deleted" and parse_time(f["properties"]["time"]) > NOW - dt.timedelta(hours=24)]
     v = get_json("https://api.geonet.org.nz/volcano/val", headers=hdr)
     hot = [p["properties"] for p in v.get("features", []) if (p["properties"].get("level") or 0) >= 3]
     raised = [p["properties"] for p in v.get("features", []) if (p["properties"].get("level") or 0) >= 1]

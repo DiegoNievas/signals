@@ -98,7 +98,7 @@ INDICATORS = [
     {
         "id": "nz-power", "layer": "nz", "area": "NZ power grid",
         "source_name": "Transpower customer advice notices",
-        "source_url": "https://www.transpower.co.nz/system-operator/notices-and-power-system-reporting/customer-advice-notices-can",
+        "source_url": "https://www.transpower.co.nz/system-operator/notices-and-reporting/customer-advice-notices-can",
         "max_age_h": 12,
         "threshold": "Watch if Transpower has issued a notice in the last 72 hours for a low residual situation, a grid emergency, insufficient generation or a warning notice.",
         "reach": "This is New Zealand's national grid, run by Transpower.",
