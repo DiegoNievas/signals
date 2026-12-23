@@ -6,6 +6,7 @@ the indicator turns "stale" once its last good read is older than its max_age_h.
 Levels come only from the written thresholds in scripts/indicators.py (also in UPDATING.md).
 "Act" is never set here: only data/manual.json can do that, by quoting an official instruction.
 """
+from zoneinfo import ZoneInfo
 import csv, datetime as dt, html, io, json, os, re, statistics, sys, urllib.error, urllib.parse, urllib.request
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -13,6 +14,7 @@ from indicators import INDICATORS, LAYERS  # noqa: E402
 
 UA = "signals.diegonievas.com collector (+https://signals.diegonievas.com)"
 NOW = dt.datetime.now(dt.timezone.utc)
+NZ_TZ = ZoneInfo("Pacific/Auckland")
 ISO = lambda d: d.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
@@ -44,6 +46,24 @@ def links(page, base, prefix):
     return out
 
 
+# ---------------------------------------------------------------- glance
+# Each reader also returns a "glance" for the tiles: one big figure, a few words and, where it helps,
+# a small chart. Every figure in it comes from the same source read as the level; nothing is estimated.
+
+def glance(big, label, viz=None):
+    return {"big": big, "label": label, "viz": viz}
+
+
+def bars(items, bad):
+    """items: [{"label", "value", "mark", "max"}]; bad = "above" or "below" the mark."""
+    return {"type": "bars", "bad": bad, "items": items}
+
+
+def spark(series, mark=None, mark_label=None):
+    return {"type": "spark", "points": [round(v, 1) for _, v in series], "from": series[0][0], "to": series[-1][0],
+            "mark": round(mark, 1) if mark is not None else None, "mark_label": mark_label}
+
+
 # ---------------------------------------------------------------- global
 
 def global_grids(prev, manual):
@@ -51,7 +71,9 @@ def global_grids(prev, manual):
     if not m:
         raise RuntimeError("no manual entry in data/manual.json")
     level = "watch" if m.get("high_risk_areas") else "normal"
-    return level, m["what"], m["as_of"], {"source_url": m["source_url"], "source_name": m["source_name"], "checked": m["checked"]}
+    n = len(m.get("high_risk_areas") or [])
+    return level, m["what"], m["as_of"], {"source_url": m["source_url"], "source_name": m["source_name"], "checked": m["checked"],
+                                          "glance": glance(str(n), "North American areas at high risk this winter")}
 
 
 def food(prev, manual):
@@ -77,7 +99,9 @@ def food(prev, manual):
     mom = (val / prev_m - 1) * 100
     level = "watch" if (yoy is not None and yoy >= 10) or mom >= 5 else "normal"
     what = f"The index was {val:.1f} points in {month_name(month)}, {pct(mom)} on the month" + (f" and {pct(yoy)} on a year earlier." if yoy is not None else ".")
-    return level, what, month, {"value": val, "mom_pct": round(mom, 1), "yoy_pct": round(yoy, 1) if yoy is not None else None}
+    g = glance(f"{'+' if yoy >= 0 else '−'}{abs(yoy):.1f}%" if yoy is not None else f"{val:.0f}",
+               "on a year earlier (watch at +10%)" if yoy is not None else f"index points, {month_name(month)}", spark(rows[-24:]))
+    return level, what, month, {"value": val, "mom_pct": round(mom, 1), "yoy_pct": round(yoy, 1) if yoy is not None else None, "glance": g}
 
 
 def geopolitics(prev, manual):
@@ -101,7 +125,8 @@ def geopolitics(prev, manual):
     p90 = statistics.quantiles(window, n=10)[-1]
     level = "watch" if val > p90 else "normal"
     what = f"The index was {val:.0f} in {month_name(month)}; the 90th percentile of the previous ten years is {p90:.0f}."
-    return level, what, month, {"value": round(val, 1), "p90_10y": round(p90, 1)}
+    g = glance(f"{val:.0f}", f"index for {month_name(month)} (watch above {p90:.0f})", spark(series[-24:], p90, "watch line"))
+    return level, what, month, {"value": round(val, 1), "p90_10y": round(p90, 1), "glance": g}
 
 
 def space_weather(prev, manual):
@@ -113,7 +138,11 @@ def space_weather(prev, manual):
     level = "watch" if max(g, s, r) >= 3 or fc >= 4 else "normal"
     what = f"Now: geomagnetic G{g}, solar radiation S{s}, radio blackout R{r}. Highest geomagnetic level forecast for the next three days: G{fc}."
     date = (cur.get("DateStamp") or "") + ("T" + cur["TimeStamp"] + "Z" if cur.get("TimeStamp") else "")
-    return level, what, date or ISO(NOW), {"G": g, "S": s, "R": r, "G_forecast_max": fc}
+    gl = glance(f"G{g}", f"geomagnetic now; G{fc} forecast", bars([
+        {"label": "Geomagnetic", "value": g, "mark": 3, "max": 5, "text": f"G{g}"},
+        {"label": "Solar radiation", "value": s, "mark": 3, "max": 5, "text": f"S{s}"},
+        {"label": "Radio blackout", "value": r, "mark": 3, "max": 5, "text": f"R{r}"}], "above"))
+    return level, what, date or ISO(NOW), {"G": g, "S": s, "R": r, "G_forecast_max": fc, "glance": gl}
 
 
 # ---------------------------------------------------------------- paths into NZ
@@ -132,7 +161,7 @@ def day(v):
 def shipping(prev, manual):
     ids = get_json(f"{ARC}/PortWatch_chokepoints_database/FeatureServer/0/query?where=1%3D1&outFields=portid,portname&returnGeometry=false&f=json")
     names = {f["attributes"]["portid"]: f["attributes"]["portname"] for f in ids.get("features", [])}
-    found, lines, low = [], [], []
+    found, lines, low, items = [], [], [], []
     since = (NOW - dt.timedelta(days=400)).strftime("%Y-%m-%d")
     latest = None
     for key, label in CHOKES:
@@ -161,13 +190,16 @@ def shipping(prev, manual):
         found.append(label)
         if ratio is not None:
             lines.append(f"{label}: {ratio * 100:.0f}% of its usual traffic")
+            items.append({"label": label, "value": round(ratio * 100), "mark": 60, "max": 150, "text": f"{ratio * 100:.0f}%"})
             if ratio < 0.6:
                 low.append(label)
     if not found:
         raise RuntimeError("no chokepoints read")
     level = "watch" if low else "normal"
     what = ("Traffic is well below usual at " + ", ".join(low) + ". " if low else "Traffic through the main chokepoints is within its usual range. ") + "; ".join(lines) + " (last 7 days of data against the year before)."
-    return level, what, latest, {"low": low}
+    worst = min(items, key=lambda i: i["value"]) if items else None
+    g = glance(worst["text"] if worst else "–", f"{worst['label']}: ships passing vs the year before" if worst else "no data", bars(items, "below"))
+    return level, what, latest, {"low": low, "glance": g}
 
 
 MSO = {"petrol": 28, "diesel": 21, "jet fuel": 24}
@@ -207,7 +239,11 @@ def fuel(prev, manual):
             low.append(f)
     level = "watch" if low else "normal"
     what = ("Below the minimum stockholding level for " + " and ".join(low) + ". " if low else "All fuels are at or above their minimum stockholding level. ") + ". ".join(parts) + "."
-    return level, what, as_of or "", {"in_country": inc, "within_eez": eez, "total": total, "low": low}
+    items = [{"label": f.capitalize(), "value": round(inc[i] + eez[i], 1), "mark": MSO[f], "max": 60, "text": f"{inc[i] + eez[i]:.0f} days"}
+             for i, f in enumerate(["petrol", "diesel", "jet fuel"])]
+    worst = min(items, key=lambda i: i["value"] - i["mark"])
+    g = glance(worst["text"], f"{worst['label'].lower()} in or near NZ (minimum {worst['mark']})", bars(items, "below"))
+    return level, what, as_of or "", {"in_country": inc, "within_eez": eez, "total": total, "low": low, "glance": g}
 
 
 def internet(prev, manual):
@@ -232,7 +268,8 @@ def internet(prev, manual):
     level = "watch" if hits else "normal"
     events = [{"start": ISO(dt.datetime.fromtimestamp(e["start"], dt.timezone.utc)), "duration_min": round((e.get("duration") or 0) / 60),
                "datasource": e.get("datasource"), "method": e.get("method")} for e in ev]
-    return level, "; ".join(notes) + ".", ISO(NOW), {"events": hits, "ioda": events}
+    return level, "; ".join(notes) + ".", ISO(NOW), {"events": hits, "ioda": events,
+                                                    "glance": glance(str(hits), "national outages detected, last 24 hours")}
 
 
 def cyber(prev, manual):
@@ -251,7 +288,8 @@ def cyber(prev, manual):
         # Either half of the threshold is enough for watch, so the tracker alone can show watch.
         # Normal needs both halves read: without NCSC NZ the error stands and the row goes stale in time.
         if len(nz) >= 2:
-            return "watch", tracker + "; NCSC NZ alerts could not be read this time.", ISO(NOW), {"nz_incidents": nz_list, "ncsc": [], "ncsc_error": str(e)[:120]}
+            return "watch", tracker + "; NCSC NZ alerts could not be read this time.", ISO(NOW), {"nz_incidents": nz_list, "ncsc": [], "ncsc_error": str(e)[:120],
+                    "glance": glance(str(len(nz)), "confirmed NZ incidents in 7 days (watch at 2)")}
         raise RuntimeError(f"NCSC NZ alerts unreadable ({str(e)[:80]}); the tracker alone can't show normal")
     seen = {a["url"]: a.get("first_seen") for a in ((prev or {}).get("details") or {}).get("ncsc", [])}
     baseline = not seen
@@ -260,7 +298,8 @@ def cyber(prev, manual):
     fresh = [a for a in alerts if a["first_seen"] and a["first_seen"] >= ISO(NOW - dt.timedelta(hours=72))]
     level = "watch" if len(nz) >= 2 or fresh else "normal"
     what = tracker + ("; new NCSC NZ alert: " + fresh[0]["title"] if fresh else "; no new NCSC NZ alert in the last 72 hours") + "."
-    return level, what, ISO(NOW), {"nz_incidents": nz_list, "ncsc": alerts}
+    return level, what, ISO(NOW), {"nz_incidents": nz_list, "ncsc": alerts,
+                                   "glance": glance(str(len(nz)), "confirmed NZ incidents in 7 days (watch at 2)")}
 
 
 # ---------------------------------------------------------------- New Zealand
@@ -287,7 +326,10 @@ def nz_power(prev, manual):
     recent = [a for a in items if a["flag"] and a["date"] >= ISO(NOW - dt.timedelta(hours=72))]
     level = "watch" if recent else "normal"
     what = ("Transpower notice: " + recent[0]["title"] + "." if recent else "No low residual, grid emergency or warning notices from Transpower in the last 72 hours.")
-    return level, what, ISO(NOW), {"notices": items[:15], "latest_flagged": next(({"title": a["title"], "date": a["date"]} for a in items if a["flag"]), None)}
+    last = next((a for a in items if a["flag"]), None)
+    label = "grid warnings in the last 72 hours" + (f"; last one {parse_time(last['date']).astimezone(NZ_TZ).strftime('%-d %b')}" if last else "")
+    return level, what, ISO(NOW), {"notices": items[:15], "latest_flagged": {"title": last["title"], "date": last["date"]} if last else None,
+                                   "glance": glance(str(len(recent)), label)}
 
 
 # ---------------------------------------------------------------- New Zealand hazards
@@ -312,7 +354,9 @@ def nz_hazards(prev, manual):
         bits.append("Volcanic alert level 3 or higher at " + ", ".join(f"{p['volcanoTitle']} (level {p['level']})" for p in hot))
     else:
         bits.append("no volcano at alert level 3 or higher" + (" (" + ", ".join(f"{p['volcanoTitle']} level {p['level']}" for p in raised) + ")" if raised else ""))
-    return level, "; ".join(bits) + ".", ISO(NOW), {"quakes": recent[:3], "volcanoes": raised}
+    vb = [{"label": p["volcanoTitle"], "value": p["level"], "mark": 3, "max": 5, "text": f"level {p['level']}"} for p in sorted(raised, key=lambda p: -p["level"])][:4]
+    g = glance(str(len(recent)), "strong earthquakes in 24 hours" + ("; volcano alert levels:" if vb else "; all volcanoes at level 0"), bars(vb, "above") if vb else None)
+    return level, "; ".join(bits) + ".", ISO(NOW), {"quakes": recent[:3], "volcanoes": raised, "glance": g}
 
 
 # ---------------------------------------------------------------- helpers and main
@@ -355,11 +399,12 @@ def main():
             src = details.pop("source_url", None), details.pop("source_name", None), details.pop("checked", None)
             if src[0]:
                 row["source_url"], row["source_name"] = src[0], src[1] or row["source_name"]
-            row.update(level=level, what=what, as_of=as_of, details=details, last_ok=src[2] or ISO(NOW), error=None)
+            g = details.pop("glance", None)
+            row.update(level=level, what=what, as_of=as_of, glance=g, details=details, last_ok=src[2] or ISO(NOW), error=None)
         except Exception as e:
             errors[ind["id"]] = f"{type(e).__name__}: {str(e)[:160]}"
             if p:
-                row.update({k: p.get(k) for k in ("level", "what", "as_of", "details", "last_ok")})
+                row.update({k: p.get(k) for k in ("level", "what", "as_of", "glance", "details", "last_ok")})
             else:
                 row.update(level="stale", what="Not read yet.", as_of="", details={}, last_ok=None)
             row["error"] = errors[ind["id"]]
