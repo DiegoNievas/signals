@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T00:24:22Z",
+ "generated_at": "2026-12-23T02:37:11Z",
  "layers": [
   {
    "id": "global",
@@ -42,13 +42,17 @@
    "source_url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/",
    "threshold": "Watch if the index is 10% or more above the same month a year earlier, or rose 5% or more in one month.",
    "reach": "New Zealand is a big food exporter, but imported staples and global commodity prices feed into supermarket prices here within months.",
-   "level": "stale",
-   "what": "Not read yet.",
-   "as_of": "",
-   "details": {},
-   "last_ok": null,
-   "error": "Not read yet: waiting for the first collection run.",
-   "not_meaning": "It doesn't mean shortages. It means prices are rising faster than usual."
+   "level": "normal",
+   "what": "The index was 132.0 points in November 2026, down 1.3% on the month and up 5.4% on a year earlier.",
+   "as_of": "2026-11",
+   "details": {
+    "value": 132.0,
+    "mom_pct": -1.3,
+    "yoy_pct": 5.4
+   },
+   "last_ok": "2026-12-23T02:37:11Z",
+   "error": null,
+   "not_meaning": "It doesn't mean prices here are falling: local costs also drive supermarket prices."
   },
   {
    "id": "geopolitics",
@@ -58,13 +62,16 @@
    "source_url": "https://www.matteoiacoviello.com/gpr.htm",
    "threshold": "Watch if the latest monthly value is above the 90th percentile of the previous 120 months.",
    "reach": "Indirect. Tension shows up in New Zealand through fuel prices, shipping routes, trade and cyber activity, which have their own indicators here.",
-   "level": "stale",
-   "what": "Not read yet.",
-   "as_of": "",
-   "details": {},
-   "last_ok": null,
-   "error": "Not read yet: waiting for the first collection run.",
-   "not_meaning": "It measures how much the news talks about wars and threats. It is not a forecast of war."
+   "level": "normal",
+   "what": "The index was 119 in November 2026; the 90th percentile of the previous ten years is 168.",
+   "as_of": "2026-11",
+   "details": {
+    "value": 119.0,
+    "p90_10y": 167.7
+   },
+   "last_ok": "2026-12-23T02:37:11Z",
+   "error": null,
+   "not_meaning": "It doesn't mean the world is calm. It means news coverage of conflict and threats is within its usual range."
   },
   {
    "id": "space-weather",
@@ -74,13 +81,18 @@
    "source_url": "https://www.swpc.noaa.gov/noaa-scales-explanation",
    "threshold": "Watch if any current NOAA scale (geomagnetic, solar radiation or radio blackout) is at level 3 or higher, or a geomagnetic storm of G4 or higher is forecast for the next three days.",
    "reach": "Direct but rare. Strong geomagnetic storms can affect power grids, GPS and radio everywhere, including New Zealand.",
-   "level": "stale",
-   "what": "Not read yet.",
-   "as_of": "",
-   "details": {},
-   "last_ok": null,
-   "error": "Not read yet: waiting for the first collection run.",
-   "not_meaning": "It doesn't mean outages. Grid operators plan for storms like this."
+   "level": "normal",
+   "what": "Now: geomagnetic G0, solar radiation S0, radio blackout R0. Highest geomagnetic level forecast for the next three days: G1.",
+   "as_of": "2026-12-23T02:36:00Z",
+   "details": {
+    "G": 0,
+    "S": 0,
+    "R": 0,
+    "G_forecast_max": 1
+   },
+   "last_ok": "2026-12-23T02:37:11Z",
+   "error": null,
+   "not_meaning": "Minor storms (G1 and G2) are common and bring auroras, not disruption."
   },
   {
    "id": "shipping",
@@ -95,7 +107,7 @@
    "as_of": "",
    "details": {},
    "last_ok": null,
-   "error": "Not read yet: waiting for the first collection run.",
+   "error": "TypeError: unsupported operand type(s) for /: 'str' and 'int'",
    "not_meaning": "It doesn't mean shortages here. Ships reroute; the usual effect is cost and delay, not empty shelves."
   },
   {
@@ -111,7 +123,7 @@
    "as_of": "",
    "details": {},
    "last_ok": null,
-   "error": "Not read yet: waiting for the first collection run.",
+   "error": "HTTPError: HTTP Error 403: Forbidden",
    "not_meaning": "It doesn't mean fuel is running out. More ships are usually on the way: see the figures for fuel at sea."
   },
   {
@@ -122,13 +134,15 @@
    "source_url": "https://ioda.inetintel.cc.gatech.edu/country/NZ",
    "threshold": "Watch if IODA records a country-level outage event for New Zealand in the last 24 hours, or Cloudflare Radar lists a verified outage for New Zealand in the last 48 hours.",
    "reach": "New Zealand reaches the rest of the internet through a handful of undersea cables. Banking, payments and many services depend on them.",
-   "level": "stale",
-   "what": "Not read yet.",
-   "as_of": "",
-   "details": {},
-   "last_ok": null,
-   "error": "Not read yet: waiting for the first collection run.",
-   "not_meaning": "It doesn't mean the internet is down for everyone. Detected outages are often partial or regional."
+   "level": "normal",
+   "what": "IODA: 0 country-level outage events in the last 24 hours.",
+   "as_of": "2026-12-23T02:37:11Z",
+   "details": {
+    "events": 0
+   },
+   "last_ok": "2026-12-23T02:37:11Z",
+   "error": null,
+   "not_meaning": "It doesn't cover outages at a single provider or in one town, which these national measures can miss."
   },
   {
    "id": "cyber",
@@ -143,7 +157,7 @@
    "as_of": "",
    "details": {},
    "last_ok": null,
-   "error": "Not read yet: waiting for the first collection run.",
+   "error": "HTTPError: HTTP Error 403: Forbidden",
    "not_meaning": "It doesn't mean you are at risk. Most incidents affect one organisation's data or services; follow any advice from that organisation."
   },
   {
@@ -154,13 +168,106 @@
    "source_url": "https://www.transpower.co.nz/system-operator/notices-and-power-system-reporting/customer-advice-notices-can",
    "threshold": "Watch if Transpower has issued a notice in the last 72 hours for a low residual situation, a grid emergency, insufficient generation or a warning notice.",
    "reach": "This is New Zealand's national grid, run by Transpower.",
-   "level": "stale",
-   "what": "Not read yet.",
-   "as_of": "",
-   "details": {},
-   "last_ok": null,
-   "error": "Not read yet: waiting for the first collection run.",
-   "not_meaning": "A low residual notice asks the industry for more generation. It isn't a call for the public to act unless Transpower says so."
+   "level": "normal",
+   "what": "No low residual, grid emergency or warning notices from Transpower in the last 72 hours.",
+   "as_of": "2026-12-23T02:37:11Z",
+   "details": {
+    "notices": [
+     {
+      "title": "CAN The System Operator advises of increased MFK bands for the period Thursday 24th December 2026 to Sunday 10th January 2027 800000531",
+      "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20The%20System%20Operator%20advises%20of%20increased%20MFK%20bands%20for%20the%20period%20Thursday%2024th%20December%202026%20to%20Sunday%2010th%20January%202027%20800000531.pdf?VersionId=eaS16NwJh3Ln9hPsTKnZO9t9CJiRHnvE",
+      "first_seen": null,
+      "flag": false
+     },
+     {
+      "title": "CAN New Taranaki Voltage Stability Permanent Constraint 800000521",
+      "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20New%20Taranaki%20Voltage%20Stability%20Permanent%20Constraint%20800000521.pdf?VersionId=WKHWsRp1Gl.ar55bi6Q_jjIa_QEBSytY",
+      "first_seen": null,
+      "flag": false
+     },
+     {
+      "title": "CAN Transmission Circuit Risk Reclassification 800000503",
+      "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20Transmission%20Circuit%20Risk%20Reclassification%20800000503.pdf?VersionId=vGTB_6lJ162l3kCVlIgWZ2sSTmK_cRtQ",
+      "first_seen": null,
+      "flag": false
+     },
+     {
+      "title": "CAN Transmission Circuit Risk Reclassification 800000502",
+      "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20Transmission%20Circuit%20Risk%20Reclassification%20800000502.pdf?VersionId=S1tcGeh7xW7zJUSRVxtealuee2WS1yGK",
+      "first_seen": null,
+      "flag": false
+     },
+     {
+      "title": "CAN Transmission Circuit Risk Reclassification 800000501",
+      "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20Transmission%20Circuit%20Risk%20Reclassification%20800000501.pdf?VersionId=vWBChEVlzm4n3YZGrGenLQE8bCuBVVwC",
+      "first_seen": null,
+      "flag": false
+     },
+     {
+      "title": "CAN Transmission Circuit Risk Reclassification 800000493",
+      "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20Transmission%20Circuit%20Risk%20Reclassification%20800000493.pdf?VersionId=AP9XPlS2r0bkmYUS1K8zIZwm1pNP3Vzr",
+      "first_seen": null,
+      "flag": false
+     },
+     {
+      "title": "CAN Multiple Frequency Keeping Trial 800000489",
+      "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20Multiple%20Frequency%20Keeping%20Trial%20800000489.pdf?VersionId=bmQgnqaeqUY3BJ90sEryXKlNqNzH2T1q",
+      "first_seen": null,
+      "flag": false
+     },
+     {
+      "title": "CAN HVDC Round Power Status Change 800000487",
+      "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20HVDC%20Round%20Power%20Status%20Change%20800000487.pdf?VersionId=bHbL3petTMA3Ci69KJWkUzWdvt.E5mMu",
+      "first_seen": null,
+      "flag": false
+     },
+     {
+      "title": "CAN HVDC Round Power Status Change 800000486",
+      "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20HVDC%20Round%20Power%20Status%20Change%20800000486.pdf?VersionId=JRHIjAto_wL3gzJaC5fXmrpliSnTd28D",
+      "first_seen": null,
+      "flag": false
+     },
+     {
+      "title": "CAN HVDC Round Power Status Change 800000483",
+      "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20HVDC%20Round%20Power%20Status%20Change%20800000483.pdf?VersionId=efpxumlJclSgjpis0IyW3T5XzuFinUxI",
+      "first_seen": null,
+      "flag": false
+     },
+     {
+      "title": "CAN HVDC Round Power Status Change 800000478",
+      "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20HVDC%20Round%20Power%20Status%20Change%20800000478.pdf?VersionId=gqq9BGe_R8F35PB.XdgkMPPtbgyaqgJg",
+      "first_seen": null,
+      "flag": false
+     },
+     {
+      "title": "CAN Change to Summer ratings from 1-Dec-2026 07-00 to 15-Mar-2027 06-59 800000456",
+      "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20Change%20to%20Summer%20ratings%20from%201-Dec-2026%2007-00%20to%2015-Mar-2027%2006-59%20800000456.pdf?VersionId=RQgK2xCmKGGnYSk9SAqxf5WIe3zAYN0f",
+      "first_seen": null,
+      "flag": false
+     },
+     {
+      "title": "CAN HVDC Round Power Status Change 800000475",
+      "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20HVDC%20Round%20Power%20Status%20Change%20800000475.pdf?VersionId=ayl3liJFaV0gjaODa37ydOkEOv6xX3eE",
+      "first_seen": null,
+      "flag": false
+     },
+     {
+      "title": "CAN Grid Asset Information 800000473",
+      "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20Grid%20Asset%20Information%20800000473.pdf?VersionId=XcPSYJHXYS9zL2u39JEsLkgaReEmOrFx",
+      "first_seen": null,
+      "flag": false
+     },
+     {
+      "title": "CAN Grid Asset Information 800000471",
+      "url": "https://static.transpower.co.nz/public/interfaces/can/CAN%20Grid%20Asset%20Information%20800000471.pdf?VersionId=llp7KF2pUyFh4MiSVCYuxFL23BdcYyQe",
+      "first_seen": null,
+      "flag": false
+     }
+    ]
+   },
+   "last_ok": "2026-12-23T02:37:11Z",
+   "error": null,
+   "not_meaning": "It doesn't cover local outages from storms or faults, which your lines company reports."
   },
   {
    "id": "nz-hazards",
@@ -170,13 +277,33 @@
    "source_url": "https://www.geonet.org.nz/",
    "threshold": "Watch if an earthquake of intensity MMI 6 (strong) or more was recorded in the last 24 hours, or any volcano is at alert level 3 or higher.",
    "reach": "New Zealand's own earthquakes and volcanoes, measured by GeoNet.",
-   "level": "stale",
-   "what": "Not read yet.",
-   "as_of": "",
-   "details": {},
-   "last_ok": null,
-   "error": "Not read yet: waiting for the first collection run.",
-   "not_meaning": "It doesn't mean danger where you are. For warnings and instructions, follow Civil Defence (NEMA)."
+   "level": "normal",
+   "what": "No strong earthquakes (MMI 6 or more) in the last 24 hours; no volcano at alert level 3 or higher (White Island level 2, Ruapehu level 1).",
+   "as_of": "2026-12-23T02:37:11Z",
+   "details": {
+    "quakes": [],
+    "volcanoes": [
+     {
+      "acc": "Yellow",
+      "activity": "Moderate to heightened volcanic unrest.",
+      "hazards": "Volcanic unrest hazards, potential for eruption hazards.",
+      "level": 2,
+      "volcanoID": "whiteisland",
+      "volcanoTitle": "White Island"
+     },
+     {
+      "acc": "Green",
+      "activity": "Minor volcanic unrest.",
+      "hazards": "Volcanic unrest hazards.",
+      "level": 1,
+      "volcanoID": "ruapehu",
+      "volcanoTitle": "Ruapehu"
+     }
+    ]
+   },
+   "last_ok": "2026-12-23T02:37:11Z",
+   "error": null,
+   "not_meaning": "Small felt earthquakes happen most days and don't change this indicator."
   }
  ]
 }

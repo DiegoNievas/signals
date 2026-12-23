@@ -1,20 +1,14 @@
 {
- "updated_at": "2026-12-23T00:24:22Z",
+ "updated_at": "2026-12-23T02:37:11Z",
  "errors": {
-  "food": "Not read yet",
-  "geopolitics": "Not read yet",
-  "space-weather": "Not read yet",
-  "shipping": "Not read yet",
-  "fuel": "Not read yet",
-  "internet": "Not read yet",
-  "cyber": "Not read yet",
-  "nz-power": "Not read yet",
-  "nz-hazards": "Not read yet"
+  "shipping": "TypeError: unsupported operand type(s) for /: 'str' and 'int'",
+  "fuel": "HTTPError: HTTP Error 403: Forbidden",
+  "cyber": "HTTPError: HTTP Error 403: Forbidden"
  },
  "counts": {
-  "normal": 1,
+  "normal": 7,
   "watch": 0,
   "act": 0,
-  "stale": 9
+  "stale": 3
  }
 }
