@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T08:40:59Z",
+ "generated_at": "2026-12-23T09:06:25Z",
  "layers": [
   {
    "id": "global",
@@ -92,7 +92,7 @@
     "mom_pct": -1.3,
     "yoy_pct": 5.4
    },
-   "last_ok": "2026-12-23T08:40:59Z",
+   "last_ok": "2026-12-23T09:06:25Z",
    "error": null,
    "not_meaning": "It doesn't mean prices here are falling: local costs also drive supermarket prices."
   },
@@ -148,9 +148,555 @@
     "value": 119.0,
     "p90_10y": 167.7
    },
-   "last_ok": "2026-12-23T08:40:59Z",
+   "last_ok": "2026-12-23T09:06:25Z",
    "error": null,
    "not_meaning": "It doesn't mean the world is calm. It means news coverage of conflict and threats is within its usual range."
+  },
+  {
+   "id": "travel",
+   "layer": "global",
+   "area": "Overseas travel advice",
+   "source_name": "SafeTravel (Ministry of Foreign Affairs and Trade)",
+   "source_url": "https://www.safetravel.govt.nz/destinations",
+   "threshold": "Watch if MFAT raises any destination to \"Do not travel\" (level 4 of 4). Watch lasts 7 days from the first collection that shows the change.",
+   "reach": "Direct for New Zealanders overseas or planning to travel. \"Do not travel\" advice affects travel insurance and how much help MFAT can give there.",
+   "in_review_until": "2027-01-06",
+   "level": "normal",
+   "what": "MFAT advises New Zealanders not to travel to 23 destinations; the next readings will show any destination raised to Do not travel.",
+   "as_of": "2026-12-22",
+   "glance": {
+    "big": "23",
+    "label": "destinations at ‘Do not travel’",
+    "viz": {
+     "type": "bars",
+     "bad": "none",
+     "items": [
+      {
+       "label": "Do not travel",
+       "value": 23,
+       "mark": null,
+       "max": 81,
+       "text": "23"
+      },
+      {
+       "label": "Avoid non-essential",
+       "value": 11,
+       "mark": null,
+       "max": 81,
+       "text": "11"
+      },
+      {
+       "label": "Increased caution",
+       "value": 81,
+       "mark": null,
+       "max": 81,
+       "text": "81"
+      },
+      {
+       "label": "Normal precautions",
+       "value": 38,
+       "mark": null,
+       "max": 81,
+       "text": "38"
+      }
+     ]
+    },
+    "list": [
+     {
+      "title": "Afghanistan",
+      "text": "Do not travel to Afghanistan (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/afghanistan"
+     },
+     {
+      "title": "Belarus",
+      "text": "Do not travel to Belarus due to the volatile security situation caused by the Russian military action in neighbouring Ukraine and the conducting of military operations by Russian forces from Belarus and the arbitrary enforcement of local laws (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/belarus"
+     },
+     {
+      "title": "Burkina Faso",
+      "text": "Do not travel to Burkina Faso due to the volatile security situation and the high threat of kidnapping, terrorism and armed banditry (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/burkina-faso"
+     },
+     {
+      "title": "Central African Republic",
+      "text": "Do not travel to the Central African Republic (CAR) due to the unstable security situation, activities of armed rebel groups and the high level of violent crime (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/central-african-republic"
+     },
+     {
+      "title": "Democratic Republic of the Congo",
+      "text": "Do not travel to Democratic Republic of the Congo (DRC) due to the unstable security situation, ongoing armed conflict, terrorism and violent crime (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/democratic-republic-of-the-congo"
+     },
+     {
+      "title": "Haiti",
+      "text": "Do not travel to Haiti due to the high level of kidnapping, violent crime and civil unrest (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/haiti"
+     },
+     {
+      "title": "Iran",
+      "text": "Do not travel to Iran due to the volatile security situation in the region, the risk of arbitrary arrest or detention and the potential for violent civil unrest.",
+      "url": "https://www.safetravel.govt.nz/destinations/iran"
+     },
+     {
+      "title": "Iraq",
+      "text": "Do not travel to Iraq including the Kurdistan region due to the volatile and unpredictable security situation, the ongoing threat of terrorism, violent extremism and organised crime. The deteriorating security situation int he Middle East is creating risks posed by military strikes and armed conflict (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/iraq"
+     },
+     {
+      "title": "Lebanon",
+      "text": "Do not travel to Lebanon due to the volatile security situation (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/lebanon"
+     },
+     {
+      "title": "Libya",
+      "text": "Do not travel to Libya due to ongoing internal conflict and the threat of terrorism and kidnapping (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/libya"
+     },
+     {
+      "title": "Mali",
+      "text": "Do not travel to Mali due to the unpredictable security situation, the threat of terrorism and risk of kidnapping and armed banditry (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/mali"
+     },
+     {
+      "title": "Myanmar",
+      "text": "Do not travel to Myanmar (except Yangon) due to ongoing civil unrest and armed conflict (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/myanmar"
+     },
+     {
+      "title": "Niger",
+      "text": "Do not travel to Niger due to the threat of terrorism and kidnapping, the presence of armed militants and the unpredictable security situation (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/niger"
+     },
+     {
+      "title": "North Korea (Democratic People's Republic of Korea)",
+      "text": "Do not travel to North Korea due to extensive restrictions placed on foreigners, serious risk of arrest and detention, and an uncertain security situation that could change with very little warning. The security situation on the Korean Peninsula remains volatile – technically North Korea and South Korea are still at war (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/north-korea"
+     },
+     {
+      "title": "Russia (Russian Federation)",
+      "text": "Do not travel to Russia due to the potential for the security situation to deteriorate with little warning (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/russia"
+     },
+     {
+      "title": "Saudi Arabia",
+      "text": "Do not travel to Saudi Arabia due to military conflict and ongoing missile and drone strikes (Level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/saudi-arabia"
+     },
+     {
+      "title": "Somalia",
+      "text": "Do not travel to Somalia, including Somaliland. New Zealanders currently in Somalia are advised to leave. There is a significant threat from terrorism, kidnapping, armed conflict and a high level of violent crime throughout the country (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/somalia"
+     },
+     {
+      "title": "South Sudan",
+      "text": "Do not travel to South Sudan due to ongoing armed conflict, inter-ethnic violence and violent crime (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/south-sudan"
+     },
+     {
+      "title": "Sudan",
+      "text": "Do not travel to Sudan due to armed conflict, civil unrest, terrorism and kidnapping (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/sudan"
+     },
+     {
+      "title": "Syria",
+      "text": "Do not travel to Syria due to the extremely dangerous security situation (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/syria"
+     },
+     {
+      "title": "Ukraine",
+      "text": "Do not Travel to Ukraine due to Russia’s invasion and ongoing military aggression (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/ukraine"
+     },
+     {
+      "title": "Venezuela",
+      "text": "Do not travel to Venezuela due to the state of emergency following the earthquake on 24 June 2026, the unstable political and economic situation, risk of arbitrary detention, ongoing high levels of violent crime, the potential for violent civil unrest, and shortages of food, medicine and other basic supplies (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/venezuela"
+     },
+     {
+      "title": "Yemen",
+      "text": "Do not travel to Yemen (including the island of Socotra). The ongoing conflict and the extreme threat of terrorism and kidnapping presents a significant risk to New Zealanders in Yemen (level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/yemen"
+     }
+    ],
+    "list_title": "Do not travel, in MFAT’s words"
+   },
+   "details": {
+    "counts": {
+     "avoid": 23,
+     "high": 11,
+     "medium": 81,
+     "low": 38,
+     "normal": 69
+    },
+    "levels": {
+     "Afghanistan": "avoid",
+     "Albania": "medium",
+     "Algeria": "medium",
+     "American Samoa": "normal",
+     "Andorra": "normal",
+     "Angola": "medium",
+     "Anguilla": "normal",
+     "Antarctica": "medium",
+     "Antigua and Barbuda": "normal",
+     "Argentina": "low",
+     "Armenia": "low",
+     "Aruba": "normal",
+     "Australia": "low",
+     "Austria": "low",
+     "Azerbaijan": "medium",
+     "Bahamas": "normal",
+     "Bahrain": "high",
+     "Bangladesh": "medium",
+     "Barbados": "normal",
+     "Belarus": "avoid",
+     "Belgium": "medium",
+     "Belize": "medium",
+     "Benin": "normal",
+     "Bermuda": "normal",
+     "Bhutan": "normal",
+     "Bolivia": "medium",
+     "Bosnia and Herzegovina": "normal",
+     "Botswana": "normal",
+     "Brazil": "medium",
+     "British Virgin Islands": "normal",
+     "Brunei Darussalam": "low",
+     "Bulgaria": "normal",
+     "Burkina Faso": "avoid",
+     "Burundi": "high",
+     "Cabo Verde": "normal",
+     "Cambodia": "medium",
+     "Cameroon": "medium",
+     "Canada": "low",
+     "Cayman Islands": "normal",
+     "Central African Republic": "avoid",
+     "Chad": "high",
+     "Chile": "medium",
+     "China": "medium",
+     "Colombia": "medium",
+     "Comoros": "normal",
+     "Cook Islands": "low",
+     "Costa Rica": "medium",
+     "Côte d’Ivoire (Ivory Coast)": "medium",
+     "Croatia": "low",
+     "Cuba": "high",
+     "Cyprus": "medium",
+     "Czech Republic": "normal",
+     "Democratic Republic of the Congo": "avoid",
+     "Denmark": "low",
+     "Djibouti": "medium",
+     "Dominica": "normal",
+     "Dominican Republic": "normal",
+     "Ecuador": "medium",
+     "Egypt": "medium",
+     "El Salvador": "medium",
+     "Equatorial Guinea": "normal",
+     "Eritrea": "high",
+     "Estonia": "normal",
+     "Eswatini": "normal",
+     "Ethiopia": "high",
+     "Federated States of Micronesia": "normal",
+     "Fiji": "low",
+     "Finland": "low",
+     "France": "medium",
+     "French Guiana": "normal",
+     "French Polynesia": "low",
+     "Gabon": "normal",
+     "Georgia": "medium",
+     "Germany": "medium",
+     "Ghana": "medium",
+     "Gibraltar": "normal",
+     "Greece": "low",
+     "Greenland": "normal",
+     "Grenada": "normal",
+     "Guadeloupe": "normal",
+     "Guam": "low",
+     "Guatemala": "medium",
+     "Guinea": "medium",
+     "Guinea-Bissau": "medium",
+     "Guyana": "medium",
+     "Haiti": "avoid",
+     "Honduras": "medium",
+     "Hong Kong": "medium",
+     "Hungary": "low",
+     "Iceland": "low",
+     "India": "medium",
+     "Indonesia": "medium",
+     "Iran": "avoid",
+     "Iraq": "avoid",
+     "Ireland": "low",
+     "Israel and the Occupied Palestinian Territories": "high",
+     "Italy": "medium",
+     "Jamaica": "medium",
+     "Japan": "low",
+     "Jordan": "medium",
+     "Kazakhstan": "medium",
+     "Kenya": "medium",
+     "Kiribati": "normal",
+     "Kosovo": "medium",
+     "Kuwait": "high",
+     "Kyrgyzstan": "medium",
+     "Laos": "low",
+     "Latvia": "normal",
+     "Lebanon": "avoid",
+     "Lesotho": "normal",
+     "Liberia": "medium",
+     "Libya": "avoid",
+     "Liechtenstein": "normal",
+     "Lithuania": "normal",
+     "Luxembourg": "low",
+     "Macau (China)": "normal",
+     "Madagascar": "medium",
+     "Malawi": "normal",
+     "Malaysia": "low",
+     "Maldives": "medium",
+     "Mali": "avoid",
+     "Malta": "normal",
+     "Marshall Islands": "normal",
+     "Martinique": "normal",
+     "Mauritania": "high",
+     "Mauritius": "low",
+     "Mayotte": "normal",
+     "Mexico": "medium",
+     "Moldova": "medium",
+     "Monaco": "normal",
+     "Mongolia": "normal",
+     "Montenegro": "normal",
+     "Montserrat": "normal",
+     "Morocco": "medium",
+     "Mozambique": "medium",
+     "Myanmar": "avoid",
+     "Namibia": "normal",
+     "Nepal": "medium",
+     "Netherlands": "medium",
+     "Netherlands Antilles": "normal",
+     "New Caledonia": "medium",
+     "Nicaragua ": "medium",
+     "Niger": "avoid",
+     "Nigeria": "high",
+     "Niue": "low",
+     "North Korea (Democratic People's Republic of Korea)": "avoid",
+     "North Macedonia ": "normal",
+     "Northern Mariana Islands": "normal",
+     "Norway": "low",
+     "Oman": "medium",
+     "Pakistan": "high",
+     "Palau": "normal",
+     "Panama": "medium",
+     "Papua New Guinea ": "medium",
+     "Paraguay": "normal",
+     "Peru": "medium",
+     "Philippines": "medium",
+     "Poland ": "low",
+     "Portugal": "low",
+     "Puerto Rico": "normal",
+     "Qatar": "medium",
+     "Republic of Naoero": "normal",
+     "Republic of the Congo": "medium",
+     "Romania": "low",
+     "Russia (Russian Federation)": "avoid",
+     "Rwanda": "low",
+     "Saint Kitts and Nevis": "normal",
+     "Samoa": "low",
+     "San Marino": "normal",
+     "Sao Tome and Principe": "normal",
+     "Saudi Arabia": "avoid",
+     "Senegal": "medium",
+     "Serbia": "low",
+     "Seychelles": "normal",
+     "Sierra Leone": "medium",
+     "Singapore": "low",
+     "Slovakia (Slovak Republic)": "low",
+     "Slovenia": "normal",
+     "Solomon Islands": "medium",
+     "Somalia": "avoid",
+     "South Africa": "medium",
+     "South Korea (Republic of Korea)": "low",
+     "South Sudan": "avoid",
+     "Spain": "medium",
+     "Sri Lanka": "medium",
+     "St. Lucia": "normal",
+     "St. Vincent and the Grenadines": "normal",
+     "Sudan": "avoid",
+     "Suriname": "normal",
+     "Sweden": "medium",
+     "Switzerland": "low",
+     "Syria": "avoid",
+     "Taiwan": "low",
+     "Tajikistan": "medium",
+     "Tanzania": "medium",
+     "Thailand": "medium",
+     "The Gambia": "medium",
+     "Timor-Leste": "medium",
+     "Togo": "normal",
+     "Tokelau": "normal",
+     "Tonga": "low",
+     "Trinidad and Tobago": "medium",
+     "Tunisia": "medium",
+     "Türkiye": "medium",
+     "Turkmenistan": "normal",
+     "Turks and Caicos": "normal",
+     "Tuvalu": "normal",
+     "Uganda": "medium",
+     "Ukraine": "avoid",
+     "United Arab Emirates": "medium",
+     "United Kingdom": "medium",
+     "United States of America": "medium",
+     "Uruguay": "normal",
+     "Uzbekistan": "medium",
+     "Vanuatu": "low",
+     "Venezuela": "avoid",
+     "Viet Nam": "low",
+     "Virgin Islands, US": "normal",
+     "Wallis and Futuna": "normal",
+     "Yemen": "avoid",
+     "Zambia": "medium",
+     "Zimbabwe": "medium"
+    },
+    "raised": [],
+    "do_not_travel": [
+     {
+      "name": "Afghanistan",
+      "url": "https://www.safetravel.govt.nz/destinations/afghanistan",
+      "updated": "27 July 2026",
+      "reason": "Do not travel to Afghanistan (level 4 of 4)."
+     },
+     {
+      "name": "Belarus",
+      "url": "https://www.safetravel.govt.nz/destinations/belarus",
+      "updated": "23 September 2025",
+      "reason": "Do not travel to Belarus due to the volatile security situation caused by the Russian military action in neighbouring Ukraine and the conducting of military operations by Russian forces from Belarus and the arbitrary enforcement of local laws (level 4 of 4)."
+     },
+     {
+      "name": "Burkina Faso",
+      "url": "https://www.safetravel.govt.nz/destinations/burkina-faso",
+      "updated": "24 July 2025",
+      "reason": "Do not travel to Burkina Faso due to the volatile security situation and the high threat of kidnapping, terrorism and armed banditry (level 4 of 4)."
+     },
+     {
+      "name": "Central African Republic",
+      "url": "https://www.safetravel.govt.nz/destinations/central-african-republic",
+      "updated": "24 July 2025",
+      "reason": "Do not travel to the Central African Republic (CAR) due to the unstable security situation, activities of armed rebel groups and the high level of violent crime (level 4 of 4)."
+     },
+     {
+      "name": "Democratic Republic of the Congo",
+      "url": "https://www.safetravel.govt.nz/destinations/democratic-republic-of-the-congo",
+      "updated": "24 August 2026",
+      "reason": "Do not travel to Democratic Republic of the Congo (DRC) due to the unstable security situation, ongoing armed conflict, terrorism and violent crime (level 4 of 4)."
+     },
+     {
+      "name": "Haiti",
+      "url": "https://www.safetravel.govt.nz/destinations/haiti",
+      "updated": "24 July 2025",
+      "reason": "Do not travel to Haiti due to the high level of kidnapping, violent crime and civil unrest (level 4 of 4)."
+     },
+     {
+      "name": "Iran",
+      "url": "https://www.safetravel.govt.nz/destinations/iran",
+      "updated": "04 August 2026",
+      "reason": "Do not travel to Iran due to the volatile security situation in the region, the risk of arbitrary arrest or detention and the potential for violent civil unrest."
+     },
+     {
+      "name": "Iraq",
+      "url": "https://www.safetravel.govt.nz/destinations/iraq",
+      "updated": "08 June 2026",
+      "reason": "Do not travel to Iraq including the Kurdistan region due to the volatile and unpredictable security situation, the ongoing threat of terrorism, violent extremism and organised crime. The deteriorating security situation int he Middle East is creating risks posed by military strikes and armed conflict (level 4 of 4)."
+     },
+     {
+      "name": "Lebanon",
+      "url": "https://www.safetravel.govt.nz/destinations/lebanon",
+      "updated": "25 June 2026",
+      "reason": "Do not travel to Lebanon due to the volatile security situation (level 4 of 4)."
+     },
+     {
+      "name": "Libya",
+      "url": "https://www.safetravel.govt.nz/destinations/libya",
+      "updated": "16 September 2025",
+      "reason": "Do not travel to Libya due to ongoing internal conflict and the threat of terrorism and kidnapping (level 4 of 4)."
+     },
+     {
+      "name": "Mali",
+      "url": "https://www.safetravel.govt.nz/destinations/mali",
+      "updated": "05 June 2026",
+      "reason": "Do not travel to Mali due to the unpredictable security situation, the threat of terrorism and risk of kidnapping and armed banditry (level 4 of 4)."
+     },
+     {
+      "name": "Myanmar",
+      "url": "https://www.safetravel.govt.nz/destinations/myanmar",
+      "updated": "04 September 2026",
+      "reason": "Do not travel to Myanmar (except Yangon) due to ongoing civil unrest and armed conflict (level 4 of 4)."
+     },
+     {
+      "name": "Niger",
+      "url": "https://www.safetravel.govt.nz/destinations/niger",
+      "updated": "02 July 2026",
+      "reason": "Do not travel to Niger due to the threat of terrorism and kidnapping, the presence of armed militants and the unpredictable security situation (level 4 of 4)."
+     },
+     {
+      "name": "North Korea (Democratic People's Republic of Korea)",
+      "url": "https://www.safetravel.govt.nz/destinations/north-korea",
+      "updated": "03 October 2023",
+      "reason": "Do not travel to North Korea due to extensive restrictions placed on foreigners, serious risk of arrest and detention, and an uncertain security situation that could change with very little warning. The security situation on the Korean Peninsula remains volatile – technically North Korea and South Korea are still at war (level 4 of 4)."
+     },
+     {
+      "name": "Russia (Russian Federation)",
+      "url": "https://www.safetravel.govt.nz/destinations/russia",
+      "updated": "17 August 2026",
+      "reason": "Do not travel to Russia due to the potential for the security situation to deteriorate with little warning (level 4 of 4)."
+     },
+     {
+      "name": "Saudi Arabia",
+      "url": "https://www.safetravel.govt.nz/destinations/saudi-arabia",
+      "updated": "14 October 2026",
+      "reason": "Do not travel to Saudi Arabia due to military conflict and ongoing missile and drone strikes (Level 4 of 4)."
+     },
+     {
+      "name": "Somalia",
+      "url": "https://www.safetravel.govt.nz/destinations/somalia",
+      "updated": "24 July 2025",
+      "reason": "Do not travel to Somalia, including Somaliland. New Zealanders currently in Somalia are advised to leave. There is a significant threat from terrorism, kidnapping, armed conflict and a high level of violent crime throughout the country (level 4 of 4)."
+     },
+     {
+      "name": "South Sudan",
+      "url": "https://www.safetravel.govt.nz/destinations/south-sudan",
+      "updated": "22 May 2026",
+      "reason": "Do not travel to South Sudan due to ongoing armed conflict, inter-ethnic violence and violent crime (level 4 of 4)."
+     },
+     {
+      "name": "Sudan",
+      "url": "https://www.safetravel.govt.nz/destinations/sudan",
+      "updated": "16 September 2025",
+      "reason": "Do not travel to Sudan due to armed conflict, civil unrest, terrorism and kidnapping (level 4 of 4)."
+     },
+     {
+      "name": "Syria",
+      "url": "https://www.safetravel.govt.nz/destinations/syria",
+      "updated": "29 April 2025",
+      "reason": "Do not travel to Syria due to the extremely dangerous security situation (level 4 of 4)."
+     },
+     {
+      "name": "Ukraine",
+      "url": "https://www.safetravel.govt.nz/destinations/ukraine",
+      "updated": "05 October 2026",
+      "reason": "Do not Travel to Ukraine due to Russia’s invasion and ongoing military aggression (level 4 of 4)."
+     },
+     {
+      "name": "Venezuela",
+      "url": "https://www.safetravel.govt.nz/destinations/venezuela",
+      "updated": "25 June 2026",
+      "reason": "Do not travel to Venezuela due to the state of emergency following the earthquake on 24 June 2026, the unstable political and economic situation, risk of arbitrary detention, ongoing high levels of violent crime, the potential for violent civil unrest, and shortages of food, medicine and other basic supplies (level 4 of 4)."
+     },
+     {
+      "name": "Yemen",
+      "url": "https://www.safetravel.govt.nz/destinations/yemen",
+      "updated": "22 May 2026",
+      "reason": "Do not travel to Yemen (including the island of Socotra). The ongoing conflict and the extreme threat of terrorism and kidnapping presents a significant risk to New Zealanders in Yemen (level 4 of 4)."
+     }
+    ]
+   },
+   "last_ok": "2026-12-23T09:06:25Z",
+   "error": null,
+   "not_meaning": "It doesn't mean everywhere is safe. Many destinations already carry \"Do not travel\" advice; this light changes only when one is added."
   },
   {
    "id": "space-weather",
@@ -162,7 +708,7 @@
    "reach": "Direct but rare. Strong geomagnetic storms can affect power grids, GPS and radio everywhere, including New Zealand.",
    "level": "normal",
    "what": "Now: geomagnetic G0, solar radiation S0, radio blackout R0. Highest geomagnetic level forecast for the next three days: G1.",
-   "as_of": "2026-12-23T08:39:00Z",
+   "as_of": "2026-12-23T09:05:00Z",
    "glance": {
     "big": "G0",
     "label": "geomagnetic now; G1 forecast",
@@ -200,7 +746,7 @@
     "R": 0,
     "G_forecast_max": 1
    },
-   "last_ok": "2026-12-23T08:40:59Z",
+   "last_ok": "2026-12-23T09:06:25Z",
    "error": null,
    "not_meaning": "Minor storms (G1 and G2) are common and bring auroras, not disruption."
   },
@@ -265,7 +811,7 @@
      "Strait of Hormuz"
     ]
    },
-   "last_ok": "2026-12-23T08:40:59Z",
+   "last_ok": "2026-12-23T09:06:25Z",
    "error": null,
    "not_meaning": "It doesn't mean shortages here. Ships reroute; the usual effect is cost and delay, not empty shelves."
   },
@@ -296,7 +842,7 @@
    "reach": "New Zealand reaches the rest of the internet through a handful of undersea cables. Banking, payments and many services depend on them.",
    "level": "normal",
    "what": "IODA: 0 country-level outage events in the last 24 hours.",
-   "as_of": "2026-12-23T08:40:59Z",
+   "as_of": "2026-12-23T09:06:25Z",
    "glance": {
     "big": "0",
     "label": "national outages detected, last 24 hours",
@@ -306,7 +852,7 @@
     "events": 0,
     "ioda": []
    },
-   "last_ok": "2026-12-23T08:40:59Z",
+   "last_ok": "2026-12-23T09:06:25Z",
    "error": null,
    "not_meaning": "It doesn't cover outages at a single provider or in one town, which these national measures can miss."
   },
@@ -320,7 +866,7 @@
    "reach": "Direct and fast. Cyber incidents reach New Zealand organisations within hours, wherever the attacker is.",
    "level": "watch",
    "what": "7 confirmed incidents in New Zealand in the last 7 days on the tracker; NCSC NZ alerts could not be read this time.",
-   "as_of": "2026-12-23T08:40:59Z",
+   "as_of": "2026-12-23T09:06:25Z",
    "glance": {
     "big": "7",
     "label": "confirmed NZ incidents in 7 days (watch at 2)",
@@ -367,7 +913,7 @@
     "ncsc": [],
     "ncsc_error": "HTTP Error 403: Forbidden"
    },
-   "last_ok": "2026-12-23T08:40:59Z",
+   "last_ok": "2026-12-23T09:06:25Z",
    "error": null,
    "not_meaning": "It doesn't mean you are at risk. Most incidents affect one organisation's data or services; follow any advice from that organisation."
   },
@@ -381,7 +927,7 @@
    "reach": "This is New Zealand's national grid, run by Transpower.",
    "level": "normal",
    "what": "No low residual, grid emergency or warning notices from Transpower in the last 72 hours.",
-   "as_of": "2026-12-23T08:40:59Z",
+   "as_of": "2026-12-23T09:06:25Z",
    "glance": {
     "big": "0",
     "label": "grid warnings in the last 72 hours; last one 19 Aug",
@@ -485,7 +1031,7 @@
      "date": "2026-08-19T02:54:42Z"
     }
    },
-   "last_ok": "2026-12-23T08:40:59Z",
+   "last_ok": "2026-12-23T09:06:25Z",
    "error": null,
    "not_meaning": "It doesn't cover local outages from storms or faults, which your lines company reports."
   },
@@ -499,7 +1045,7 @@
    "reach": "New Zealand's own earthquakes and volcanoes, measured by GeoNet.",
    "level": "normal",
    "what": "No strong earthquakes (MMI 6 or more) in the last 24 hours; no volcano at alert level 3 or higher (White Island level 2, Ruapehu level 1).",
-   "as_of": "2026-12-23T08:40:59Z",
+   "as_of": "2026-12-23T09:06:25Z",
    "glance": {
     "big": "0",
     "label": "strong earthquakes in 24 hours; volcano alert levels:",
@@ -545,7 +1091,7 @@
      }
     ]
    },
-   "last_ok": "2026-12-23T08:40:59Z",
+   "last_ok": "2026-12-23T09:06:25Z",
    "error": null,
    "not_meaning": "Small felt earthquakes happen most days and don't change this indicator."
   }
