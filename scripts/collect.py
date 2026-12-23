@@ -461,6 +461,8 @@ def cyber(prev, manual):
         page = get_source("https://www.ncsc.govt.nz/alerts/", "ncsc-alerts")[0].decode("utf-8", "replace")
         alerts = links(page, "https://www.ncsc.govt.nz/alerts/", "/alerts/")
         alerts = [a for a in alerts if urllib.parse.urlparse(a["url"]).path.rstrip("/") != "/alerts"][:10]
+        for a in alerts:  # card titles start with their category, e.g. "Vulnerability alerts CVE-…"
+            a["title"] = re.sub(r"^(?:[A-Z][a-z]+ )?alerts?\s+", "", a["title"])
         if not alerts:
             raise RuntimeError("no alerts found on the NCSC NZ page")
     except Exception as e:
