@@ -1,0 +1,15 @@
+{
+ "cards": [
+  {
+   "id": "mers-china-2026-12",
+   "added": "2026-12-23",
+   "expires": "2027-01-22",
+   "heard": "\"Deadly virus that kills one in three detected in China\"",
+   "seen_in": "7NEWS, Instagram",
+   "source_says": "China has confirmed 3 MERS cases in Urumqi, Xinjiang, with 1 death. None of the 367 contacts traced has been infected. The WHO sees no evidence of sustained person-to-person spread and is not recommending travel or trade restrictions. \"One in three\" is MERS's long-standing fatality rate, not a new finding.",
+   "risk_nz": "Very low. There is no onward spread and no direct travel link.",
+   "would_change": "The WHO reporting cases spreading between people with no animal exposure.",
+   "sources": [{"name": "Newsweek, citing the WHO", "url": "https://newsweek.com/china-reports-first-mers-cases-since-2015-one-dead-as-mystery-deepens-12844228"}]
+  }
+ ]
+}

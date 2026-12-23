@@ -1,0 +1,20 @@
+{
+ "updated_at": "2026-12-23T00:24:22Z",
+ "errors": {
+  "food": "Not read yet",
+  "geopolitics": "Not read yet",
+  "space-weather": "Not read yet",
+  "shipping": "Not read yet",
+  "fuel": "Not read yet",
+  "internet": "Not read yet",
+  "cyber": "Not read yet",
+  "nz-power": "Not read yet",
+  "nz-hazards": "Not read yet"
+ },
+ "counts": {
+  "normal": 1,
+  "watch": 0,
+  "act": 0,
+  "stale": 9
+ }
+}
