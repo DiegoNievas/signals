@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T06:56:56Z",
+ "updated_at": "2026-12-23T08:40:59Z",
  "errors": {
   "fuel": "RuntimeError: MBIE's site refuses automated requests (HTTP 403 from its bot protection)"
  },
