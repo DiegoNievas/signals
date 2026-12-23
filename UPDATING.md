@@ -68,3 +68,12 @@ A card is added only after its primary source has been opened. Each card has: th
 ## Wave 2
 
 Added one at a time, each shown as "in review" for two weeks. Added so far: overseas travel advice (MFAT SafeTravel) and WHO outbreaks, both on 23 December 2026. Still to come: tech blocs (chip export controls, data localisation laws, national AI or cloud mandates, platform or app bans, confirmed national AI choices by major companies), trade and sanctions, undersea cables, NZ water, NZ health, NZ payments.
+
+## The Desk (restricted)
+
+`/desk/` is a working view for invited readers only (Netlify Identity, role `desk`; anyone else is sent to `/signin/`). It never changes the public signals.
+
+- **Early warning, trial signals, system health** come from the collector (`scripts/desk.py`) and are written to `desk/data/`. Those files are also in this public repo, so nothing in them may be secret.
+- **Trial signals** (`TRIALS` in `scripts/desk.py`) are candidates being tested. A trial never feeds the public page; promoting one to a public signal is a threshold decision for Diego, made in indicators.py and this file together.
+- **Assessment and Being checked** are private notes kept outside the repo (`~/Claude/signals-desk/`) and uploaded with `python3 scripts/desk_notes.py <file> assessment|leads` to Netlify Blobs. They are judgement and unchecked reports: keep them labelled as such, cite the facts they draw on, and never copy them onto the public page.
+- Access: invite people in Netlify → Identity. Only invited accounts get the `desk` role (`netlify/functions/identity-signup.mjs`).

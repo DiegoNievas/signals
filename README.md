@@ -12,3 +12,4 @@ Confirmed signals, NZ context, no catastrophising. A calm, source-checked view o
 Not an official warning service. In an emergency follow NEMA and Civil Defence, or call 111.
 
 Related: the [cyber incident tracker](https://cyber.diegonievas.com/), which also feeds the cyber indicator here.
+- After editing assets/*.css or *.js (or rebuilding assets/login.js with `npm run build:login`), run `python3 scripts/stamp.py`.

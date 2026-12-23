@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signals Desk: sign in</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="/assets/site.css?v=9f35ec4352">
+<link rel="stylesheet" href="/assets/desk.css?v=bbf1d7f0ff">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<div class="notice" role="note">
+  <strong>Not an official warning service.</strong> In an emergency follow <a href="https://www.civildefence.govt.nz/">NEMA and Civil Defence</a>, or call 111.
+</div>
+<div class="wrap narrow">
+  <header>
+    <p class="kicker"><a href="/">Signals</a> <span>· Desk</span></p>
+    <h1>The Desk</h1>
+    <p class="lede">A restricted working view behind the public page: how close each signal is to its line, assessments, leads still being checked, trial signals and system health. It is invitation only.</p>
+  </header>
+  <section class="dcard">
+    <form id="bf-form" autocomplete="on">
+      <h2 id="bf-title">Sign in</h2>
+      <label id="bf-email-row">Email<input id="bf-email" type="email" autocomplete="username" required></label>
+      <label>Password<input id="bf-pass" type="password" autocomplete="current-password" required></label>
+      <div class="row"><button class="btn" id="bf-submit" type="submit">Sign in</button><button class="linkbtn" id="bf-forgot" type="button">Forgot password</button></div>
+    </form>
+    <div id="bf-in" hidden>
+      <p>Signed in as <b id="bf-who"></b>.</p>
+      <p id="bf-open" hidden><a class="btn" href="/desk/">Open the Desk</a></p>
+      <p id="bf-noaccess" class="bad" hidden>This account hasn't been given access to the Desk. Ask Diego to grant it, then sign out and back in.</p>
+      <button class="linkbtn" id="bf-out" type="button">Sign out</button>
+    </div>
+    <p id="bf-msg" class="dnote" role="status"></p>
+  </section>
+</div>
+<script src="/assets/login.js?v=c678e47795"></script>
+</body>
+</html>

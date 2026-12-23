@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signals Desk</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="/assets/site.css?v=9f35ec4352">
+<link rel="stylesheet" href="/assets/desk.css?v=bbf1d7f0ff">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<div class="notice" role="note">
+  <strong>Not an official warning service.</strong> In an emergency follow <a href="https://www.civildefence.govt.nz/">NEMA and Civil Defence</a>, or call 111.
+</div>
+<div class="wrap">
+  <header>
+    <p class="kicker"><a href="/">Signals</a> <span>· Desk · restricted</span></p>
+    <h1>The Desk</h1>
+    <p class="lede">The working view behind the public page. Sections marked <span class="tagx assess">Assessment</span> or <span class="tagx lead">Unconfirmed</span> are judgement or unchecked reports, not facts, and never feed the public signals.</p>
+    <nav class="dnav" aria-label="Desk sections"><a href="#early">Early warning</a><a href="#assess">Assessment</a><a href="#leads">Being checked</a><a href="#trials">Trial signals</a><a href="#health">System health</a><a href="/signin/">Account</a></nav>
+    <p class="upd">Data from <span id="upd">—</span> NZ time</p>
+  </header>
+
+  <section id="early" class="dsec">
+    <h2>1 · Early warning</h2>
+    <p class="sub">Every figure against its written line, closest first. The marker on each bar is the line; the faint tick shows about a week ago.</p>
+    <div id="early-list" class="dgrid"></div>
+  </section>
+
+  <section id="assess" class="dsec">
+    <h2>2 · Assessment <span class="tagx assess">Assessment, not fact</span></h2>
+    <p class="sub">What the signals could mean for New Zealand: plausible next steps, exposure and links between signals.</p>
+    <div id="assess-body" class="dcard"></div>
+  </section>
+
+  <section id="leads" class="dsec">
+    <h2>3 · Being checked <span class="tagx lead">Unconfirmed</span></h2>
+    <p class="sub">Reports going round that aren't confirmed yet: where they were seen and what would confirm them.</p>
+    <div id="leads-body"></div>
+  </section>
+
+  <section id="trials" class="dsec">
+    <h2>4 · Trial signals</h2>
+    <p class="sub">Candidate signals running quietly. They never change the public page; each is here to test whether it should.</p>
+    <div id="trials-list" class="dgrid"></div>
+  </section>
+
+  <section id="health" class="dsec">
+    <h2>5 · System health</h2>
+    <p class="sub">Each source's last good read, recent failures, and every level change.</p>
+    <div class="dcols"><div class="dcard"><h3>Sources</h3><div id="health-sources"></div></div>
+    <div class="dcard"><h3>Level changes</h3><div id="health-changes"></div><h3>Recent runs</h3><div id="health-runs"></div></div></div>
+  </section>
+  <p class="credit">Signals Desk · <a href="/">Back to the public page</a></p>
+</div>
+<script src="/assets/desk.js?v=47c09c4b47"></script>
+</body>
+</html>

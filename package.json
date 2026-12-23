@@ -1,0 +1,15 @@
+{
+  "name": "signals",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:login": "esbuild src/login.src.js --bundle --minify --format=iife --target=es2019 --outfile=assets/login.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.13",
+    "@netlify/identity": "2.0.1"
+  }
+}

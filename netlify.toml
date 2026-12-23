@@ -2,6 +2,25 @@
   publish = "."
   command = ""
 
+# The Desk: only signed-in Identity users with the "desk" role. Everyone else goes to the sign-in page.
+# Keep these rules first. Its private notes come from /api/desk-notes, which checks the role itself.
+[[redirects]]
+  from = "/desk/*"
+  to = "/desk/:splat"
+  status = 200
+  force = true
+  conditions = {Role = ["desk"]}
+[[redirects]]
+  from = "/desk/*"
+  to = "/signin/?locked=1"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/desk"
+  to = "/desk/"
+  status = 301
+  force = true
+
 # Only the site itself is public: block repo files that aren't part of it.
 [[redirects]]
   from = "/scripts/*"
@@ -39,6 +58,31 @@
   status = 404
   force = true
 
+[[redirects]]
+  from = "/src/*"
+  to = "/404.html"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/node_modules/*"
+  to = "/404.html"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/package.json"
+  to = "/404.html"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/package-lock.json"
+  to = "/404.html"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/.gitignore"
+  to = "/404.html"
+  status = 404
+  force = true
 [[headers]]
   for = "/*"
   [headers.values]
@@ -53,3 +97,9 @@
   for = "/data/*"
   [headers.values]
     Cache-Control = "public, max-age=300, must-revalidate"
+
+[[headers]]
+  for = "/desk/*"
+  [headers.values]
+    Cache-Control = "private, no-store"
+    X-Robots-Tag = "noindex"

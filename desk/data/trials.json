@@ -1,0 +1,238 @@
+{
+ "updated_at": "2026-12-23T10:19:11Z",
+ "trials": [
+  {
+   "id": "travel-l3",
+   "name": "Travel advice: level 3 raises",
+   "source_name": "SafeTravel (MFAT)",
+   "source_url": "https://www.safetravel.govt.nz/destinations",
+   "rule": "Watch if MFAT raises any destination to level 3 (Avoid non-essential travel) or level 4 in the last 7 days.",
+   "why": "Tests whether the public travel signal should also count level 3 raises.",
+   "level": "normal",
+   "what": "No destination raised to level 3 or 4 in the last 7 days. 11 destinations are at level 3.",
+   "glance": {
+    "big": "0",
+    "label": "raised to level 3 or 4, last 7 days"
+   },
+   "raised": [],
+   "last_ok": "2026-12-23T10:19:11Z",
+   "error": null
+  },
+  {
+   "id": "who-any-high",
+   "name": "Outbreaks: high risk at any level",
+   "source_name": "WHO Disease Outbreak News",
+   "source_url": "https://www.who.int/emergencies/disease-outbreak-news",
+   "rule": "Watch if a WHO report from the last 30 days rates any risk high or very high, at national, regional or country-group level.",
+   "why": "Tests whether outbreaks like Ebola, which WHO rates by country group rather than globally, should count.",
+   "level": "watch",
+   "what": "2 reports in the last 30 days rate a risk high or very high somewhere.",
+   "glance": {
+    "big": "2",
+    "label": "WHO reports with a high or very high risk, any level, 30 days",
+    "list": [
+     {
+      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (2026-12-18)",
+      "text": "The risk in the Democratic Republic of the Congo, the only State Party with currently documented community transmission, remains very high , reflecting the intensity and geographic expansion of the outbreak, ongoing undetected transmission, community deaths, health-care transmission, insecurity, laboratory constraints, gaps in community engagement and funding, and the continued potential for national spread.",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+     },
+     {
+      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (2026-12-04)",
+      "text": "The risk in the Democratic Republic of the Congo, the only State Party with currently documented community transmission, remains very high , reflecting the intensity and geographic expansion of the outbreak, ongoing undetected transmission, community deaths, health-care transmission, insecurity, laboratory constraints, gaps in community engagement and funding, and the continued potential for national spread.",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+     }
+    ]
+   },
+   "reports": [
+    {
+     "id": "2026-DON638",
+     "title": "Middle East respiratory syndrome (MERS) - China",
+     "date": "2026-12-20",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+     "quote": null
+    },
+    {
+     "id": "2026-DON634",
+     "title": "Nipah virus infection-India",
+     "date": "2026-12-19",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+     "quote": null
+    },
+    {
+     "id": "2026-DON633",
+     "title": "Mpox clade Ia-Germany",
+     "date": "2026-12-18",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+     "quote": null
+    },
+    {
+     "id": "2026-DON637",
+     "title": "Yellow fever - WHO African Region",
+     "date": "2026-12-18",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
+     "quote": null
+    },
+    {
+     "id": "2026-DON636",
+     "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+     "date": "2026-12-18",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+     "quote": "The risk in the Democratic Republic of the Congo, the only State Party with currently documented community transmission, remains very high , reflecting the intensity and geographic expansion of the outbreak, ongoing undetected transmission, community deaths, health-care transmission, insecurity, laboratory constraints, gaps in community engagement and funding, and the continued potential for national spread."
+    },
+    {
+     "id": "2026-DON635",
+     "title": "WHO’s Global Public Health Intelligence Activities – 2025",
+     "date": "2026-12-15",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
+     "quote": null
+    },
+    {
+     "id": "2026-DON632",
+     "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+     "date": "2026-12-04",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+     "quote": "The risk in the Democratic Republic of the Congo, the only State Party with currently documented community transmission, remains very high , reflecting the intensity and geographic expansion of the outbreak, ongoing undetected transmission, community deaths, health-care transmission, insecurity, laboratory constraints, gaps in community engagement and funding, and the continued potential for national spread."
+    },
+    {
+     "id": "2026-DON631",
+     "title": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
+     "date": "2026-12-03",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+     "quote": null
+    },
+    {
+     "id": "2026-DON629",
+     "title": "Influenza A(H5N1) - United States of America",
+     "date": "2026-11-24",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629",
+     "quote": null
+    },
+    {
+     "id": "2026-DON628",
+     "title": "Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic",
+     "date": "2026-11-23",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628",
+     "quote": null
+    }
+   ],
+   "last_ok": "2026-12-23T10:19:11Z",
+   "error": null
+  },
+  {
+   "id": "gpr-daily",
+   "name": "Geopolitical tension, daily",
+   "source_name": "Daily Geopolitical Risk Index (Caldara and Iacoviello)",
+   "source_url": "https://www.matteoiacoviello.com/gpr.htm",
+   "rule": "Watch if the 7-day average of the daily index is above the 90th percentile of 7-day averages over the previous ten years.",
+   "why": "Tests a faster version of the monthly tension signal.",
+   "level": "normal",
+   "what": "7-day average 158 to 2026-12-21; the 90th percentile of the previous ten years is 166.",
+   "glance": {
+    "big": "158",
+    "label": "7-day average to 2026-12-21 (line 166)",
+    "viz": {
+     "type": "spark",
+     "points": [
+      149.2,
+      150.3,
+      162.9,
+      165.2,
+      164.9,
+      166.8,
+      168.5,
+      158.6,
+      162.8,
+      163.6,
+      166.2,
+      167.0,
+      160.4,
+      160.6,
+      158.9,
+      156.5,
+      145.9,
+      144.7,
+      141.5,
+      150.4,
+      162.1,
+      163.8,
+      172.3,
+      166.1,
+      160.7,
+      160.8,
+      161.7,
+      152.9,
+      162.9,
+      164.5,
+      170.6,
+      177.7,
+      173.1,
+      168.0,
+      157.9,
+      141.0,
+      140.9,
+      137.9,
+      133.5,
+      133.0,
+      119.6,
+      118.0,
+      125.8,
+      117.6,
+      117.9,
+      108.3,
+      110.6,
+      119.9,
+      123.0,
+      119.1,
+      122.8,
+      121.1,
+      132.4,
+      127.6,
+      131.2,
+      132.1,
+      137.1,
+      136.9,
+      142.7,
+      141.1,
+      153.3,
+      152.9,
+      145.2,
+      140.1,
+      142.0,
+      149.3,
+      152.1,
+      143.6,
+      137.4,
+      141.0,
+      149.8,
+      135.5,
+      122.2,
+      130.5,
+      140.5,
+      149.5,
+      151.6,
+      144.5,
+      158.5,
+      171.2,
+      160.0,
+      154.8,
+      146.6,
+      159.3,
+      163.2,
+      153.3,
+      141.6,
+      147.6,
+      145.3,
+      158.4
+     ],
+     "from": "2026-09",
+     "to": "2026-12",
+     "mark": 166.5,
+     "mark_label": "line"
+    }
+   },
+   "as_of": "2026-12-21",
+   "last_ok": "2026-12-23T10:19:11Z",
+   "error": null
+  }
+ ]
+}

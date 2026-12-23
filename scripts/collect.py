@@ -609,6 +609,12 @@ def main():
     with open("data/meta.json", "w") as f:
         json.dump(meta, f, indent=1)
     print(json.dumps(meta, indent=1))
+    # The restricted Desk view. Never lets a failure there stop the public signals.
+    try:
+        import desk
+        desk.write(out, prev, errors, NOW, get)
+    except Exception as e:
+        print(f"desk: {type(e).__name__}: {e}")
 
 
 if __name__ == "__main__":
