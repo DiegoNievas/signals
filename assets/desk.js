@@ -4,7 +4,9 @@
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const link = (href, text) => { const a = el('a', null, text); if (/^https?:\/\//.test(href || '')) { a.href = href; a.rel = 'noopener'; } return a; };
   const nz = (iso) => iso ? new Date(iso).toLocaleString('en-NZ', { timeZone: 'Pacific/Auckland', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }) : '—';
-  const day = (d) => d ? new Date(d.length === 10 ? d + 'T12:00:00Z' : d).toLocaleDateString('en-NZ', { timeZone: 'Pacific/Auckland', day: 'numeric', month: 'short' }) : '';
+  // A bare date (2026-12-23) is already a New Zealand date: show it as is, without a time-zone shift.
+  const day = (d) => !d ? '' : d.length === 10 ? new Date(d + 'T00:00:00Z').toLocaleDateString('en-NZ', { timeZone: 'UTC', day: 'numeric', month: 'short' })
+    : new Date(d).toLocaleDateString('en-NZ', { timeZone: 'Pacific/Auckland', day: 'numeric', month: 'short' });
   const LV = { normal: 'Normal', watch: 'Watch', act: 'Act', stale: 'No recent data' };
   const get = (u) => fetch(u, { credentials: 'same-origin', cache: 'no-store' }).then((r) => {
     if (r.status === 401 || r.redirected && /signin/.test(r.url)) { location.href = '/signin/?locked=1'; throw new Error('locked'); }
@@ -20,7 +22,7 @@
     for (const { s, g } of items) {
       const past = g.closeness >= 1, near = !past && g.closeness >= 0.8;
       const c = el('div', 'gcard' + (past ? ' past' : near ? ' near' : ''));
-      const top = el('div', 'ghead'); top.append(el('b', null, s.area), el('span', 'pill ' + s.level, LV[s.level] || s.level));
+      const top = el('div', 'ghead'); top.append(el('b', null, s.area), el('span', 'pill ' + (past ? 'watch' : near ? 'near' : 'normal'), past ? 'Past the line' : near ? 'Near the line' : 'Clear'));
       c.append(top, el('div', 'glabel', g.label));
       // Bar: scale so the line sits at 70% of the track.
       const unit = g.unit || '', scale = (Math.max(g.line, 1e-9)) / 0.7;
@@ -37,7 +39,7 @@
         const d = g.value - g.week_ago, worse = g.bad === 'below' ? d < 0 : d > 0;
         c.append(el('div', 'gtrend' + (d === 0 ? '' : worse ? ' worse' : ' better'), d === 0 ? `Same as ${day(g.week_ago_date)}` : `${worse ? 'Moving towards' : 'Moving away from'} the line: ${fmt(g.week_ago)} on ${day(g.week_ago_date)}`));
       } else c.append(el('div', 'gtrend', 'Trend appears after a week of readings'));
-      if (s.since) c.append(el('div', 'gsince', `${LV[s.level] || s.level} since ${day(s.since)}`));
+      if (s.since) c.append(el('div', 'gsince', `Signal at ${LV[s.level] || s.level} since ${day(s.since)}`));
       box.append(c);
     }
     const stale = desk.signals.filter((s) => s.level === 'stale').map((s) => s.area);
@@ -67,7 +69,7 @@
     box.replaceChildren();
     if (l.updated) box.append(el('p', 'dmeta', 'Updated ' + day(l.updated)));
     for (const it of l.items) {
-      const c = el('div', 'dcard lead');
+      const c = el('div', 'dcard leadcard');
       const h = el('div', 'ghead'); h.append(el('b', null, it.claim), el('span', 'pill ' + ({ confirmed: 'normal', 'not borne out': 'stale' }[it.status] || 'watch'), it.status || 'checking'));
       c.append(h);
       if (it.seen) c.append(el('p', 'dmeta', 'Seen: ' + it.seen));
@@ -86,7 +88,7 @@
       c.append(h);
       if (x.glance && x.glance.big != null) { const b = el('div', 'gnums'); b.append(el('span', 'gv', x.glance.big), el('span', null, ' ' + x.glance.label)); c.append(b); }
       if (x.what) c.append(el('p', null, x.what));
-      for (const r of (x.glance && x.glance.list) || []) { const p = el('p', 'q'); p.append(link(r.url, r.title)); if (r.text) p.append(el('span', 'qt', ' “' + r.text + '”')); c.append(p); }
+      for (const r of (x.glance && x.glance.list) || []) { const p = el('p', 'q'); p.append(link(r.url, r.title)); if (r.text) p.append(el('span', 'qt', ' “' + (r.text.length > 200 ? r.text.slice(0, 200).replace(/\s+\S*$/, '') + '…' : r.text) + '”')); c.append(p); }
       c.append(el('p', 'dmeta', 'Rule: ' + x.rule), el('p', 'dmeta', 'Why it is on trial: ' + x.why));
       const s = el('p', 'dmeta', 'Source: '); s.append(link(x.source_url, x.source_name)); if (x.last_ok) s.append(` · last read ${nz(x.last_ok)}`); c.append(s);
       if (x.error) c.append(el('p', 'bad', 'Last attempt failed: ' + x.error));

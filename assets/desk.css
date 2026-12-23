@@ -35,11 +35,11 @@
 .wf { font-size:14px; color:var(--ink); }
 .srcs, .q { font-size:13px; color:var(--muted); margin:0; }
 .qt { font-style:italic; }
-.lead { display:flex; flex-direction:column; gap:4px; margin-bottom:10px; }
-.lead p { margin:0; }
+.leadcard { display:flex; flex-direction:column; gap:4px; margin-bottom:10px; }
+.leadcard p { margin:0; }
 .tagx { font-size:12px; font-weight:700; border-radius:10px; padding:2px 9px; letter-spacing:.02em; }
 .tagx.assess { background:color-mix(in srgb, var(--ink) 14%, transparent); color:var(--ink); }
-.tagx.lead { background:color-mix(in srgb, var(--watch) 18%, transparent); color:var(--watch); }
+.tagx.unconf { background:color-mix(in srgb, var(--watch) 18%, transparent); color:var(--watch); }
 .htab { width:100%; border-collapse:collapse; font-size:13px; }
 .htab th, .htab td { text-align:left; padding:5px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
 .htab th { color:var(--muted); font-weight:600; }
@@ -51,3 +51,4 @@ form input { font:inherit; padding:9px 10px; border:1px solid var(--line); borde
 .row { display:flex; gap:12px; align-items:center; margin-top:12px; }
 .btn { font:inherit; font-weight:600; background:var(--ink); color:var(--bg); border:0; border-radius:8px; padding:9px 16px; cursor:pointer; text-decoration:none; display:inline-block; }
 .linkbtn { font:inherit; background:none; border:0; color:var(--ink); text-decoration:underline; cursor:pointer; padding:0; }
+.pill.near { color:var(--watch); }
