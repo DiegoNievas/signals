@@ -17,14 +17,17 @@ export default async (req, context) => {
     return new Response('Source unreachable', { status: 502, headers: { 'Cache-Control': 'no-store' } });
   }
   const body = await r.text();
-  return new Response(body, {
-    status: r.ok ? 200 : 502,
+  // A bot-protection challenge page is not the source: report it as a failure, never cache it.
+  const challenged = /_Incapsula_Resource|cf-chl-|captcha/i.test(body.slice(0, 4000)) && body.length < 20000;
+  const ok = r.ok && !challenged;
+  return new Response(ok ? body : (challenged ? 'The source served a bot-protection challenge instead of the page' : body), {
+    status: ok ? 200 : 502,
     headers: {
       'Content-Type': 'text/plain; charset=utf-8',
       'X-Source-Url': url,
-      'X-Source-Status': String(r.status),
+      'X-Source-Status': challenged ? 'challenge' : String(r.status),
       'Cache-Control': 'no-store',
-      'Netlify-CDN-Cache-Control': r.ok ? 'public, s-maxage=1800' : 'no-store',
+      'Netlify-CDN-Cache-Control': ok ? 'public, s-maxage=1800' : 'no-store',
     },
   });
 };

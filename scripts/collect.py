@@ -42,7 +42,8 @@ def get_source(url, key, timeout=40):
     try:
         return get(RELAY + key, timeout=timeout + 20), "relay"
     except urllib.error.HTTPError as e:
-        raise RuntimeError(f"refused directly (HTTP 403) and through the relay (HTTP {e.code})") from e
+        why = "a bot-protection challenge" if e.code == 502 else f"HTTP {e.code}"
+        raise RuntimeError(f"the site's bot protection refuses automated reads, directly (HTTP 403) and through the relay ({why})") from e
 
 
 def strip(s):
