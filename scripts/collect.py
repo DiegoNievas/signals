@@ -145,6 +145,83 @@ def space_weather(prev, manual):
     return level, what, date or ISO(NOW), {"G": g, "S": s, "R": r, "G_forecast_max": fc, "glance": gl}
 
 
+ST = "https://www.safetravel.govt.nz"
+ST_LEVELS = [("avoid", "Do not travel"), ("high", "Avoid non-essential travel"), ("medium", "Exercise increased caution"),
+             ("low", "Exercise normal precautions"), ("normal", "No advice level")]
+
+
+def st_reason(page, name):
+    """MFAT's own words for why a destination is at Do not travel: from "Do not travel to ..." up to the sentence
+    that gives the level (at most three sentences), or just the first sentence. Quoted, never rewritten."""
+    t = html.unescape(html.unescape(page))
+    t = re.sub(r"\\u003C.*?\\u003E", " ", t)  # the advice is JSON inside an attribute, its own tags escaped
+    t = re.sub(r"\\u([0-9a-fA-F]{4})", lambda m: chr(int(m.group(1), 16)), t)
+    t = html.unescape(t).replace("\xa0", " ")
+    cands = []
+    for m in re.finditer(r"Do not travel\s+to\s", t, re.I):
+        chunk = re.sub(r"\s+", " ", t[m.start():m.start() + 900].split('"')[0]).strip()
+        sents = re.split(r"(?<=[.!?])\s+(?=[A-Z])", chunk)
+        keep = next((sents[:i + 1] for i, x in enumerate(sents[:3]) if re.search(r"level 4 of 4", x, re.I)), sents[:1])
+        q = " ".join(keep).strip()
+        if len(q) > 20 and q not in cands:
+            cands.append(q)
+    first = name.split(" (")[0].split()[0].lower()
+    return next((c for c in cands if re.match(rf"do not travel\s+to\s+(the\s+)?{re.escape(first)}", c, re.I)), cands[0] if cands else None)
+
+
+def travel(prev, manual):
+    """MFAT SafeTravel: the overall advice level for every destination, embedded as JSON in the destinations page."""
+    page = get(ST + "/destinations").decode("utf-8", "replace")
+    m = re.search(r'data-[a-z-]+="([^"]*adviceLevels[^"]*)"', page)
+    if not m:
+        raise RuntimeError("destination data not found on the SafeTravel page")
+    data = json.loads(html.unescape(m.group(1))).get("data") or []
+    dests = {x["link"]["title"]: {"level": x.get("adviceLevel"), "url": urllib.parse.urljoin(ST, x["link"]["href"]), "updated": x.get("updatedDate")}
+             for x in data if x.get("link")}
+    if len(dests) < 100:
+        raise RuntimeError(f"only {len(dests)} destinations found on the SafeTravel page")
+    pd = (prev or {}).get("details") or {}
+    before = pd.get("levels") or {}
+    # A destination "raised" to Do not travel = at that level now, not at it on our last good read.
+    # On the very first read there is nothing to compare with, so nothing counts as raised.
+    raised = [r for r in pd.get("raised", []) if r["seen"] >= ISO(NOW - dt.timedelta(days=30))]
+    if before:
+        for name, d in dests.items():
+            if d["level"] == "avoid" and before.get(name) != "avoid":
+                raised.append({"name": name, "from": dict(ST_LEVELS).get(before.get(name), "not listed"), "seen": ISO(NOW), "url": d["url"]})
+    recent = [r for r in raised if r["seen"] >= ISO(NOW - dt.timedelta(days=7))]
+    # MFAT's own reason for each "Do not travel" destination, quoted from its page. Re-read only when the advice is updated.
+    old_reasons = {r["name"]: r for r in pd.get("do_not_travel", [])}
+    dnt = []
+    for name, d in sorted(dests.items()):
+        if d["level"] != "avoid":
+            continue
+        o = old_reasons.get(name)
+        if o and o.get("updated") == d["updated"] and o.get("reason"):
+            reason = o["reason"]
+        else:
+            reason = None
+            try:
+                reason = st_reason(get(d["url"]).decode("utf-8", "replace"), name)
+            except Exception:
+                pass
+        dnt.append({"name": name, "url": d["url"], "updated": d["updated"], "reason": reason})
+    counts = {k: sum(1 for d in dests.values() if d["level"] == k) for k, _ in ST_LEVELS}
+    level = "watch" if recent else "normal"
+    n = counts["avoid"]
+    what = f"MFAT advises New Zealanders not to travel to {n} destinations" + (
+        "; newly raised to Do not travel: " + ", ".join(r["name"] for r in recent) + "." if recent else
+        ("; none raised to Do not travel in the last 7 days." if before else "; the next readings will show any destination raised to Do not travel."))
+    upd = max((dt.datetime.strptime(d["updated"], "%d %B %Y") for d in dests.values() if d.get("updated")), default=None)
+    g = glance(str(n), "destinations at \u2018Do not travel\u2019" + ("; new: " + ", ".join(r["name"] for r in recent) if recent else ""),
+               bars([{"label": lbl, "value": counts[k], "mark": None, "max": max(counts.values()), "text": str(counts[k])}
+                     for k, lbl in [("avoid", "Do not travel"), ("high", "Avoid non-essential"), ("medium", "Increased caution"), ("low", "Normal precautions")]], "none"))
+    g["list"] = [{"title": d["name"], "text": d["reason"], "url": d["url"]} for d in dnt]
+    g["list_title"] = "Do not travel, in MFAT\u2019s words"
+    return level, what, upd.strftime("%Y-%m-%d") if upd else ISO(NOW), {
+        "counts": counts, "levels": {k: v["level"] for k, v in dests.items()}, "raised": raised, "do_not_travel": dnt, "glance": g}
+
+
 # ---------------------------------------------------------------- paths into NZ
 
 CHOKES = [("Suez", "Suez Canal"), ("Mandeb", "Bab el-Mandeb"), ("Hormuz", "Strait of Hormuz"), ("Malacca", "Malacca Strait"), ("Taiwan", "Taiwan Strait")]
@@ -362,7 +439,7 @@ def nz_hazards(prev, manual):
 # ---------------------------------------------------------------- helpers and main
 
 INDICATORS_BY_ID = {i["id"]: i for i in INDICATORS}
-READERS = {"global-grids": global_grids, "food": food, "geopolitics": geopolitics, "space-weather": space_weather,
+READERS = {"global-grids": global_grids, "food": food, "geopolitics": geopolitics, "space-weather": space_weather, "travel": travel,
            "shipping": shipping, "fuel": fuel, "internet": internet, "cyber": cyber, "nz-power": nz_power, "nz-hazards": nz_hazards}
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 
@@ -394,6 +471,8 @@ def main():
     for ind in INDICATORS:
         p = prev.get(ind["id"])
         row = {k: ind[k] for k in ("id", "layer", "area", "source_name", "source_url", "threshold", "reach")}
+        if ind.get("review_until") and ind["review_until"] >= NOW.date().isoformat():
+            row["in_review_until"] = ind["review_until"]
         try:
             level, what, as_of, details = READERS[ind["id"]](p, manual)
             src = details.pop("source_url", None), details.pop("source_name", None), details.pop("checked", None)

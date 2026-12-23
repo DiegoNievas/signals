@@ -77,7 +77,7 @@ details[open] > summary .more::after { transform:rotate(225deg) translateY(-1px)
 .spark figcaption { display:flex; justify-content:space-between; font-size:11px; color:var(--muted); margin-top:3px; }
 .spark .mk { color:var(--watch); }
 .bars { display:flex; flex-direction:column; gap:7px; }
-.bar { display:grid; grid-template-columns:minmax(0,7.5em) 1fr 3.8em; align-items:center; gap:8px; font-size:12.5px; }
+.bar { display:grid; grid-template-columns:minmax(0,9em) 1fr 3.8em; align-items:center; gap:8px; font-size:12.5px; }
 .bl { color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
 .track { position:relative; height:9px; border-radius:99px; background:var(--soft); }
 .fill { position:absolute; inset:0 auto 0 0; border-radius:99px; background:var(--normal); }
@@ -85,6 +85,12 @@ details[open] > summary .more::after { transform:rotate(225deg) translateY(-1px)
 .mark { position:absolute; top:-3px; bottom:-3px; width:2px; margin-left:-1px; background:var(--fg); opacity:.45; border-radius:1px; }
 .bv { text-align:right; font-variant-numeric:tabular-nums; font-weight:600; }
 .bv.bad { color:var(--watch); }
+.fill.plain { background:color-mix(in srgb, var(--ink) 55%, transparent); }
+.review { display:inline-block; margin-left:8px; font-size:11px; font-weight:650; color:var(--ink); border:1px dashed color-mix(in srgb, var(--ink) 50%, transparent); border-radius:99px; padding:0 8px; vertical-align:2px; white-space:nowrap; }
+.srclist { margin:4px 0 0; padding:0; list-style:none; display:flex; flex-direction:column; gap:7px; max-height:340px; overflow:auto; }
+.srclist li { display:flex; flex-direction:column; gap:1px; font-size:13.5px; }
+.srclist a { font-weight:600; }
+.said-by { color:var(--muted); font-size:13px; }
 .key { margin:0; font-size:11px; color:var(--muted); }
 
 /* ---------- heard */

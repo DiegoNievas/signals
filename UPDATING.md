@@ -29,12 +29,17 @@ These live in `scripts/indicators.py`; change both together, and never change a 
 | Global drivers | World food prices | [FAO Food Price Index](https://www.fao.org/worldfoodsituation/foodpricesindex/en/) | Watch if the index is 10% or more above the same month a year earlier, or rose 5% or more in one month. |
 | Global drivers | Geopolitical tension | [Geopolitical Risk Index (Caldara and Iacoviello)](https://www.matteoiacoviello.com/gpr.htm) | Watch if the latest monthly value is above the 90th percentile of the previous 120 months. |
 | Global drivers | Space weather | [NOAA Space Weather Prediction Center](https://www.swpc.noaa.gov/noaa-scales-explanation) | Watch if any current NOAA scale (geomagnetic, solar radiation or radio blackout) is at level 3 or higher, or a geomagnetic storm of G4 or higher is forecast for the next three days. |
+| Global drivers | Overseas travel advice *(in review until 6 January 2027)* | [SafeTravel (Ministry of Foreign Affairs and Trade)](https://www.safetravel.govt.nz/destinations) | Watch if MFAT raises any destination to "Do not travel" (level 4 of 4). Watch lasts 7 days from the first collection that shows the change. |
 | Paths into NZ | Shipping chokepoints | [IMF PortWatch](https://portwatch.imf.org/) | Watch if ship transits through the Suez Canal, Bab el-Mandeb, Strait of Hormuz, Malacca Strait or Taiwan Strait over the last 7 days of data fall below 60% of that chokepoint's average over the year before. |
 | Paths into NZ | Fuel stocks | [MBIE fuel stock and shipping updates](https://www.mbie.govt.nz/building-and-energy/energy-and-natural-resources/energy-generation-and-markets/liquid-fuel-market/fuel-supply-disruption-response/fuel-stock-and-shipping-updates) | Watch if in-country stock plus ships within New Zealand waters is below the minimum stockholding level for any fuel: 28 days' cover for petrol, 21 for diesel, 24 for jet fuel. |
 | Paths into NZ | Internet connectivity | [IODA (Georgia Tech) and Cloudflare Radar](https://ioda.inetintel.cc.gatech.edu/country/NZ) | Watch if IODA records a country-level outage event for New Zealand in the last 24 hours, or Cloudflare Radar lists a verified outage for New Zealand in the last 48 hours. |
 | Paths into NZ | Cyber incidents | [Cyber incident tracker and NCSC NZ alerts](https://cyber.diegonievas.com/) | Watch if the cyber incident tracker lists two or more confirmed incidents in New Zealand in the last 7 days, or NCSC NZ has published a new alert in the last 72 hours. |
 | New Zealand | NZ power grid | [Transpower customer advice notices](https://www.transpower.co.nz/system-operator/notices-and-reporting/customer-advice-notices-can) | Watch if Transpower has issued a notice in the last 72 hours for a low residual situation, a grid emergency, insufficient generation or a warning notice. |
 | New Zealand | Natural hazards | [GeoNet](https://www.geonet.org.nz/) | Watch if an earthquake of intensity MMI 6 (strong) or more was recorded in the last 24 hours, or any volcano is at alert level 3 or higher. |
+
+## New signals: "in review"
+
+A new signal carries `review_until` in `scripts/indicators.py`, two weeks after it goes live. Until then the site tags it "In review" and leaves it out of the headline count, so its level and threshold can be checked against real readings first. Remove `review_until` (and the note in the table above) once it has been reviewed.
 
 ## Hand-maintained entries (`data/manual.json`)
 

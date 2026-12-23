@@ -5,11 +5,12 @@
   const COLUMN = { global: 'The world', path: 'Ways in', nz: 'At home' };
   const BLURB = { global: 'Pressures building overseas', path: 'Whether they can reach New Zealand', nz: 'What people here would notice' };
   const REACH = { global: 'Could it reach NZ?', path: 'How it reaches NZ', nz: 'Who it affects' };
-  const SHORT = { 'global-grids': 'Grids overseas', food: 'Food prices', geopolitics: 'Tension', 'space-weather': 'Space weather', shipping: 'Shipping',
+  const SHORT = { travel: 'Travel advice', 'global-grids': 'Grids overseas', food: 'Food prices', geopolitics: 'Tension', 'space-weather': 'Space weather', shipping: 'Shipping',
     fuel: 'Fuel', internet: 'Internet', cyber: 'Cyber', 'nz-power': 'NZ power', 'nz-hazards': 'Hazards' };
   const SVGNS = 'http://www.w3.org/2000/svg';
   // 24×24 line icons.
   const ICON = {
+    travel: ['M2.5 13.5 21 6.5c.8-.3 1.5.6 1 1.3l-2.2 2.9-14.8 6.6-3.2-2.4c-.5-.4-.4-1.2.2-1.4z', 'M7 11.5 4.5 7l2-.8 6 3.2', 'M10 15.5l1.5 4 2-.9.8-5.6'],
     'global-grids': ['M13 2 4.5 13.5H11L10 22l8.5-11.5H12L13 2z'],
     food: ['M4 10h16l-1.6 8.2a2 2 0 0 1-2 1.8H7.6a2 2 0 0 1-2-1.8L4 10z', 'M8 10l3-6M16 10l-3-6', 'M9 14v3M12 14v3M15 14v3'],
     geopolitics: ['M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z', 'M3 12h18', 'M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z'],
@@ -81,15 +82,16 @@
     const box = el('div', { class: 'viz bars', role: 'img', 'aria-label': items.map((i) => `${i.label} ${i.text}`).join(', ') });
     for (const it of items) {
       const pct = Math.max(2, Math.min(100, (it.value / it.max) * 100));
-      const bad = v.bad === 'below' ? it.value < it.mark : it.value >= it.mark;
-      const fill = el('span', { class: 'fill' + (bad ? ' bad' : '') });
-      fill.style.width = pct + '%';
-      const mark = el('span', { class: 'mark' });
-      mark.style.left = Math.min(100, (it.mark / it.max) * 100) + '%';
+      const hasMark = it.mark != null;
+      const bad = hasMark && (v.bad === 'below' ? it.value < it.mark : v.bad === 'above' ? it.value >= it.mark : false);
+      const fill = el('span', { class: 'fill' + (bad ? ' bad' : '') + (hasMark ? '' : ' plain') });
+      fill.style.width = (it.value ? pct : 0) + '%';
+      let mark = null;
+      if (hasMark) { mark = el('span', { class: 'mark' }); mark.style.left = Math.min(100, (it.mark / it.max) * 100) + '%'; }
       box.append(el('div', { class: 'bar' }, el('span', { class: 'bl', text: it.label }),
         el('span', { class: 'track' }, fill, mark), el('span', { class: 'bv' + (bad ? ' bad' : ''), text: it.text })));
     }
-    box.append(el('p', { class: 'key', text: v.bad === 'below' ? '| watch if below this line' : '| watch at this line or above' }));
+    if (items.some((i) => i.mark != null)) box.append(el('p', { class: 'key', text: v.bad === 'below' ? '| watch if below this line' : '| watch at this line or above' }));
     return box;
   }
 
@@ -99,8 +101,9 @@
   function tile(r) {
     const lv = r.level in LEVEL ? r.level : 'stale';
     const g = r.glance || {};
+    const review = r.in_review_until ? el('span', { class: 'review', text: 'New · in review' }) : null;
     const face = el('summary', { class: 'face' },
-      el('div', { class: 'head' }, el('span', { class: 'badge ' + lv }, icon(r.id)), el('h3', { text: r.area }), el('span', { class: 'pill ' + lv, text: LEVEL[lv] })));
+      el('div', { class: 'head' }, el('span', { class: 'badge ' + lv }, icon(r.id)), el('h3', {}, r.area, review), el('span', { class: 'pill ' + lv, text: LEVEL[lv] })));
     if (lv === 'stale') {
       face.append(el('p', { class: 'big' }, el('span', { class: 'num', text: '–' }), el('span', { class: 'lbl', text: 'No recent reading from the source' })));
     } else {
@@ -114,6 +117,11 @@
     const body = el('div', { class: 'body' },
       el('p', { class: 'what', text: lv === 'stale' ? `Not read successfully since ${nzTime(r.last_ok)}, so this light can't be trusted right now.` : r.what }),
       lv === 'act' && r.act && safeUrl(r.act.url) ? el('p', {}, el('a', { href: r.act.url, text: 'Read the official instruction' })) : null,
+      g.list && g.list.length && lv !== 'stale' ? el('div', { class: 'q' }, el('b', { text: g.list_title || 'Details' }),
+        el('ul', { class: 'srclist' }, g.list.map((it) => el('li', {},
+          safeUrl(it.url) ? el('a', { href: it.url, text: it.title }) : el('span', { text: it.title }),
+          it.text ? el('span', { class: 'said-by', text: '\u201C' + it.text + '\u201D' }) : null)))) : null,
+      r.in_review_until ? el('p', { class: 'meta', text: `New signal, in review until ${asOf(r.in_review_until)}: its threshold is being checked against real readings, so it isn't counted in the headline yet.` }) : null,
       el('p', { class: 'q' }, el('b', { text: REACH[r.layer] || 'Reach' }), r.reach),
       r.not_meaning ? el('p', { class: 'q' }, el('b', { text: 'What it doesn\u2019t mean' }), r.not_meaning) : null,
       el('p', { class: 'q' }, el('b', { text: 'When it changes level' }), r.threshold),
@@ -123,7 +131,9 @@
   }
 
   function render(d) {
-    const rows = d.indicators || [];
+    const all = d.indicators || [];
+    const rows = all.filter((r) => !r.in_review_until);
+    const reviewing = all.filter((r) => r.in_review_until);
     const flagged = rows.filter((r) => r.level === 'watch' || r.level === 'act');
     const acts = rows.filter((r) => r.level === 'act');
     const stale = rows.filter((r) => r.level === 'stale');
@@ -135,6 +145,7 @@
     if (flagged.length) bits.push(listJoin(flagged.map((r) => SHORT[r.id] || r.area)) + (flagged.length > 1 ? ' are' : ' is') + ' outside the usual range.');
     bits.push(acts.length ? `An official body has asked people to act on ${listJoin(acts.map((r) => (SHORT[r.id] || r.area).toLowerCase()))}.` : 'No official body is asking you to do anything.');
     if (stale.length) bits.push(`${listJoin(stale.map((r) => SHORT[r.id] || r.area))}: no recent data.`);
+    if (reviewing.length) bits.push(`New and in review: ${listJoin(reviewing.map((r) => (SHORT[r.id] || r.area).toLowerCase()))}.`);
     document.getElementById('subline').textContent = bits.join(' ');
     document.getElementById('upd').textContent = nzTime(d.generated_at);
 
@@ -142,7 +153,7 @@
     const board = document.getElementById('board');
     strip.textContent = ''; board.textContent = '';
     (d.layers || []).forEach((L, i) => {
-      const mine = rows.filter((r) => r.layer === L.id);
+      const mine = all.filter((r) => r.layer === L.id);
       if (i) strip.append(el('span', { class: 'arrow', 'aria-hidden': 'true', text: '→' }));
       strip.append(el('div', { class: 'grp' }, el('span', { class: 'gl', text: COLUMN[L.id] || L.name }),
         el('div', { class: 'dots' }, mine.map((r) => el('a', { class: 'dot ' + r.level, href: '#sig-' + r.id, title: `${r.area}: ${LEVEL[r.level] || r.level}` },
@@ -150,6 +161,9 @@
       board.append(el('section', { class: 'col' }, el('h2', {}, el('span', { class: 'step', text: String(i + 1) }), COLUMN[L.id] || L.name),
         el('p', { class: 'sub', text: BLURB[L.id] || L.blurb }), mine.map(tile)));
     });
+    // A link to a tile (from the strip, or #sig-… in the address) opens it.
+    const target = location.hash && document.getElementById(location.hash.slice(1));
+    if (target && target.tagName === 'DETAILS') { target.open = true; target.scrollIntoView(); }
     // A link from the strip opens the tile it points to.
     strip.addEventListener('click', (e) => {
       const a = e.target.closest('a.dot');

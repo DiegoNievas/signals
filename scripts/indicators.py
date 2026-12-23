@@ -46,6 +46,17 @@ INDICATORS = [
                          "watch": "It measures how much the news talks about wars and threats. It is not a forecast of war."},
     },
     {
+        "id": "travel", "layer": "global", "area": "Overseas travel advice",
+        "source_name": "SafeTravel (Ministry of Foreign Affairs and Trade)",
+        "source_url": "https://www.safetravel.govt.nz/destinations",
+        "max_age_h": 24,
+        "review_until": "2027-01-06",
+        "threshold": "Watch if MFAT raises any destination to \"Do not travel\" (level 4 of 4). Watch lasts 7 days from the first collection that shows the change.",
+        "reach": "Direct for New Zealanders overseas or planning to travel. \"Do not travel\" advice affects travel insurance and how much help MFAT can give there.",
+        "not_meaning": {"normal": "It doesn't mean everywhere is safe. Many destinations already carry \"Do not travel\" advice; this light changes only when one is added.",
+                         "watch": "It doesn't mean any danger in New Zealand. It is advice for people travelling to that destination."},
+    },
+    {
         "id": "space-weather", "layer": "global", "area": "Space weather",
         "source_name": "NOAA Space Weather Prediction Center",
         "source_url": "https://www.swpc.noaa.gov/noaa-scales-explanation",
