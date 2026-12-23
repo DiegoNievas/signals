@@ -28,6 +28,23 @@ def get_json(url, **kw):
     return json.loads(get(url, **kw))
 
 
+RELAY = "https://signals.diegonievas.com/api/source/"
+
+
+def get_source(url, key, timeout=40):
+    """Read a public page directly; if its bot protection refuses GitHub's servers (HTTP 403), read the same page
+    through this site's own Netlify function, which fetches only that fixed address and returns it unchanged."""
+    try:
+        return get(url, timeout=timeout), "direct"
+    except urllib.error.HTTPError as e:
+        if e.code != 403:
+            raise
+    try:
+        return get(RELAY + key, timeout=timeout + 20), "relay"
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"refused directly (HTTP 403) and through the relay (HTTP {e.code})") from e
+
+
 def strip(s):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
 
@@ -222,6 +239,69 @@ def travel(prev, manual):
         "counts": counts, "levels": {k: v["level"] for k, v in dests.items()}, "raised": raised, "do_not_travel": dnt, "glance": g}
 
 
+# ---------------------------------------------------------------- WHO outbreaks
+
+WHO_API = "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&$orderby=PublicationDateAndTime%20desc&$top=40&$select=Title,PublicationDateAndTime,UrlName"
+WHO_ITEM = "https://www.who.int/emergencies/disease-outbreak-news/item/"
+RISK_LV = r"(very high|high|moderate|low)"
+GLOBAL_RISK = [
+    re.compile(rf"global(?:\s+public\s+health)?\s+risk[^.;]{{0,90}}?\b(?:as|is|be|remains|was)\s+{RISK_LV}\b", re.I),
+    re.compile(rf"\brisk\b[^.;]{{0,60}}?\bat\s+the\s+global\s+level\s+(?:is|was|as|remains)\s+(?:assessed\s+as\s+)?{RISK_LV}\b", re.I),
+    re.compile(rf"\b{RISK_LV}\s+at\s+the\s+global\s+level\b", re.I),
+    re.compile(rf"\brisk\b[^.;]{{0,60}}?\bat\s+(?:the\s+)?regional\s+and\s+global\s+levels?\s+(?:is|was)\s+assessed\s+as\s+{RISK_LV}\b", re.I),
+]
+ANY_RISK = re.compile(rf"\brisk\b[^.;]{{0,160}}?\b(?:as|is|remains|be)\s+{RISK_LV}\b", re.I)
+
+
+def who_risk(page):
+    """WHO's own sentence on the global risk, from the report's risk assessment section. Returns (level or None, quote)."""
+    t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", page)))
+    i = t.find("WHO risk assessment")
+    if i < 0:
+        return None, None
+    sents = re.split(r"(?<=[.])\s+(?=[A-Z])", t[i + len("WHO risk assessment"):i + 6000])
+    for s in sents:
+        for p in GLOBAL_RISK:
+            m = p.search(s)
+            if m:
+                return m.group(1).lower(), s.strip()
+    first = next((s.strip() for s in sents[:8] if ANY_RISK.search(s)), None)  # shown for context; never sets a level
+    return None, first
+
+
+def outbreaks(prev, manual):
+    j = get_json(WHO_API)
+    cut = ISO(NOW - dt.timedelta(days=30))
+    items = [v for v in j.get("value", []) if (v.get("PublicationDateAndTime") or "") >= cut]
+    old = {r["id"]: r for r in (((prev or {}).get("details") or {}).get("reports") or [])}
+    reports = []
+    for v in items:
+        rid = v["UrlName"]
+        r = old.get(rid)
+        if not r:
+            lvl, quote = who_risk(get(WHO_ITEM + rid).decode("utf-8", "replace"))
+            r = {"id": rid, "title": v["Title"].strip(), "date": v["PublicationDateAndTime"][:10], "url": WHO_ITEM + rid,
+                 "global_risk": lvl, "quote": quote[:420] + ("…" if quote and len(quote) > 420 else "") if quote else None}
+        reports.append(r)
+    order = ["low", "moderate", "high", "very high"]
+    stated = [r["global_risk"] for r in reports if r["global_risk"]]
+    top = max(stated, key=order.index) if stated else None
+    flagged = [r for r in reports if r["global_risk"] in ("high", "very high")]
+    level = "watch" if flagged else "normal"
+    n = len(reports)
+    what = (f"WHO published {n} Disease Outbreak News report{'s' if n != 1 else ''} in the last 30 days. " +
+            ("Global risk assessed as " + flagged[0]["global_risk"] + ": " + flagged[0]["title"] + "." if flagged else
+             (f"The highest global risk WHO stated in them is {top}." if top else "None of them states a global risk level.")))
+    counts = {lv: sum(1 for r in reports if r["global_risk"] == lv) for lv in order}
+    counts["not stated"] = sum(1 for r in reports if not r["global_risk"])
+    g = glance(top.capitalize() if top else "–", "highest global risk WHO stated in the last 30 days (watch at high)",
+               bars([{"label": lbl.capitalize(), "value": counts[lbl], "mark": None, "max": max(1, max(counts.values())), "text": str(counts[lbl])}
+                     for lbl in ["very high", "high", "moderate", "low", "not stated"]], "none"))
+    g["list"] = [{"title": f"{r['title']} ({r['date']})", "text": r["quote"], "url": r["url"]} for r in reports]
+    g["list_title"] = "Reports, with WHO\u2019s own risk wording"
+    return level, what, items[0]["PublicationDateAndTime"][:10] if items else ISO(NOW), {"reports": reports, "glance": g}
+
+
 # ---------------------------------------------------------------- paths into NZ
 
 CHOKES = [("Suez", "Suez Canal"), ("Mandeb", "Bab el-Mandeb"), ("Hormuz", "Strait of Hormuz"), ("Malacca", "Malacca Strait"), ("Taiwan", "Taiwan Strait")]
@@ -235,48 +315,57 @@ def day(v):
     return str(v)[:10]
 
 
+BASE_FROM, BASE_TO = "2023-01-01", "2023-10-31"  # fixed baseline; see UPDATING.md
+
+
+def chokepoint_rows(pid, where_dates):
+    where = urllib.parse.quote(f"portid = '{pid}' AND {where_dates}")
+    rows, off = [], 0
+    while True:
+        j = get_json(f"{ARC}/Daily_Chokepoints_Data/FeatureServer/0/query?where={where}&outFields=date,n_total&orderByFields=date&resultOffset={off}&resultRecordCount=1000&f=json", timeout=60)
+        feats = j.get("features", [])
+        rows += [(day(f["attributes"]["date"]), f["attributes"]["n_total"] or 0) for f in feats]
+        if len(feats) < 1000:
+            return sorted(rows)
+        off += 1000
+
+
 def shipping(prev, manual):
     ids = get_json(f"{ARC}/PortWatch_chokepoints_database/FeatureServer/0/query?where=1%3D1&outFields=portid,portname&returnGeometry=false&f=json")
     names = {f["attributes"]["portid"]: f["attributes"]["portname"] for f in ids.get("features", [])}
     found, lines, low, items = [], [], [], []
-    since = (NOW - dt.timedelta(days=400)).strftime("%Y-%m-%d")
+    since = (NOW - dt.timedelta(days=30)).strftime("%Y-%m-%d")
     latest = None
     for key, label in CHOKES:
         pid = next((p for p, n in names.items() if key.lower() in (n or "").lower()), None)
         if not pid:
             lines.append(f"{label}: not found in PortWatch")
             continue
-        where = urllib.parse.quote(f"portid = '{pid}' AND date >= DATE '{since}'")
-        rows, off = [], 0
-        while True:
-            j = get_json(f"{ARC}/Daily_Chokepoints_Data/FeatureServer/0/query?where={where}&outFields=date,n_total&orderByFields=date&resultOffset={off}&resultRecordCount=1000&f=json", timeout=60)
-            feats = j.get("features", [])
-            rows += [(day(f["attributes"]["date"]), f["attributes"]["n_total"] or 0) for f in feats]
-            if len(feats) < 1000:
-                break
-            off += 1000
-        rows.sort()
-        if len(rows) < 60:
+        base = chokepoint_rows(pid, f"date >= DATE '{BASE_FROM}' AND date <= DATE '{BASE_TO}'")
+        recent = chokepoint_rows(pid, f"date >= DATE '{since}'")
+        if len(base) < 250 or len(recent) < 7:
             lines.append(f"{label}: not enough data")
             continue
-        last7 = [v for _, v in rows[-7:]]
-        base = [v for _, v in rows[-372:-7]]
-        ratio = (sum(last7) / 7) / (sum(base) / len(base)) if sum(base) else None
-        d = day(rows[-1][0])
+        last7 = [v for _, v in recent[-7:]]
+        avg_base = sum(v for _, v in base) / len(base)
+        ratio = (sum(last7) / 7) / avg_base if avg_base else None
+        d = recent[-1][0]
         latest = max(latest or d, d)
         found.append(label)
         if ratio is not None:
-            lines.append(f"{label}: {ratio * 100:.0f}% of its usual traffic")
+            lines.append(f"{label}: {ratio * 100:.0f}% of its 2023 level")
             items.append({"label": label, "value": round(ratio * 100), "mark": 60, "max": 150, "text": f"{ratio * 100:.0f}%"})
             if ratio < 0.6:
                 low.append(label)
     if not found:
         raise RuntimeError("no chokepoints read")
     level = "watch" if low else "normal"
-    what = ("Traffic is well below usual at " + ", ".join(low) + ". " if low else "Traffic through the main chokepoints is within its usual range. ") + "; ".join(lines) + " (last 7 days of data against the year before)."
+    what = ("Traffic is well below its 2023 level at " + ", ".join(low) + ". " if low else "Traffic through the main chokepoints is within its usual range. ") + "; ".join(lines) + " (last 7 days of data against the January to October 2023 average)."
     worst = min(items, key=lambda i: i["value"]) if items else None
-    g = glance(worst["text"] if worst else "–", f"{worst['label']}: ships passing vs the year before" if worst else "no data", bars(items, "below"))
-    return level, what, latest, {"low": low, "glance": g}
+    g = glance(worst["text"] if worst else "–", f"{worst['label']}: ships passing vs 2023" if worst else "no data", bars(items, "below"))
+    return level, what, latest, {"low": low, "baseline": f"{BASE_FROM} to {BASE_TO}", "glance": g}
+
+
 
 
 MSO = {"petrol": 28, "diesel": 21, "jet fuel": 24}
@@ -284,43 +373,53 @@ MSO = {"petrol": 28, "diesel": 21, "jet fuel": 24}
 
 def fuel(prev, manual):
     src = INDICATORS_BY_ID["fuel"]["source_url"]
-    try:
-        page = get(src).decode("utf-8", "replace")
-    except urllib.error.HTTPError as e:
-        if e.code == 403:
-            raise RuntimeError("MBIE's site refuses automated requests (HTTP 403 from its bot protection)") from e
-        raise
+    raw, via = get_source(src, "mbie-fuel")
+    page = raw.decode("utf-8", "replace")
     text = strip(page)
-    as_of = None
     m = re.search(r"as at[^.]{0,40}?(\d{1,2} [A-Z][a-z]+(?: \d{4})?)", text)
-    if m:
-        as_of = m.group(1)
+    as_of = m.group(1) if m else ""
     rows = {}
     for tr in re.findall(r"<tr[\s\S]*?</tr>", page, re.I):
         cells = [strip(c) for c in re.findall(r"<t[hd][^>]*>([\s\S]*?)</t[hd]>", tr, re.I)]
         if cells:
             rows[cells[0].lower()] = cells[1:]
+
     def nums(key):
         k = next((r for r in rows if r.startswith(key)), None)
         if not k:
             raise RuntimeError(f"row '{key}' not found on MBIE page")
         vals = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", " ".join(rows[k]))]
         return vals[-3:]  # petrol, diesel, jet fuel (ignore a ship count if present)
+
     inc, eez = nums("in-country"), nums("on water within")
     total = nums("total")
-    low, parts = [], []
+    below_now, parts, items = [], [], []
     for i, f in enumerate(["petrol", "diesel", "jet fuel"]):
         near = inc[i] + eez[i]
-        parts.append(f"{f.capitalize()}: {near:.1f} days in or near NZ (minimum {MSO[f]}), {total[i]:.1f} including ships further out")
+        parts.append(f"{f.capitalize()}: {near:.1f} days in or near NZ (obligation level {MSO[f]}), {total[i]:.1f} including ships further out")
+        items.append({"label": f.capitalize(), "value": round(near, 1), "mark": MSO[f], "max": 60, "text": f"{near:.0f} days"})
         if near < MSO[f]:
-            low.append(f)
+            below_now.append(f)
+    # The obligation is a monthly average per importer, so one snapshot below it isn't a breach.
+    # Watch only when the same fuel is below in two consecutive MBIE updates (one entry per "as at" date).
+    hist = [h for h in ((prev or {}).get("details") or {}).get("updates", []) if h.get("as_of") != as_of]
+    hist = (hist + [{"as_of": as_of, "below": below_now}])[-6:]
+    two = set(hist[-1]["below"]) & set(hist[-2]["below"]) if len(hist) >= 2 else set()
+    low = [f for f in ["petrol", "diesel", "jet fuel"] if f in two]
     level = "watch" if low else "normal"
-    what = ("Below the minimum stockholding level for " + " and ".join(low) + ". " if low else "All fuels are at or above their minimum stockholding level. ") + ". ".join(parts) + "."
-    items = [{"label": f.capitalize(), "value": round(inc[i] + eez[i], 1), "mark": MSO[f], "max": 60, "text": f"{inc[i] + eez[i]:.0f} days"}
-             for i, f in enumerate(["petrol", "diesel", "jet fuel"])]
+    if low:
+        head = "Below the level of cover the minimum stockholding obligation requires for " + " and ".join(low) + " in two MBIE updates in a row. "
+    elif below_now:
+        head = "This MBIE update is below the obligation level for " + " and ".join(below_now) + "; watch needs two updates in a row. "
+    else:
+        head = "All fuels are at or above the level of cover the minimum stockholding obligation requires. "
+    what = head + ". ".join(parts) + ". (The obligation itself is a monthly average for each importer.)"
     worst = min(items, key=lambda i: i["value"] - i["mark"])
-    g = glance(worst["text"], f"{worst['label'].lower()} in or near NZ (minimum {worst['mark']})", bars(items, "below"))
-    return level, what, as_of or "", {"in_country": inc, "within_eez": eez, "total": total, "low": low, "glance": g}
+    g = glance(worst["text"], f"{worst['label'].lower()} in or near NZ (obligation level {worst['mark']})", bars(items, "below"))
+    return level, what, as_of, {"in_country": inc, "within_eez": eez, "total": total, "below_now": below_now, "low": low,
+                                "updates": hist, "via": via, "glance": g}
+
+
 
 
 def internet(prev, manual):
@@ -330,9 +429,11 @@ def internet(prev, manual):
     if j.get("error"):
         raise RuntimeError(f"IODA error: {j['error']}")
     since = until - 86400
-    ev = [e for e in (j.get("data") or []) if e.get("start", 0) + (e.get("duration") or 0) >= since and e.get("start", 0) <= until]
+    # Country-level events lasting at least an hour that overlap the last 24 hours; shorter blips don't count.
+    ev = [e for e in (j.get("data") or []) if (e.get("duration") or 0) >= 3600
+          and e.get("start", 0) + (e.get("duration") or 0) >= since and e.get("start", 0) <= until]
     hits += len(ev)
-    notes.append(f"IODA: {len(ev)} country-level outage event{'s' if len(ev) != 1 else ''} in the last 24 hours")
+    notes.append(f"IODA: {len(ev)} country-level outage event{'s' if len(ev) != 1 else ''} of an hour or more in the last 24 hours")
     tok = os.environ.get("CLOUDFLARE_API_TOKEN")
     if tok:
         try:
@@ -346,7 +447,7 @@ def internet(prev, manual):
     events = [{"start": ISO(dt.datetime.fromtimestamp(e["start"], dt.timezone.utc)), "duration_min": round((e.get("duration") or 0) / 60),
                "datasource": e.get("datasource"), "method": e.get("method")} for e in ev]
     return level, "; ".join(notes) + ".", ISO(NOW), {"events": hits, "ioda": events,
-                                                    "glance": glance(str(hits), "national outages detected, last 24 hours")}
+                                                    "glance": glance(str(hits), "national outages of an hour or more, last 24 hours")}
 
 
 def cyber(prev, manual):
@@ -356,7 +457,7 @@ def cyber(prev, manual):
     nz_list = [{"target": r["target"], "date": r["date"], "url": r["source_url"]} for r in nz]
     tracker = f"{len(nz)} confirmed incident{'s' if len(nz) != 1 else ''} in New Zealand in the last 7 days on the tracker"
     try:
-        page = get("https://www.ncsc.govt.nz/alerts/").decode("utf-8", "replace")
+        page = get_source("https://www.ncsc.govt.nz/alerts/", "ncsc-alerts")[0].decode("utf-8", "replace")
         alerts = links(page, "https://www.ncsc.govt.nz/alerts/", "/alerts/")
         alerts = [a for a in alerts if urllib.parse.urlparse(a["url"]).path.rstrip("/") != "/alerts"][:10]
         if not alerts:
@@ -439,7 +540,7 @@ def nz_hazards(prev, manual):
 # ---------------------------------------------------------------- helpers and main
 
 INDICATORS_BY_ID = {i["id"]: i for i in INDICATORS}
-READERS = {"global-grids": global_grids, "food": food, "geopolitics": geopolitics, "space-weather": space_weather, "travel": travel,
+READERS = {"global-grids": global_grids, "food": food, "geopolitics": geopolitics, "space-weather": space_weather, "travel": travel, "outbreaks": outbreaks,
            "shipping": shipping, "fuel": fuel, "internet": internet, "cyber": cyber, "nz-power": nz_power, "nz-hazards": nz_hazards}
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 

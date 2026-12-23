@@ -1,12 +1,20 @@
 {
  "_note": "Hand-maintained entries. See UPDATING.md. 'act' entries must quote an official instruction word for word.",
  "global-grids": {
-  "what": "NERC's 2026-2027 Winter Reliability Assessment found no area at high risk of supply shortfall. It rated New England, SERC-East, parts of SPP and MISO, and Québec and the Maritimes at elevated risk during extreme cold.",
+  "what": "NERC's 2026–2027 Winter Reliability Assessment rates no area at high risk of supply shortfall. It rates Québec, the Maritimes, New England, SERC-East and parts of SPP and MISO at elevated risk.",
   "high_risk_areas": [],
-  "as_of": "2026-11-18",
-  "checked": "2026-12-23T00:00:00Z",
-  "source_name": "Utility Dive, on NERC's 2026-2027 Winter Reliability Assessment",
-  "source_url": "https://utilitydive.com/news/el-nino-challenge-grid-operators-winter-nerc/875156"
+  "as_of": "2026-11",
+  "checked": "2026-12-23T10:00:00Z",
+  "source_name": "NERC 2026–2027 Winter Reliability Assessment (Figure 1)",
+  "source_url": "https://www.nerc.com/globalassets/programs/rapa/ra/2026-2027_wra.pdf",
+  "elevated_risk_areas": [
+   "NPCC-Québec",
+   "NPCC-Maritimes",
+   "NPCC-New England",
+   "SERC-East",
+   "MRO-SPP (localised transmission constraints)",
+   "MRO-MISO (localised transmission constraints)"
+  ]
  },
  "act": {}
 }

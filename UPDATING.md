@@ -28,14 +28,22 @@ These live in `scripts/indicators.py`; change both together, and never change a 
 | Global drivers | Power grids overseas | [NERC Winter Reliability Assessment (manual entry)](https://www.nerc.com/our-work/assessments/winter-reliability-assessments) | Watch if the latest NERC seasonal assessment rates any North American area at high risk of supply shortfall. Elevated risk alone stays normal. |
 | Global drivers | World food prices | [FAO Food Price Index](https://www.fao.org/worldfoodsituation/foodpricesindex/en/) | Watch if the index is 10% or more above the same month a year earlier, or rose 5% or more in one month. |
 | Global drivers | Geopolitical tension | [Geopolitical Risk Index (Caldara and Iacoviello)](https://www.matteoiacoviello.com/gpr.htm) | Watch if the latest monthly value is above the 90th percentile of the previous 120 months. |
+| Global drivers | Disease outbreaks *(in review until 6 January 2027)* | [WHO Disease Outbreak News](https://www.who.int/emergencies/disease-outbreak-news) | Watch if a WHO Disease Outbreak News report published in the last 30 days assesses the global risk as high or very high. |
 | Global drivers | Space weather | [NOAA Space Weather Prediction Center](https://www.swpc.noaa.gov/noaa-scales-explanation) | Watch if any current NOAA scale (geomagnetic, solar radiation or radio blackout) is at level 3 or higher, or a geomagnetic storm of G4 or higher is forecast for the next three days. |
 | Global drivers | Overseas travel advice *(in review until 6 January 2027)* | [SafeTravel (Ministry of Foreign Affairs and Trade)](https://www.safetravel.govt.nz/destinations) | Watch if MFAT raises any destination to "Do not travel" (level 4 of 4). Watch lasts 7 days from the first collection that shows the change. |
-| Paths into NZ | Shipping chokepoints | [IMF PortWatch](https://portwatch.imf.org/) | Watch if ship transits through the Suez Canal, Bab el-Mandeb, Strait of Hormuz, Malacca Strait or Taiwan Strait over the last 7 days of data fall below 60% of that chokepoint's average over the year before. |
-| Paths into NZ | Fuel stocks | [MBIE fuel stock and shipping updates](https://www.mbie.govt.nz/building-and-energy/energy-and-natural-resources/energy-generation-and-markets/liquid-fuel-market/fuel-supply-disruption-response/fuel-stock-and-shipping-updates) | Watch if in-country stock plus ships within New Zealand waters is below the minimum stockholding level for any fuel: 28 days' cover for petrol, 21 for diesel, 24 for jet fuel. |
-| Paths into NZ | Internet connectivity | [IODA (Georgia Tech) and Cloudflare Radar](https://ioda.inetintel.cc.gatech.edu/country/NZ) | Watch if IODA records a country-level outage event for New Zealand in the last 24 hours, or Cloudflare Radar lists a verified outage for New Zealand in the last 48 hours. |
+| Paths into NZ | Shipping chokepoints | [IMF PortWatch](https://portwatch.imf.org/) | Watch if ship transits through the Suez Canal, Bab el-Mandeb, Strait of Hormuz, Malacca Strait or Taiwan Strait over the last 7 days of data fall below 60% of that chokepoint's daily average for January to October 2023, a fixed baseline. |
+| Paths into NZ | Fuel stocks | [MBIE fuel stock and shipping updates](https://www.mbie.govt.nz/building-and-energy/energy-and-natural-resources/energy-generation-and-markets/liquid-fuel-market/fuel-supply-disruption-response/fuel-stock-and-shipping-updates) | Watch if, in two MBIE updates in a row, in-country stock plus ships within New Zealand waters is below the level of cover the minimum stockholding obligation requires for the same fuel: 28 days for petrol, 21 for diesel, 24 for jet fuel. The obligation itself is a monthly average for each importer, so one snapshot isn't a breach. |
+| Paths into NZ | Internet connectivity | [IODA (Georgia Tech) and Cloudflare Radar](https://ioda.inetintel.cc.gatech.edu/country/NZ) | Watch if IODA records a country-level outage event for New Zealand lasting an hour or more in the last 24 hours, or Cloudflare Radar lists a verified outage for New Zealand in the last 48 hours. |
 | Paths into NZ | Cyber incidents | [Cyber incident tracker and NCSC NZ alerts](https://cyber.diegonievas.com/) | Watch if the cyber incident tracker lists two or more confirmed incidents in New Zealand in the last 7 days, or NCSC NZ has published a new alert in the last 72 hours. |
 | New Zealand | NZ power grid | [Transpower customer advice notices](https://www.transpower.co.nz/system-operator/notices-and-reporting/customer-advice-notices-can) | Watch if Transpower has issued a notice in the last 72 hours for a low residual situation, a grid emergency, insufficient generation or a warning notice. |
 | New Zealand | Natural hazards | [GeoNet](https://www.geonet.org.nz/) | Watch if an earthquake of intensity MMI 6 (strong) or more was recorded in the last 24 hours, or any volcano is at alert level 3 or higher. |
+
+Notes on the thresholds:
+
+- **Shipping** uses a fixed baseline, January to October 2023, because traffic at several chokepoints has been well below that level for long stretches since; a rolling "year before" baseline would gradually treat a long disruption as usual. Changed on 23 December 2026 (it was "the year before").
+- **Fuel** needs two MBIE updates in a row because the obligation is a monthly average of daily stock for each importer, measured against that importer's own demand; MBIE's figure is a national snapshot. Changed on 23 December 2026.
+- **Internet** ignores IODA events shorter than an hour (15-minute blips were counting as national outages). Changed on 23 December 2026.
+- **Disease outbreaks** uses only WHO's own statement of the global risk. Reports that give risk by country group (for example Ebola) are listed with WHO's wording but can't set watch on their own.
 
 ## New signals: "in review"
 
@@ -57,6 +65,6 @@ A card is added only after its primary source has been opened. Each card has: th
 - Never infer a cause, a culprit or a link to NZ that the source doesn't state.
 - A level that was wrong is corrected with a dated note in the commit message, not silently.
 
-## Wave 2 (not built yet)
+## Wave 2
 
-Added one at a time, each shown as "in review" for two weeks: WHO outbreaks, tech blocs (chip export controls, data localisation laws, national AI or cloud mandates, platform or app bans, confirmed national AI choices by major companies), trade and sanctions, undersea cables, NZ water, NZ health, NZ payments.
+Added one at a time, each shown as "in review" for two weeks. Added so far: overseas travel advice (MFAT SafeTravel) and WHO outbreaks, both on 23 December 2026. Still to come: tech blocs (chip export controls, data localisation laws, national AI or cloud mandates, platform or app bans, confirmed national AI choices by major companies), trade and sanctions, undersea cables, NZ water, NZ health, NZ payments.

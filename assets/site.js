@@ -5,11 +5,12 @@
   const COLUMN = { global: 'The world', path: 'Ways in', nz: 'At home' };
   const BLURB = { global: 'Pressures building overseas', path: 'Whether they can reach New Zealand', nz: 'What people here would notice' };
   const REACH = { global: 'Could it reach NZ?', path: 'How it reaches NZ', nz: 'Who it affects' };
-  const SHORT = { travel: 'Travel advice', 'global-grids': 'Grids overseas', food: 'Food prices', geopolitics: 'Tension', 'space-weather': 'Space weather', shipping: 'Shipping',
+  const SHORT = { travel: 'Travel advice', outbreaks: 'Outbreaks', 'global-grids': 'Grids overseas', food: 'Food prices', geopolitics: 'Tension', 'space-weather': 'Space weather', shipping: 'Shipping',
     fuel: 'Fuel', internet: 'Internet', cyber: 'Cyber', 'nz-power': 'NZ power', 'nz-hazards': 'Hazards' };
   const SVGNS = 'http://www.w3.org/2000/svg';
   // 24×24 line icons.
   const ICON = {
+    outbreaks: ['M12 7.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9z', 'M12 2v3.5M12 18.5V22M2 12h3.5M18.5 12H22M4.9 4.9l2.5 2.5M16.6 16.6l2.5 2.5M4.9 19.1l2.5-2.5M16.6 7.4l2.5-2.5', 'M10.5 11h.01M13.5 13h.01'],
     travel: ['M2.5 13.5 21 6.5c.8-.3 1.5.6 1 1.3l-2.2 2.9-14.8 6.6-3.2-2.4c-.5-.4-.4-1.2.2-1.4z', 'M7 11.5 4.5 7l2-.8 6 3.2', 'M10 15.5l1.5 4 2-.9.8-5.6'],
     'global-grids': ['M13 2 4.5 13.5H11L10 22l8.5-11.5H12L13 2z'],
     food: ['M4 10h16l-1.6 8.2a2 2 0 0 1-2 1.8H7.6a2 2 0 0 1-2-1.8L4 10z', 'M8 10l3-6M16 10l-3-6', 'M9 14v3M12 14v3M15 14v3'],
