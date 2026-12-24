@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T19:00:32Z",
+ "updated_at": "2026-12-24T00:23:49Z",
  "runs": [
   {
    "at": "2026-12-23T10:18:55Z",
@@ -36,6 +36,18 @@
   },
   {
    "at": "2026-12-23T19:00:32Z",
+   "errors": {
+    "fuel": "RuntimeError: the site's bot protection refuses automated reads, directly (HTTP 403) and through the relay (a bot-protection challenge)"
+   },
+   "counts": {
+    "normal": 9,
+    "watch": 2,
+    "act": 0,
+    "stale": 1
+   }
+  },
+  {
+   "at": "2026-12-24T00:23:49Z",
    "errors": {
     "fuel": "RuntimeError: the site's bot protection refuses automated reads, directly (HTTP 403) and through the relay (a bot-protection challenge)"
    },
@@ -112,6 +124,86 @@
     "level": "watch",
     "gauge": {
      "NZ incidents, 7 days": 8,
+     "New NCSC NZ alerts, 72 h": 0
+    }
+   },
+   "nz-power": {
+    "level": "normal",
+    "gauge": {
+     "Grid warnings, 72 h": 0
+    }
+   },
+   "nz-hazards": {
+    "level": "normal",
+    "gauge": {
+     "Strongest quake, 24 h (MMI)": 0,
+     "Highest volcano alert level": 2
+    }
+   }
+  },
+  "2026-12-24": {
+   "global-grids": {
+    "level": "normal",
+    "gauge": {
+     "Areas at high risk": 0
+    }
+   },
+   "food": {
+    "level": "normal",
+    "gauge": {
+     "Rise on a year earlier": 5.4,
+     "Rise in one month": -1.3
+    }
+   },
+   "geopolitics": {
+    "level": "normal",
+    "gauge": {
+     "Index": 119.0
+    }
+   },
+   "travel": {
+    "level": "normal",
+    "gauge": {
+     "Raised to Do not travel, 7 days": 0
+    }
+   },
+   "outbreaks": {
+    "level": "normal",
+    "gauge": {
+     "Highest global risk stated (1 low … 4 very high)": 2
+    }
+   },
+   "space-weather": {
+    "level": "normal",
+    "gauge": {
+     "Highest scale now": 0,
+     "Geomagnetic forecast": 1
+    }
+   },
+   "shipping": {
+    "level": "watch",
+    "gauge": {
+     "Suez Canal": 58,
+     "Bab el-Mandeb": 38,
+     "Strait of Hormuz": 4,
+     "Malacca Strait": 97,
+     "Taiwan Strait": 85
+    }
+   },
+   "fuel": {
+    "level": "stale",
+    "gauge": {}
+   },
+   "internet": {
+    "level": "normal",
+    "gauge": {
+     "National outages, 24 h": 0
+    }
+   },
+   "cyber": {
+    "level": "watch",
+    "gauge": {
+     "NZ incidents, 7 days": 7,
      "New NCSC NZ alerts, 72 h": 0
     }
    },

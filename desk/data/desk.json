@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:00:32Z",
+ "generated_at": "2026-12-24T00:23:49Z",
  "signals": [
   {
    "id": "global-grids",
@@ -17,8 +17,8 @@
      "bad": "above",
      "unit": "",
      "closeness": 0.0,
-     "week_ago": null,
-     "week_ago_date": null
+     "week_ago": 0,
+     "week_ago_date": "2026-12-23"
     }
    ]
   },
@@ -38,8 +38,8 @@
      "bad": "above",
      "unit": "%",
      "closeness": 0.54,
-     "week_ago": null,
-     "week_ago_date": null
+     "week_ago": 5.4,
+     "week_ago_date": "2026-12-23"
     },
     {
      "label": "Rise in one month",
@@ -48,8 +48,8 @@
      "bad": "above",
      "unit": "%",
      "closeness": -0.26,
-     "week_ago": null,
-     "week_ago_date": null
+     "week_ago": -1.3,
+     "week_ago_date": "2026-12-23"
     }
    ]
   },
@@ -69,8 +69,8 @@
      "bad": "above",
      "unit": "",
      "closeness": 0.71,
-     "week_ago": null,
-     "week_ago_date": null
+     "week_ago": 119.0,
+     "week_ago_date": "2026-12-23"
     }
    ]
   },
@@ -90,8 +90,8 @@
      "bad": "above",
      "unit": "",
      "closeness": 0.0,
-     "week_ago": null,
-     "week_ago_date": null
+     "week_ago": 0,
+     "week_ago_date": "2026-12-23"
     }
    ]
   },
@@ -111,8 +111,8 @@
      "bad": "above",
      "unit": "",
      "closeness": 0.667,
-     "week_ago": null,
-     "week_ago_date": null
+     "week_ago": 2,
+     "week_ago_date": "2026-12-23"
     }
    ]
   },
@@ -127,13 +127,13 @@
    "gauges": [
     {
      "label": "Highest scale now",
-     "value": 1,
+     "value": 0,
      "line": 3,
      "bad": "above",
      "unit": "",
-     "closeness": 0.333,
-     "week_ago": null,
-     "week_ago_date": null
+     "closeness": 0.0,
+     "week_ago": 1,
+     "week_ago_date": "2026-12-23"
     },
     {
      "label": "Geomagnetic forecast",
@@ -142,8 +142,8 @@
      "bad": "above",
      "unit": "",
      "closeness": 0.25,
-     "week_ago": null,
-     "week_ago_date": null
+     "week_ago": 1,
+     "week_ago_date": "2026-12-23"
     }
    ]
   },
@@ -163,8 +163,8 @@
      "bad": "below",
      "unit": "%",
      "closeness": 1.034,
-     "week_ago": null,
-     "week_ago_date": null
+     "week_ago": 58,
+     "week_ago_date": "2026-12-23"
     },
     {
      "label": "Bab el-Mandeb",
@@ -173,8 +173,8 @@
      "bad": "below",
      "unit": "%",
      "closeness": 1.579,
-     "week_ago": null,
-     "week_ago_date": null
+     "week_ago": 38,
+     "week_ago_date": "2026-12-23"
     },
     {
      "label": "Strait of Hormuz",
@@ -183,8 +183,8 @@
      "bad": "below",
      "unit": "%",
      "closeness": 15.0,
-     "week_ago": null,
-     "week_ago_date": null
+     "week_ago": 4,
+     "week_ago_date": "2026-12-23"
     },
     {
      "label": "Malacca Strait",
@@ -193,8 +193,8 @@
      "bad": "below",
      "unit": "%",
      "closeness": 0.619,
-     "week_ago": null,
-     "week_ago_date": null
+     "week_ago": 97,
+     "week_ago_date": "2026-12-23"
     },
     {
      "label": "Taiwan Strait",
@@ -203,8 +203,8 @@
      "bad": "below",
      "unit": "%",
      "closeness": 0.706,
-     "week_ago": null,
-     "week_ago_date": null
+     "week_ago": 85,
+     "week_ago_date": "2026-12-23"
     }
    ]
   },
@@ -234,8 +234,8 @@
      "bad": "above",
      "unit": "",
      "closeness": 0.0,
-     "week_ago": null,
-     "week_ago_date": null
+     "week_ago": 0,
+     "week_ago_date": "2026-12-23"
     }
    ]
   },
@@ -250,13 +250,13 @@
    "gauges": [
     {
      "label": "NZ incidents, 7 days",
-     "value": 8,
+     "value": 7,
      "line": 2,
      "bad": "above",
      "unit": "",
-     "closeness": 4.0,
-     "week_ago": null,
-     "week_ago_date": null
+     "closeness": 3.5,
+     "week_ago": 8,
+     "week_ago_date": "2026-12-23"
     },
     {
      "label": "New NCSC NZ alerts, 72 h",
@@ -265,8 +265,8 @@
      "bad": "above",
      "unit": "",
      "closeness": 0.0,
-     "week_ago": null,
-     "week_ago_date": null
+     "week_ago": 0,
+     "week_ago_date": "2026-12-23"
     }
    ]
   },
@@ -286,8 +286,8 @@
      "bad": "above",
      "unit": "",
      "closeness": 0.0,
-     "week_ago": null,
-     "week_ago_date": null
+     "week_ago": 0,
+     "week_ago_date": "2026-12-23"
     }
    ]
   },
@@ -307,8 +307,8 @@
      "bad": "above",
      "unit": "",
      "closeness": 0.0,
-     "week_ago": null,
-     "week_ago_date": null
+     "week_ago": 0,
+     "week_ago_date": "2026-12-23"
     },
     {
      "label": "Highest volcano alert level",
@@ -317,8 +317,8 @@
      "bad": "above",
      "unit": "",
      "closeness": 0.667,
-     "week_ago": null,
-     "week_ago_date": null
+     "week_ago": 2,
+     "week_ago_date": "2026-12-23"
     }
    ]
   }
