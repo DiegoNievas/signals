@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:29:47Z",
+ "generated_at": "2026-12-24T18:45:48Z",
  "signals": [
   {
    "id": "global-grids",
@@ -127,11 +127,11 @@
    "gauges": [
     {
      "label": "Highest scale now",
-     "value": 0,
+     "value": 1,
      "line": 3,
      "bad": "above",
      "unit": "",
-     "closeness": 0.0,
+     "closeness": 0.333,
      "week_ago": 1,
      "week_ago_date": "2026-12-23"
     },
@@ -250,11 +250,11 @@
    "gauges": [
     {
      "label": "NZ incidents, 7 days",
-     "value": 7,
+     "value": 9,
      "line": 2,
      "bad": "above",
      "unit": "",
-     "closeness": 3.5,
+     "closeness": 4.5,
      "week_ago": 8,
      "week_ago_date": "2026-12-23"
     },
