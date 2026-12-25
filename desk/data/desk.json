@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T15:45:03Z",
+ "generated_at": "2026-12-25T21:20:27Z",
  "signals": [
   {
    "id": "global-grids",
@@ -250,11 +250,11 @@
    "gauges": [
     {
      "label": "NZ incidents, 7 days",
-     "value": 9,
+     "value": 11,
      "line": 2,
      "bad": "above",
      "unit": "",
-     "closeness": 4.5,
+     "closeness": 5.5,
      "week_ago": 8,
      "week_ago_date": "2026-12-23"
     },
