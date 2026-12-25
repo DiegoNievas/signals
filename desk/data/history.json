@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T06:26:04Z",
+ "updated_at": "2026-12-25T15:45:03Z",
  "runs": [
   {
    "at": "2026-12-23T10:18:55Z",
@@ -96,6 +96,18 @@
   },
   {
    "at": "2026-12-25T06:26:04Z",
+   "errors": {
+    "fuel": "RuntimeError: the site's bot protection refuses automated reads, directly (HTTP 403) and through the relay (a bot-protection challenge)"
+   },
+   "counts": {
+    "normal": 9,
+    "watch": 2,
+    "act": 0,
+    "stale": 1
+   }
+  },
+  {
+   "at": "2026-12-25T15:45:03Z",
    "errors": {
     "fuel": "RuntimeError: the site's bot protection refuses automated reads, directly (HTTP 403) and through the relay (a bot-protection challenge)"
    },
@@ -305,7 +317,7 @@
     "level": "normal",
     "gauge": {
      "Highest scale now": 0,
-     "Geomagnetic forecast": 0
+     "Geomagnetic forecast": 1
     }
    },
    "shipping": {

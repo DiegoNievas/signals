@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:26:04Z",
+ "generated_at": "2026-12-25T15:45:03Z",
  "signals": [
   {
    "id": "global-grids",
@@ -137,11 +137,11 @@
     },
     {
      "label": "Geomagnetic forecast",
-     "value": 0,
+     "value": 1,
      "line": 4,
      "bad": "above",
      "unit": "",
-     "closeness": 0.0,
+     "closeness": 0.25,
      "week_ago": 1,
      "week_ago_date": "2026-12-23"
     }
