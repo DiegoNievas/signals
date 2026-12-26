@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T14:55:17Z",
+ "updated_at": "2026-12-26T20:09:04Z",
  "errors": {
   "fuel": "RuntimeError: the site's bot protection refuses automated reads, directly (HTTP 403) and through the relay (a bot-protection challenge)"
  },

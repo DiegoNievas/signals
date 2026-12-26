@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T14:55:17Z",
+ "updated_at": "2026-12-26T20:09:04Z",
  "trials": [
   {
    "id": "travel-l3",
@@ -15,7 +15,7 @@
     "label": "raised to level 3 or 4, last 7 days"
    },
    "raised": [],
-   "last_ok": "2026-12-26T14:55:17Z",
+   "last_ok": "2026-12-26T20:09:04Z",
    "error": null
   },
   {
@@ -101,7 +101,7 @@
      "quote": null
     }
    ],
-   "last_ok": "2026-12-26T14:55:17Z",
+   "last_ok": "2026-12-26T20:09:04Z",
    "error": null
   },
   {
@@ -217,7 +217,7 @@
     }
    },
    "as_of": "2026-12-21",
-   "last_ok": "2026-12-26T14:55:17Z",
+   "last_ok": "2026-12-26T20:09:04Z",
    "error": null
   }
  ]
