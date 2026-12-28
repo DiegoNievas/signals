@@ -150,9 +150,32 @@
     }
   }
 
-  get('/desk/data/news.json').then(news).catch((e) => { if (e.message !== 'locked') empty($('news-areas'), 'Conflict news could not be loaded.'); });
+  // Summary strip: four plain counts, each worked out from the data shown further down.
+  const kpi = (label, n, of, detail, tone) => {
+    const k = el('div', 'kpi' + (tone ? ' ' + tone : '')); const num = el('div', 'kn', String(n));
+    if (of != null) num.append(el('small', null, ' / ' + of));
+    k.append(el('div', 'kl', label), num, el('div', 'kd', detail)); return k;
+  };
+  const kpis = { };
+  const drawKpis = () => $('kpis').replaceChildren(...['watch', 'near', 'news', 'src'].filter((k) => kpis[k]).map((k) => kpis[k]));
+
+  get('/desk/data/news.json').then((n) => {
+    const day = (n.theatres || []).reduce((a, t) => a + t.day, 0), top = (n.theatres || [])[0];
+    kpis.news = kpi('Conflict stories · 24 h', day, null, top ? 'Most: ' + top.theatre : 'None collected', null); drawKpis();
+    return n;
+  }).then(news).catch((e) => { if (e.message !== 'locked') empty($('news-areas'), 'Conflict news could not be loaded.'); });
   Promise.all([get('/desk/data/desk.json'), get('/desk/data/trials.json'), get('/desk/data/history.json'), get('/data/indicators.json')])
-    .then(([desk, tr, hist, ind]) => { $('upd').textContent = nz(desk.generated_at); early(desk); trials(tr); health(ind, hist); })
+    .then(([desk, tr, hist, ind]) => {
+      $('upd').textContent = nz(desk.generated_at); early(desk); trials(tr); health(ind, hist);
+      const rows = ind.indicators, w = rows.filter((r) => r.level === 'watch' || r.level === 'act');
+      kpis.watch = kpi('Signals at watch', w.length, rows.length, w.length ? w.map((r) => r.area).join(', ') : 'All within the usual range', w.length ? 'warn' : 'ok');
+      const g = []; for (const s of desk.signals) for (const x of s.gauges) if (x.closeness != null) g.push(x);
+      const near = g.filter((x) => x.closeness >= 0.8), past = near.filter((x) => x.closeness >= 1).length;
+      kpis.near = kpi('Figures near or past their line', near.length, g.length, `${past} past · ${near.length - past} near`, near.length ? 'warn' : 'ok');
+      const bad = rows.filter((r) => r.error || r.level === 'stale');
+      kpis.src = kpi('Sources not read', bad.length, rows.length, bad.length ? bad.map((r) => r.area).join(', ') : 'Every source read last run', bad.length ? 'warn' : 'ok');
+      drawKpis();
+    })
     .catch((e) => { if (e.message !== 'locked') empty($('early-list'), 'The Desk data could not be loaded. Try again shortly.'); });
   get('/api/desk-notes').then((n) => { assessment(n.assessment); leads(n.leads); })
     .catch((e) => { if (e.message !== 'locked') { empty($('assess-body'), 'The private notes could not be loaded.'); empty($('leads-body'), ''); } });
