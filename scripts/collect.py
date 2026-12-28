@@ -415,7 +415,12 @@ FUEL_DATASET = "https://catalogue.data.govt.nz/api/3/action/package_show?id=5363
 def fuel_series():
     """{date: {fuel: {category: days}}} from MBIE's weekly fuel stock data."""
     import csv, io
-    res = get_json(FUEL_DATASET)["result"]["resources"]
+    raw = get(FUEL_DATASET)
+    try:
+        res = json.loads(raw)["result"]["resources"]
+    except ValueError:
+        txt = re.sub(r"\s+", " ", raw[:300].decode("utf-8", "replace"))
+        raise RuntimeError("data.govt.nz sent a page, not data" + (": a bot-protection challenge" if re.search(r"challenge|captcha|cf-|incapsula|just a moment", txt, re.I) else f": {txt[:120]}"))
     out = {}
     for f, key in [("petrol", "petrol"), ("diesel", "diesel"), ("jet fuel", "jet")]:
         r = next((r for r in res if key in (r.get("name") or "").lower() and (r.get("format") or "").upper() == "CSV"), None)
