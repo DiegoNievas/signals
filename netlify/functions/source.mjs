@@ -2,7 +2,6 @@
 // so the collector can read them. It fetches only these addresses, returns the page unchanged as plain text
 // (never rendered as HTML on this site), and Netlify's CDN keeps each copy for 30 minutes.
 const SOURCES = {
-  'mbie-fuel': 'https://www.mbie.govt.nz/building-and-energy/energy-and-natural-resources/energy-generation-and-markets/liquid-fuel-market/fuel-supply-disruption-response/fuel-stock-and-shipping-updates',
   'ncsc-alerts': 'https://www.ncsc.govt.nz/alerts/',
 };
 const UA = 'signals.diegonievas.com collector (+https://signals.diegonievas.com)';

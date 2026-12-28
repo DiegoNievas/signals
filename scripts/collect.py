@@ -407,28 +407,42 @@ def shipping(prev, manual):
 MSO = {"petrol": 28, "diesel": 21, "jet fuel": 24}
 
 
+# MBIE publishes the figures behind its fuel stock page on data.govt.nz, which (unlike mbie.govt.nz) lets
+# automated reads through. One CSV per fuel: DATE, days of supply, STOCK CATEGORY.
+FUEL_DATASET = "https://catalogue.data.govt.nz/api/3/action/package_show?id=536383ca-3907-491e-89d7-ca307cb74db7"
+
+
+def fuel_series():
+    """{date: {fuel: {category: days}}} from MBIE's weekly fuel stock data."""
+    import csv, io
+    res = get_json(FUEL_DATASET)["result"]["resources"]
+    out = {}
+    for f, key in [("petrol", "petrol"), ("diesel", "diesel"), ("jet fuel", "jet")]:
+        r = next((r for r in res if key in (r.get("name") or "").lower() and (r.get("format") or "").upper() == "CSV"), None)
+        if not r:
+            raise RuntimeError(f"no {f} file in MBIE's data.govt.nz dataset")
+        for row in csv.reader(io.StringIO(get(r["url"], timeout=60).decode("utf-8-sig", "replace"))):
+            if len(row) >= 3 and re.match(r"\d{4}-\d{2}-\d{2}$", row[0].strip()):
+                out.setdefault(row[0].strip(), {}).setdefault(f, {})[row[2].strip().lower()] = float(row[1])
+    return out
+
+
 def fuel(prev, manual):
-    src = INDICATORS_BY_ID["fuel"]["source_url"]
-    raw, via = get_source(src, "mbie-fuel")
-    page = raw.decode("utf-8", "replace")
-    text = strip(page)
-    m = re.search(r"as at[^.]{0,40}?(\d{1,2} [A-Z][a-z]+(?: \d{4})?)", text)
-    as_of = m.group(1) if m else ""
-    rows = {}
-    for tr in re.findall(r"<tr[\s\S]*?</tr>", page, re.I):
-        cells = [strip(c) for c in re.findall(r"<t[hd][^>]*>([\s\S]*?)</t[hd]>", tr, re.I)]
-        if cells:
-            rows[cells[0].lower()] = cells[1:]
+    series = fuel_series()
+    dates = sorted(d for d, v in series.items() if len(v) == 3)
+    if not dates:
+        raise RuntimeError("no complete MBIE update in the data")
 
-    def nums(key):
-        k = next((r for r in rows if r.startswith(key)), None)
-        if not k:
-            raise RuntimeError(f"row '{key}' not found on MBIE page")
-        vals = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", " ".join(rows[k]))]
-        return vals[-3:]  # petrol, diesel, jet fuel (ignore a ship count if present)
+    def snap(d):
+        v = series[d]
+        cat = lambda f, c: next((x for k, x in v[f].items() if k.startswith(c)), 0.0)
+        inc = [cat(f, "in-country") for f in ["petrol", "diesel", "jet fuel"]]
+        eez = [cat(f, "on water within") for f in ["petrol", "diesel", "jet fuel"]]
+        out_ = [cat(f, "on water outside") for f in ["petrol", "diesel", "jet fuel"]]
+        return inc, eez, [inc[i] + eez[i] + out_[i] for i in range(3)]
 
-    inc, eez = nums("in-country"), nums("on water within")
-    total = nums("total")
+    as_of = dates[-1]
+    inc, eez, total = snap(as_of)
     below_now, parts, items = [], [], []
     for i, f in enumerate(["petrol", "diesel", "jet fuel"]):
         near = inc[i] + eez[i]
@@ -438,8 +452,11 @@ def fuel(prev, manual):
             below_now.append(f)
     # The obligation is a monthly average per importer, so one snapshot below it isn't a breach.
     # Watch only when the same fuel is below in two consecutive MBIE updates (one entry per "as at" date).
-    hist = [h for h in ((prev or {}).get("details") or {}).get("updates", []) if h.get("as_of") != as_of]
-    hist = (hist + [{"as_of": as_of, "below": below_now}])[-6:]
+    # The data holds every update, so the previous one is read from it rather than remembered.
+    hist = []
+    for d in dates[-6:]:
+        i2, e2, _ = snap(d)
+        hist.append({"as_of": d, "below": [f for k, f in enumerate(["petrol", "diesel", "jet fuel"]) if i2[k] + e2[k] < MSO[f]]})
     two = set(hist[-1]["below"]) & set(hist[-2]["below"]) if len(hist) >= 2 else set()
     low = [f for f in ["petrol", "diesel", "jet fuel"] if f in two]
     level = "watch" if low else "normal"
@@ -449,11 +466,12 @@ def fuel(prev, manual):
         head = "This MBIE update is below the obligation level for " + " and ".join(below_now) + "; watch needs two updates in a row. "
     else:
         head = "All fuels are at or above the level of cover the minimum stockholding obligation requires. "
-    what = head + ". ".join(parts) + ". (The obligation itself is a monthly average for each importer.)"
+    when = dt.datetime.strptime(as_of, "%Y-%m-%d").strftime("%-d %B %Y")
+    what = f"MBIE figures for {when}. " + head + ". ".join(parts) + ". (The obligation itself is a monthly average for each importer.)"
     worst = min(items, key=lambda i: i["value"] - i["mark"])
     g = glance(worst["text"], f"{worst['label'].lower()} in or near NZ (obligation level {worst['mark']})", bars(items, "below"))
     return level, what, as_of, {"in_country": inc, "within_eez": eez, "total": total, "below_now": below_now, "low": low,
-                                "updates": hist, "via": via, "glance": g}
+                                "updates": hist, "glance": g}
 
 
 

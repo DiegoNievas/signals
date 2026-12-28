@@ -89,8 +89,8 @@ INDICATORS = [
     },
     {
         "id": "fuel", "layer": "path", "area": "Fuel stocks",
-        "source_name": "MBIE fuel stock and shipping updates",
-        "source_url": "https://www.mbie.govt.nz/building-and-energy/energy-and-natural-resources/energy-generation-and-markets/liquid-fuel-market/fuel-supply-disruption-response/fuel-stock-and-shipping-updates",
+        "source_name": "MBIE weekly fuel stock updates (data.govt.nz)",
+        "source_url": "https://catalogue.data.govt.nz/dataset/weekly-fuel-stock-updates",
         "max_age_h": 24 * 4,
         "threshold": "Watch if, in two MBIE updates in a row, in-country stock plus ships within New Zealand waters is below the level of cover the minimum stockholding obligation requires for the same fuel: 28 days for petrol, 21 for diesel, 24 for jet fuel. The obligation itself is a monthly average for each importer, so one snapshot isn't a breach.",
         "reach": "New Zealand imports all of its refined fuel. Stocks on hand are the buffer if shipping is disrupted.",
