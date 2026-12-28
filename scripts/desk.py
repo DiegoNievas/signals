@@ -243,3 +243,8 @@ def write(rows, prev_rows, errors, now, get, folder="desk/data"):
     save("history.json", hist)
     save("desk.json", {"generated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "signals": desk_rows(rows, gauge_by_id, hist, now)})
     save("trials.json", run_trials(rows, prev_rows, load("trials.json", {}), now, get))
+    try:
+        import news
+        save("news.json", news.collect(get, load("news.json", {}), now))
+    except Exception as e:
+        print(f"news: {type(e).__name__}: {e}")

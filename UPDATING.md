@@ -74,6 +74,7 @@ Added one at a time, each shown as "in review" for two weeks. Added so far: over
 `/desk/` is a working view for invited readers only (Netlify Identity, role `desk`; anyone else is sent to `/signin/`). It never changes the public signals.
 
 - **Early warning, trial signals, system health** come from the collector (`scripts/desk.py`) and are written to `desk/data/`. Those files are also in this public repo, so nothing in them may be secret.
+- **Conflict news** (`scripts/news.py`, agreed by Diego on 29 December 2026, Desk only): war and armed-conflict headlines from RNZ, BBC, Al Jazeera and ABC (Australia) feeds plus GDELT, grouped by area with copies merged, kept 7 days. News reports, never a signal or a threshold, and never shown on the public page.
 - **Trial signals** (`TRIALS` in `scripts/desk.py`) are candidates being tested. A trial never feeds the public page; promoting one to a public signal is a threshold decision for Diego, made in indicators.py and this file together.
 - **Assessment and Being checked** are private notes kept outside the repo (`~/Claude/signals-desk/`) and uploaded with `python3 scripts/desk_notes.py <file> assessment|leads` to Netlify Blobs. They are judgement and unchecked reports: keep them labelled as such, cite the facts they draw on, and never copy them onto the public page.
 - Access: invite people in Netlify → Identity. Only invited accounts get the `desk` role (`netlify/functions/identity-signup.mjs`).

@@ -63,6 +63,41 @@
     }
   }
 
+  function news(n) {
+    const areas = $('news-areas'), list = $('news-list');
+    if (!n || !(n.stories || []).length) { empty(areas, 'No conflict headlines collected yet.'); list.replaceChildren(); return; }
+    areas.replaceChildren(el('h3', null, 'Where the reporting is'), el('p', 'dmeta', 'Stories per area in the last 24 hours (bar) and 7 days. More coverage means more reporting, not necessarily more fighting.'));
+    const max = Math.max(1, ...n.theatres.map((t) => t.day));
+    for (const t of n.theatres) {
+      const r = el('div', 'nrow'), tr = el('div', 'gtrack'), f = el('div', 'gfill');
+      f.style.width = (100 * t.day / max) + '%'; tr.append(f);
+      const a = el('a', 'nname', t.theatre); a.href = '#news-' + t.theatre.replace(/\W+/g, '-').toLowerCase();
+      r.append(a, tr, el('span', 'ncount', `${t.day} · ${t.week}`)); areas.append(r);
+    }
+    const errs = Object.keys(n.errors || {});
+    areas.append(el('p', 'dmeta', `Collected ${nz(n.generated_at)}${errs.length ? ' · not read this time: ' + errs.join(', ') : ''}`));
+    list.replaceChildren();
+    for (const t of n.theatres) {
+      const box = el('details', 'dcard nbox'); box.id = 'news-' + t.theatre.replace(/\W+/g, '-').toLowerCase();
+      if (t.day > 0) box.open = true;
+      const sm = el('summary'); sm.append(el('b', null, t.theatre), el('span', 'dmeta', ` ${t.day} in 24 hours · ${t.week} in 7 days`)); box.append(sm);
+      const stories = n.stories.filter((s) => s.theatre === t.theatre);
+      const outlets = stories.filter((s) => s.kind === 'outlet'), wide = stories.filter((s) => s.kind !== 'outlet');
+      const item = (s) => {
+        const p = el('p', 'nitem'); p.append(link(s.url, s.title));
+        const others = (s.also || []).filter((a) => a.kind === 'outlet').map((a) => a.source), more = (s.also || []).length - others.length;
+        p.append(el('span', 'dmeta', ` · ${s.source}, ${nz(s.published)}${others.length ? ' · also ' + [...new Set(others)].join(', ') : ''}${more ? ` · ${more} more outlet${more > 1 ? 's' : ''}` : ''}`));
+        return p;
+      };
+      outlets.slice(0, 12).forEach((s) => box.append(item(s)));
+      if (wide.length) {
+        const w = el('details', 'nwide'); w.append(el('summary', null, `Wider net (GDELT, outlets not vetted): ${wide.length}`));
+        wide.slice(0, 15).forEach((s) => w.append(item(s))); box.append(w);
+      }
+      list.append(box);
+    }
+  }
+
   function leads(l) {
     const box = $('leads-body');
     if (!l || !(l.items || []).length) return empty(box, 'Nothing being checked right now.');
@@ -115,6 +150,7 @@
     }
   }
 
+  get('/desk/data/news.json').then(news).catch((e) => { if (e.message !== 'locked') empty($('news-areas'), 'Conflict news could not be loaded.'); });
   Promise.all([get('/desk/data/desk.json'), get('/desk/data/trials.json'), get('/desk/data/history.json'), get('/data/indicators.json')])
     .then(([desk, tr, hist, ind]) => { $('upd').textContent = nz(desk.generated_at); early(desk); trials(tr); health(ind, hist); })
     .catch((e) => { if (e.message !== 'locked') empty($('early-list'), 'The Desk data could not be loaded. Try again shortly.'); });

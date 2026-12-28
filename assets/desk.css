@@ -52,3 +52,13 @@ form input { font:inherit; padding:9px 10px; border:1px solid var(--line); borde
 .btn { font:inherit; font-weight:600; background:var(--ink); color:var(--bg); border:0; border-radius:8px; padding:9px 16px; cursor:pointer; text-decoration:none; display:inline-block; }
 .linkbtn { font:inherit; background:none; border:0; color:var(--ink); text-decoration:underline; cursor:pointer; padding:0; }
 .pill.near { color:var(--watch); }
+.nrow { display:grid; grid-template-columns:minmax(0,15em) 1fr 4em; gap:10px; align-items:center; font-size:13.5px; margin:5px 0; }
+.nrow .gtrack { margin:0; }
+.nname { color:var(--fg); }
+.ncount { color:var(--muted); text-align:right; font-variant-numeric:tabular-nums; }
+.nbox { margin-top:10px; }
+.nbox > summary { cursor:pointer; list-style:revert; }
+.nitem { margin:8px 0 0; font-size:14px; }
+.nwide { margin-top:10px; font-size:13px; }
+.nwide > summary { cursor:pointer; color:var(--muted); }
+@media (max-width:600px) { .nrow { grid-template-columns:minmax(0,9em) 1fr 3.5em; } }
