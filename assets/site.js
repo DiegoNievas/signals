@@ -1,5 +1,8 @@
 // Renders data/indicators.json and data/heard.json. No inline scripts or style attributes (the CSP blocks them);
 // sizes are set through element.style, which the CSP allows.
+// Netlify's invitation and password-reset emails link to the home page with a token after "#".
+// Send those straight to the sign-in page, which knows what to do with them.
+if (/(?:^#|&)(?:invite|recovery|confirmation|email_change)_token=/.test(location.hash)) location.replace('/signin/' + location.hash);
 (function () {
   const LEVEL = { normal: 'Normal', watch: 'Watch', act: 'Act', stale: 'No recent data' };
   const COLUMN = { global: 'The world', path: 'Ways in', nz: 'At home' };

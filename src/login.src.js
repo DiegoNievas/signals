@@ -4,7 +4,7 @@ import { login, logout, getUser, handleAuthCallback, acceptInvite, refreshSessio
 const ROLE = 'desk';
 const $ = (id) => document.getElementById(id);
 const show = (id, on) => { const e = $(id); if (e) e.hidden = !on; };
-const say = (msg, bad) => { const e = $('bf-msg'); e.textContent = msg || ''; e.classList.toggle('bad', !!bad); };
+const say = (msg, bad) => { const e = $('bf-msg'); e.textContent = msg || ''; e.classList.toggle('bad', !!bad); if (msg) e.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); };
 const goTab = () => {};
 
 let mode = 'login', token = null;
