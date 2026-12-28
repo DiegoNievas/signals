@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T11:48:27Z",
+ "generated_at": "2026-12-28T19:03:13Z",
  "sources": [
   "RNZ",
   "BBC",
@@ -13,26 +13,175 @@
  "theatres": [
   {
    "theatre": "United States, Cuba and the Caribbean",
-   "day": 10,
-   "week": 11
-  },
-  {
-   "theatre": "Israel, Gaza and Lebanon",
-   "day": 3,
-   "week": 3
+   "day": 23,
+   "week": 24
   },
   {
    "theatre": "Russia and Ukraine",
-   "day": 2,
-   "week": 2
+   "day": 4,
+   "week": 4
+  },
+  {
+   "theatre": "Israel, Gaza and Lebanon",
+   "day": 1,
+   "week": 3
   },
   {
    "theatre": "Yemen and the Red Sea",
-   "day": 2,
+   "day": 1,
    "week": 2
+  },
+  {
+   "theatre": "Sudan",
+   "day": 1,
+   "week": 1
   }
  ],
  "stories": [
+  {
+   "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-28T18:40:56Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Damage and destruction at Cuban site after US strikes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-28T18:20:01Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+   "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-28T18:15:48Z",
+   "theatre": "Russia and Ukraine",
+   "also": []
+  },
+  {
+   "title": "Live: Trump says US 'not finished' in Cuba as UN condemns strikes",
+   "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+   "source": "ABC (Australia)",
+   "kind": "outlet",
+   "published": "2026-12-28T17:57:13Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Major airlines halt flights to Cuba after US air strikes",
+   "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-28T17:12:17Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "US Congress reacts to Trump’s military attack on Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-28T16:39:37Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+   "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-28T16:35:06Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
+   "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-28T16:06:56Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Trump says Cuba faces 'overwhelming attack' if it retaliates against strike",
+   "url": "https://www.abc.net.au/news/2026-12-29/donald-trump-warns-more-cuba-strikes-could-come/107541960",
+   "source": "ABC (Australia)",
+   "kind": "outlet",
+   "published": "2026-12-28T15:30:34Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Indian students detained during protest against US strike on Cuba",
+   "url": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-28T15:04:43Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Cubans in Miami celebrate US strikes on Cuba",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-28T14:45:39Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Can Sudan’s war finally end in 2027?",
+   "url": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-28T14:37:38Z",
+   "theatre": "Sudan",
+   "also": []
+  },
+  {
+   "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-28T14:33:25Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+   "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-28T14:25:55Z",
+   "theatre": "Russia and Ukraine",
+   "also": []
+  },
+  {
+   "title": "Why has the US launched an attack on Cuba?",
+   "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "kind": "outlet",
+   "published": "2026-12-28T14:19:07Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "US launches 'precision strikes' on Cuba in 32-bomb operation",
+   "url": "https://www.abc.net.au/news/2026-12-28/us-launches-precision-strikes-on-cuba-in-32-bomb-operation/107541536",
+   "source": "ABC (Australia)",
+   "kind": "outlet",
+   "published": "2026-12-28T12:03:56Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
   {
    "title": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
@@ -130,7 +279,13 @@
    "kind": "outlet",
    "published": "2026-12-28T07:14:26Z",
    "theatre": "United States, Cuba and the Caribbean",
-   "also": []
+   "also": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
+     "kind": "outlet"
+    }
+   ]
   },
   {
    "title": "Israeli air strike interrupts live report in eastern Lebanon",
