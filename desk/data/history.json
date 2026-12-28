@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T19:03:13Z",
+ "updated_at": "2026-12-28T21:39:51Z",
  "runs": [
   {
    "at": "2026-12-23T10:18:55Z",
@@ -278,9 +278,30 @@
     "act": 0,
     "stale": 1
    }
+  },
+  {
+   "at": "2026-12-28T21:39:51Z",
+   "errors": {
+    "shipping": "RuntimeError: no chokepoints read",
+    "fuel": "RuntimeError: the site's bot protection refuses automated reads, directly (HTTP 403) and through the relay (a bot-protection challenge)"
+   },
+   "counts": {
+    "normal": 8,
+    "watch": 3,
+    "act": 0,
+    "stale": 1
+   }
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "at": "2026-12-28T21:39:51Z",
+   "id": "travel",
+   "area": "Overseas travel advice",
+   "from": "normal",
+   "to": "watch"
+  }
+ ],
  "daily": {
   "2026-12-23": {
    "global-grids": {
@@ -703,9 +724,9 @@
     }
    },
    "travel": {
-    "level": "normal",
+    "level": "watch",
     "gauge": {
-     "Raised to Do not travel, 7 days": 0
+     "Raised to Do not travel, 7 days": 1
     }
    },
    "outbreaks": {

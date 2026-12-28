@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T19:03:13Z",
+ "updated_at": "2026-12-28T21:39:51Z",
  "trials": [
   {
    "id": "travel-l3",
@@ -8,14 +8,20 @@
    "source_url": "https://www.safetravel.govt.nz/destinations",
    "rule": "Watch if MFAT raises any destination to level 3 (Avoid non-essential travel) or level 4 in the last 7 days.",
    "why": "Tests whether the public travel signal should also count level 3 raises.",
-   "level": "normal",
-   "what": "No destination raised to level 3 or 4 in the last 7 days. 11 destinations are at level 3.",
+   "level": "watch",
+   "what": "Raised in the last 7 days: Cuba (to Do not travel).",
    "glance": {
-    "big": "0",
+    "big": "1",
     "label": "raised to level 3 or 4, last 7 days"
    },
-   "raised": [],
-   "last_ok": "2026-12-28T19:03:13Z",
+   "raised": [
+    {
+     "name": "Cuba",
+     "to": "Do not travel",
+     "seen": "2026-12-28T21:39:51Z"
+    }
+   ],
+   "last_ok": "2026-12-28T21:39:51Z",
    "error": null
   },
   {
@@ -101,7 +107,7 @@
      "quote": null
     }
    ],
-   "last_ok": "2026-12-28T19:03:13Z",
+   "last_ok": "2026-12-28T21:39:51Z",
    "error": null
   },
   {
@@ -217,7 +223,7 @@
     }
    },
    "as_of": "2026-12-28",
-   "last_ok": "2026-12-28T19:03:13Z",
+   "last_ok": "2026-12-28T21:39:51Z",
    "error": null
   }
  ]
