@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:55:44Z",
+ "generated_at": "2026-12-28T23:59:12Z",
  "sources": [
   "RNZ",
   "BBC",
@@ -65,14 +65,14 @@
    "week": 2
   },
   {
-   "theatre": "Syria and Iraq",
-   "day": 1,
-   "week": 2
-  },
-  {
    "theatre": "Afghanistan, Pakistan and Kashmir",
    "day": 1,
    "week": 1
+  },
+  {
+   "theatre": "Syria and Iraq",
+   "day": 0,
+   "week": 2
   }
  ],
  "stories": [
