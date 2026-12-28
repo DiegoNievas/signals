@@ -41,6 +41,7 @@ These live in `scripts/indicators.py`; change both together, and never change a 
 Notes on the thresholds:
 
 - **Shipping** uses a fixed baseline, January to October 2023, because traffic at several chokepoints has been well below that level for long stretches since; a rolling "year before" baseline would gradually treat a long disruption as usual. Changed on 23 December 2026 (it was "the year before").
+- **Shipping** is read from PortWatch's live service and, when that turns requests away (its quota is shared by every PortWatch user and ran out from 28 December 2026), from PortWatch's own download file of the same table. Same figures, same threshold; the Desk notes which was used.
 - **Fuel** needs two MBIE updates in a row because the obligation is a monthly average of daily stock for each importer, measured against that importer's own demand; MBIE's figure is a national snapshot. Changed on 23 December 2026.
 - **Internet** ignores IODA events shorter than an hour (15-minute blips were counting as national outages). Changed on 23 December 2026.
 - **Disease outbreaks** uses only WHO's own statement of the global risk. Reports that give risk by country group (for example Ebola) are listed with WHO's wording but can't set watch on their own.

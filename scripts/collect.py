@@ -324,6 +324,8 @@ def chokepoint_rows(pid, where_dates):
     rows, off = [], 0
     while True:
         j = get_json(f"{ARC}/Daily_Chokepoints_Data/FeatureServer/0/query?where={where}&outFields=date,n_total&orderByFields=date&resultOffset={off}&resultRecordCount=1000&f=json", timeout=60)
+        if "error" in j:  # ArcGIS reports refusals (such as its quota) inside an HTTP 200 reply
+            raise RuntimeError(f"PortWatch: {j['error'].get('message', 'error')}")
         feats = j.get("features", [])
         rows += [(day(f["attributes"]["date"]), f["attributes"]["n_total"] or 0) for f in feats]
         if len(feats) < 1000:
@@ -331,19 +333,52 @@ def chokepoint_rows(pid, where_dates):
         off += 1000
 
 
+# The same PortWatch table as a ready-made download. Used when the live service turns requests away:
+# its quota is shared by every PortWatch user and has run out for days at a time.
+PORTWATCH_CSV = "https://hub.arcgis.com/api/download/v1/items/3da2b9ca97684916b75c4013f95d18ab/csv?redirect=true&layers=0"
+
+
+def chokepoint_series():
+    """{label: [(date, ships), ...]} from 2023 on, for each chokepoint in CHOKES, and where it came from."""
+    since = (NOW - dt.timedelta(days=30)).strftime("%Y-%m-%d")
+    try:
+        ids = get_json(f"{ARC}/PortWatch_chokepoints_database/FeatureServer/0/query?where=1%3D1&outFields=portid,portname&returnGeometry=false&f=json")
+        if "error" in ids:
+            raise RuntimeError(f"PortWatch: {ids['error'].get('message', 'error')}")
+        names = {f["attributes"]["portid"]: f["attributes"]["portname"] for f in ids.get("features", [])}
+        out = {}
+        for key, label in CHOKES:
+            pid = next((p for p, n in names.items() if key.lower() in (n or "").lower()), None)
+            if pid:
+                out[label] = chokepoint_rows(pid, f"date >= DATE '{BASE_FROM}' AND date <= DATE '{BASE_TO}'") + chokepoint_rows(pid, f"date >= DATE '{since}'")
+        return out, "live"
+    except Exception as e:
+        live_err = f"{type(e).__name__}: {str(e)[:80]}"
+    import csv, io
+    text = get(PORTWATCH_CSV, timeout=180).decode("utf-8-sig", "replace")
+    out = {}
+    for r in csv.DictReader(io.StringIO(text)):
+        d = r["date"].replace("/", "-")[:10]
+        if d < BASE_FROM:
+            continue
+        label = next((lb for key, lb in CHOKES if key.lower() in r["portname"].lower()), None)
+        if label:
+            out.setdefault(label, []).append((d, int(float(r["n_total"] or 0))))
+    return {k: sorted(v) for k, v in out.items()}, f"download file (live service: {live_err})"
+
+
 def shipping(prev, manual):
-    ids = get_json(f"{ARC}/PortWatch_chokepoints_database/FeatureServer/0/query?where=1%3D1&outFields=portid,portname&returnGeometry=false&f=json")
-    names = {f["attributes"]["portid"]: f["attributes"]["portname"] for f in ids.get("features", [])}
+    series, via = chokepoint_series()
     found, lines, low, items = [], [], [], []
     since = (NOW - dt.timedelta(days=30)).strftime("%Y-%m-%d")
     latest = None
     for key, label in CHOKES:
-        pid = next((p for p, n in names.items() if key.lower() in (n or "").lower()), None)
-        if not pid:
+        rows = series.get(label)
+        if not rows:
             lines.append(f"{label}: not found in PortWatch")
             continue
-        base = chokepoint_rows(pid, f"date >= DATE '{BASE_FROM}' AND date <= DATE '{BASE_TO}'")
-        recent = chokepoint_rows(pid, f"date >= DATE '{since}'")
+        base = [(d, v) for d, v in rows if BASE_FROM <= d <= BASE_TO]
+        recent = [(d, v) for d, v in rows if d >= since]
         if len(base) < 250 or len(recent) < 7:
             lines.append(f"{label}: not enough data")
             continue
@@ -364,7 +399,7 @@ def shipping(prev, manual):
     what = ("Traffic is well below its 2023 level at " + ", ".join(low) + ". " if low else "Traffic through the main chokepoints is within its usual range. ") + "; ".join(lines) + " (last 7 days of data against the January to October 2023 average)."
     worst = min(items, key=lambda i: i["value"]) if items else None
     g = glance(worst["text"] if worst else "–", f"{worst['label']}: ships passing vs 2023" if worst else "no data", bars(items, "below"))
-    return level, what, latest, {"low": low, "baseline": f"{BASE_FROM} to {BASE_TO}", "glance": g}
+    return level, what, latest, {"low": low, "baseline": f"{BASE_FROM} to {BASE_TO}", "read_via": via, "glance": g}
 
 
 
