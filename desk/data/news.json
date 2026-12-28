@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T11:43:05Z",
+ "generated_at": "2026-12-28T11:48:27Z",
  "sources": [
   "RNZ",
   "BBC",
@@ -8,7 +8,7 @@
   "GDELT"
  ],
  "errors": {
-  "gdelt": "HTTPError: 429"
+  "gdelt": "HTTP 429 directly; through the relay: HTTPError: HTTP Error 502: Bad Gateway"
  },
  "theatres": [
   {
