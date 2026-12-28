@@ -4,7 +4,7 @@ plus a wider net from the GDELT news index. Agreed by Diego on 29 December 2026 
 These are news reports, not confirmed signals. They never feed the public page or any threshold.
 Writes desk/data/news.json (also in the public repo: headlines and links only).
 """
-import datetime as dt, email.utils, html, json, re, urllib.parse
+import csv, datetime as dt, email.utils, html, io, re, time, zipfile
 
 OUTLETS = [
     ("RNZ", "https://www.rnz.co.nz/rss/world.xml"),
@@ -13,12 +13,14 @@ OUTLETS = [
     ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"),
     ("ABC (Australia)", "https://www.abc.net.au/news/feed/51120/rss.xml"),
 ]
-GDELT_Q = ('(airstrike OR airstrikes OR "missile strike" OR "drone strike" OR shelling OR invasion OR "military strike" '
-           'OR "armed forces" OR ceasefire OR offensive OR insurgents) sourcelang:english')
-GDELT = "https://api.gdeltproject.org/api/v2/doc/doc?" + urllib.parse.urlencode(
-    {"query": GDELT_Q, "mode": "artlist", "format": "json", "timespan": "24h", "maxrecords": "75", "sort": "datedesc"})
-
-RELAY = "https://signals.diegonievas.com/api/source/gdelt-conflict"
+# GDELT 2.0 publishes a file of the English-language news it has read every 15 minutes, with each article's headline.
+# The files have no rate limit, unlike its search API, which turns GitHub's shared servers away.
+GDELT_LAST = "https://data.gdeltproject.org/gdeltv2/lastupdate.txt"
+GDELT_FILE = "https://data.gdeltproject.org/gdeltv2/{}.gkg.csv.zip"
+GDELT_FILES = 16      # four hours of files, the time between collector runs
+GDELT_KEEP = 60       # stories kept from one run, those run by the most sites first
+GDELT_PER_AREA = 12   # so one big story leaves room for the others
+GDELT_BUDGET = 150    # seconds; stop reading files after this
 
 # What counts as war or armed conflict. "Strike" alone also means a labour strike, so it needs a military word with it.
 CONFLICT = re.compile(r"\b(wars?|warfare|wartime|air ?strikes?|(?:military|missile|drone|precision|retaliatory|naval|rocket) (?:strikes?|attacks?)"
@@ -26,8 +28,8 @@ CONFLICT = re.compile(r"\b(wars?|warfare|wartime|air ?strikes?|(?:military|missi
                       r"|army|navy|warships?|ceasefire|truce|hostilities|offensive|insurgen\w+|militants?|rebels?|militia\w*|artillery"
                       r"|front ?line|coup|genocide|war crimes?|hostages?|occupation forces|drones? (?:hit|attack|strike))\b", re.I)
 NOT_CONFLICT = re.compile(r"\b(trade|price|culture|tariff|bidding|talent|console|star|format|streaming|cola|turf|flame) wars?\b"
-                          r"|\bwar on (?:drugs|waste|crime)\b|\bsalvation army\b|\bcharm offensive\b|\boffensive (?:line|comments?|remarks?|content|tweet)"
-                          r"|\bwar of words\b|\bwarhammer\b", re.I)
+                          r"|\bwar on (?:drugs|waste|crime|cars|capitalism|christmas|woke|poverty|cancer)\b|\btrade truce\b|\boffensive (?:coordinator|lineman)\b|\bavalanches?\b|\bsalvation army\b|\bcharm offensive\b|\boffensive (?:line|comments?|remarks?|content|tweet)"
+                          r"|\bwar of words\b|\bwarhammer\b|\btug[- ]of[- ]war\b|\breview[- ]bomb\w*|\bdeclares? war on\b", re.I)
 
 THEATRES = [
     ("Russia and Ukraine", r"ukrain|russia|kyiv|kremlin|zelensk|putin|donbas|donetsk|crimea|odesa|kharkiv|zaporizh"),
@@ -111,39 +113,76 @@ def read_outlets(get, errors):
     return items
 
 
-def read_gdelt(get, errors):
-    import time, urllib.error
-    data = None
-    for attempt in range(2):  # GDELT allows one request every few seconds: wait once if it asks
+def _gdelt_rows(get, errors):
+    """Yield (seen, site, url, title, published) from the last few hours of GDELT files."""
+    try:
+        last = re.search(r"/(\d{14})\.gkg\.csv\.zip", get(GDELT_LAST, timeout=30).decode("ascii", "replace")).group(1)
+    except Exception as e:
+        errors["gdelt"] = f"latest file list: {type(e).__name__}: {str(e)[:80]}"
+        return
+    t0, end, missed = time.monotonic(), dt.datetime.strptime(last, "%Y%m%d%H%M%S"), 0
+    csv.field_size_limit(1 << 26)
+    for i in range(GDELT_FILES):
+        if time.monotonic() - t0 > GDELT_BUDGET:
+            errors["gdelt"] = f"read {i} of {GDELT_FILES} files before the time limit"
+            return
+        stamp = (end - dt.timedelta(minutes=15 * i)).strftime("%Y%m%d%H%M%S")
         try:
-            data = json.loads(get(GDELT, timeout=40).decode("utf-8", "replace") or "{}")
-            break
-        except urllib.error.HTTPError as e:
-            if e.code == 429 and attempt == 0:  # too busy for this server: ask once through the site's relay
-                time.sleep(6)
-                try:
-                    data = json.loads(get(RELAY, timeout=60).decode("utf-8", "replace") or "{}")
-                    break
-                except Exception as e2:
-                    errors["gdelt"] = f"HTTP 429 directly; through the relay: {type(e2).__name__}: {str(e2)[:80]}"
-                    break
-            errors["gdelt"] = f"HTTPError: {e.code}"
-        except Exception as e:
-            errors["gdelt"] = f"{type(e).__name__}: {str(e)[:100]}"
-            break
-    if data is None:
-        return []
+            z = zipfile.ZipFile(io.BytesIO(get(GDELT_FILE.format(stamp), timeout=60)))
+            text = z.read(z.namelist()[0]).decode("utf-8", "replace")
+        except Exception:
+            missed += 1  # GDELT sometimes skips a 15-minute file
+            continue
+        seen = dt.datetime.strptime(stamp, "%Y%m%d%H%M%S").replace(tzinfo=dt.timezone.utc)
+        for r in csv.reader(io.StringIO(text), delimiter="\t", quoting=csv.QUOTE_NONE):
+            if len(r) < 27:
+                continue
+            m = re.search(r"<PAGE_TITLE>(.*?)</PAGE_TITLE>", r[26])
+            p = re.search(r"<PAGE_PRECISEPUBTIMESTAMP>(\d{14})<", r[26])
+            pub = dt.datetime.strptime(p.group(1), "%Y%m%d%H%M%S").replace(tzinfo=dt.timezone.utc) if p else seen
+            yield seen, r[3], r[4], _text(m.group(1)) if m else "", min(pub, seen)
+    if missed == GDELT_FILES:
+        errors["gdelt"] = "no files could be read"
+
+
+def read_gdelt(get, errors, now):
+    """Conflict headlines GDELT read in the last few hours. The same syndicated story appears on many sites:
+    keep one copy, and the stories the most sites ran."""
+    groups = []
+    for seen, site, url, title, pub in _gdelt_rows(get, errors):
+        if not (title and url.startswith("http") and site) or pub < now - dt.timedelta(hours=48) or not is_conflict(title):
+            continue
+        # Drop a site name on the end: " | Associated Press", " – NBC Bay Area", " - Ghanamma.com".
+        title = re.sub(r"\s+(?:\|\s+(?:\S+\s?){1,5}|[–*-]\s+(?:(?:[A-Z0-9&]\S*|\S+\.\S+)\s?){1,4})$", "", title) or title
+        words = title.split()
+        if len(words) < 4 or words[-1].lower() in STOP | {"is", "in", "on", "for"}:  # GDELT cuts some headlines off at a quote mark
+            continue
+        tok = _tokens(title)
+        g = next((g for g in groups if tok and len(tok & g["_tok"]) / len(tok | g["_tok"]) >= 0.45), None)
+        if not g:
+            g = {"title": title, "url": url, "source": site, "kind": "gdelt", "published": pub, "summary": "", "sites": {}, "_tok": tok}
+            groups.append(g)
+        g["sites"].setdefault(site, url)
+        g["published"] = min(g["published"], pub)
+    # The stories the most sites ran, with room kept for quieter conflicts: at most GDELT_PER_AREA from one area.
+    top, per = [], {}
+    for g in sorted(groups, key=lambda g: (-len(g["sites"]), g["published"])):
+        area = _theatre(g["title"])
+        if per.get(area, 0) < (4 if area == "Elsewhere" else GDELT_PER_AREA) and len(top) < GDELT_KEEP:
+            per[area] = per.get(area, 0) + 1
+            g.pop("_tok")
+            top.append(g)
     out = []
-    for a in data.get("articles", []):
-        title, url, when = _text(a.get("title")), a.get("url", ""), _when(a.get("seendate", ""))
-        if title and url.startswith("http") and when and is_conflict(title):
-            out.append({"title": title, "url": url.replace(":443/", "/"), "source": a.get("domain", "GDELT"), "kind": "gdelt", "published": when, "summary": ""})
+    for g in top:
+        sites = g.pop("sites")
+        out.append(g)
+        out += [{**g, "source": s, "url": u} for s, u in list(sites.items())[1:4]]  # a few other sites, merged below as "also"
     return out
 
 
 def collect(get, prev, now, keep_days=7):
     errors = {}
-    fresh = read_outlets(get, errors) + read_gdelt(get, errors)
+    fresh = read_outlets(get, errors) + read_gdelt(get, errors, now)
     iso = lambda d: d.strftime("%Y-%m-%dT%H:%M:%SZ")
     stories = []
     for s in (prev or {}).get("stories", []):  # carry earlier stories forward
@@ -168,6 +207,9 @@ def collect(get, prev, now, keep_days=7):
     cutoff = iso(now - dt.timedelta(days=keep_days))
     stories = [s for s in stories if s["published"] >= cutoff]
     stories.sort(key=lambda s: s["published"], reverse=True)
+    # At most 400: every outlet story, then the newest GDELT ones.
+    room = 400 - sum(s["kind"] == "outlet" for s in stories)
+    stories = [s for s in stories if s["kind"] == "outlet" or (room := room - 1) >= 0]
     for s in stories:
         s.pop("_tok", None)
     day = iso(now - dt.timedelta(hours=24))
@@ -177,4 +219,4 @@ def collect(get, prev, now, keep_days=7):
         c["week"] += 1
         c["day"] += s["published"] >= day
     return {"generated_at": iso(now), "sources": list(dict.fromkeys(n for n, _ in OUTLETS)) + ["GDELT"], "errors": errors,
-            "theatres": sorted(counts.values(), key=lambda c: (-c["day"], -c["week"])), "stories": stories[:400]}
+            "theatres": sorted(counts.values(), key=lambda c: (-c["day"], -c["week"])), "stories": stories}

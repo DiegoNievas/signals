@@ -4,8 +4,6 @@
 const SOURCES = {
   'mbie-fuel': 'https://www.mbie.govt.nz/building-and-energy/energy-and-natural-resources/energy-generation-and-markets/liquid-fuel-market/fuel-supply-disruption-response/fuel-stock-and-shipping-updates',
   'ncsc-alerts': 'https://www.ncsc.govt.nz/alerts/',
-  // GDELT turns away GitHub's shared servers as too busy. Must match GDELT in scripts/news.py.
-  'gdelt-conflict': 'https://api.gdeltproject.org/api/v2/doc/doc?query=%28airstrike+OR+airstrikes+OR+%22missile+strike%22+OR+%22drone+strike%22+OR+shelling+OR+invasion+OR+%22military+strike%22+OR+%22armed+forces%22+OR+ceasefire+OR+offensive+OR+insurgents%29+sourcelang%3Aenglish&mode=artlist&format=json&timespan=24h&maxrecords=75&sort=datedesc',
 };
 const UA = 'signals.diegonievas.com collector (+https://signals.diegonievas.com)';
 
