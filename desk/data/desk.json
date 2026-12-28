@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:39:51Z",
+ "generated_at": "2026-12-28T23:55:44Z",
  "signals": [
   {
    "id": "global-grids",
@@ -154,7 +154,7 @@
    "level": "watch",
    "since": "2026-12-23",
    "in_review_until": null,
-   "error": "RuntimeError: no chokepoints read",
+   "error": null,
    "gauges": [
     {
      "label": "Suez Canal",

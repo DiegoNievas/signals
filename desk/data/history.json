@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T21:39:51Z",
+ "updated_at": "2026-12-28T23:55:44Z",
  "runs": [
   {
    "at": "2026-12-23T10:18:55Z",
@@ -283,6 +283,18 @@
    "at": "2026-12-28T21:39:51Z",
    "errors": {
     "shipping": "RuntimeError: no chokepoints read",
+    "fuel": "RuntimeError: the site's bot protection refuses automated reads, directly (HTTP 403) and through the relay (a bot-protection challenge)"
+   },
+   "counts": {
+    "normal": 8,
+    "watch": 3,
+    "act": 0,
+    "stale": 1
+   }
+  },
+  {
+   "at": "2026-12-28T23:55:44Z",
+   "errors": {
     "fuel": "RuntimeError: the site's bot protection refuses automated reads, directly (HTTP 403) and through the relay (a bot-protection challenge)"
    },
    "counts": {
