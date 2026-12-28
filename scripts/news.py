@@ -18,6 +18,8 @@ GDELT_Q = ('(airstrike OR airstrikes OR "missile strike" OR "drone strike" OR sh
 GDELT = "https://api.gdeltproject.org/api/v2/doc/doc?" + urllib.parse.urlencode(
     {"query": GDELT_Q, "mode": "artlist", "format": "json", "timespan": "24h", "maxrecords": "75", "sort": "datedesc"})
 
+RELAY = "https://signals.diegonievas.com/api/source/gdelt-conflict"
+
 # What counts as war or armed conflict. "Strike" alone also means a labour strike, so it needs a military word with it.
 CONFLICT = re.compile(r"\b(wars?|warfare|wartime|air ?strikes?|(?:military|missile|drone|precision|retaliatory|naval|rocket) (?:strikes?|attacks?)"
                       r"|missiles?|shelling|shelled|bombard\w*|bombings?|bombed|invasion|invade[ds]?|troops|soldiers|military|armed forces"
@@ -117,9 +119,14 @@ def read_gdelt(get, errors):
             data = json.loads(get(GDELT, timeout=40).decode("utf-8", "replace") or "{}")
             break
         except urllib.error.HTTPError as e:
-            if e.code == 429 and attempt == 0:
-                time.sleep(10)
-                continue
+            if e.code == 429 and attempt == 0:  # too busy for this server: ask once through the site's relay
+                time.sleep(6)
+                try:
+                    data = json.loads(get(RELAY, timeout=60).decode("utf-8", "replace") or "{}")
+                    break
+                except Exception as e2:
+                    errors["gdelt"] = f"HTTP 429 directly; through the relay: {type(e2).__name__}: {str(e2)[:80]}"
+                    break
             errors["gdelt"] = f"HTTPError: {e.code}"
         except Exception as e:
             errors["gdelt"] = f"{type(e).__name__}: {str(e)[:100]}"
