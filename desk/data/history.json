@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T00:00:07Z",
+ "updated_at": "2026-12-29T02:59:02Z",
  "runs": [
   {
    "at": "2026-12-23T10:18:55Z",
@@ -320,6 +320,18 @@
    "at": "2026-12-29T00:00:07Z",
    "errors": {
     "fuel": "RuntimeError: data.govt.nz sent a page, not data: <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Interruption</title> </noscript> <meta name=\"viewport\" conten"
+   },
+   "counts": {
+    "normal": 8,
+    "watch": 3,
+    "act": 0,
+    "stale": 1
+   }
+  },
+  {
+   "at": "2026-12-29T02:59:02Z",
+   "errors": {
+    "fuel": "RuntimeError: data.govt.nz's bot protection turned the read away, directly and through the relay (a bot-protection challenge)"
    },
    "counts": {
     "normal": 8,

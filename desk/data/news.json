@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T00:00:07Z",
+ "generated_at": "2026-12-29T02:59:02Z",
  "sources": [
   "RNZ",
   "BBC",
@@ -11,53 +11,53 @@
  "theatres": [
   {
    "theatre": "United States, Cuba and the Caribbean",
-   "day": 46,
-   "week": 47
+   "day": 56,
+   "week": 57
   },
   {
    "theatre": "Russia and Ukraine",
-   "day": 22,
-   "week": 23
+   "day": 25,
+   "week": 26
   },
   {
    "theatre": "Israel, Gaza and Lebanon",
-   "day": 17,
-   "week": 19
+   "day": 23,
+   "week": 25
   },
   {
    "theatre": "Iran and the Gulf",
-   "day": 12,
-   "week": 12
-  },
-  {
-   "theatre": "Sudan",
-   "day": 7,
-   "week": 8
-  },
-  {
-   "theatre": "Yemen and the Red Sea",
-   "day": 6,
-   "week": 7
+   "day": 22,
+   "week": 22
   },
   {
    "theatre": "Elsewhere",
+   "day": 10,
+   "week": 10
+  },
+  {
+   "theatre": "Yemen and the Red Sea",
+   "day": 9,
+   "week": 10
+  },
+  {
+   "theatre": "Sudan",
+   "day": 8,
+   "week": 9
+  },
+  {
+   "theatre": "Sahel and West Africa",
    "day": 6,
    "week": 6
   },
   {
-   "theatre": "Sahel and West Africa",
-   "day": 4,
-   "week": 4
+   "theatre": "Europe and NATO",
+   "day": 5,
+   "week": 5
   },
   {
    "theatre": "Horn of Africa",
-   "day": 2,
-   "week": 3
-  },
-  {
-   "theatre": "Europe and NATO",
-   "day": 2,
-   "week": 2
+   "day": 3,
+   "week": 4
   },
   {
    "theatre": "China, Taiwan and the Korean peninsula",
@@ -77,6 +77,268 @@
  ],
  "stories": [
   {
+   "title": "Oil edges up as Hormuz attacks stoke supply concern",
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms",
+   "source": "indiatimes.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T02:45:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "moneycontrol.com",
+     "url": "https://www.moneycontrol.com/world/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-article-14112740.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+   "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-29T02:30:44Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "US Senator Coons seeks Rubio's testimony on Jan 27 over Cuba strikes, Iran war, broader foreign policy concerns",
+   "url": "http://www.russiaherald.com/news/279530857/us-senator-coons-seeks-rubio-testimony-on-jan-27-over-cuba-strikes-iran-war-broader-foreign-policy-concerns",
+   "source": "russiaherald.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T02:30:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "japanherald.com",
+     "url": "http://www.japanherald.com/news/279530857/us-senator-coons-seeks-rubio-testimony-on-jan-27-over-cuba-strikes-iran-war-broader-foreign-policy-concerns",
+     "kind": "gdelt"
+    },
+    {
+     "source": "bignewsnetwork.com",
+     "url": "http://www.bignewsnetwork.com/news/279530857/us-senator-coons-seeks-rubio-testimony-on-jan-27-over-cuba-strikes-iran-war-broader-foreign-policy-concerns",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+   "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-29T02:11:39Z",
+   "theatre": "Horn of Africa",
+   "also": []
+  },
+  {
+   "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-29T01:57:06Z",
+   "theatre": "Elsewhere",
+   "also": []
+  },
+  {
+   "title": "Zelenskyy warns of fresh Russian missile attack ahead of next ceasefire phase, flags delays in air defence supplies",
+   "url": "http://www.northkoreatimes.com/news/279530610/zelenskyy-warns-of-fresh-russian-missile-attack-ahead-of-next-ceasefire-phase-flags-delays-in-air-defence-supplies",
+   "source": "northkoreatimes.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T00:45:00Z",
+   "theatre": "Russia and Ukraine",
+   "also": [
+    {
+     "source": "europesun.com",
+     "url": "http://www.europesun.com/news/279530610/zelenskyy-warns-of-fresh-russian-missile-attack-ahead-of-next-ceasefire-phase-flags-delays-in-air-defence-supplies",
+     "kind": "gdelt"
+    },
+    {
+     "source": "batonrougepost.com",
+     "url": "http://www.batonrougepost.com/news/279530610/zelenskyy-warns-of-fresh-russian-missile-attack-ahead-of-next-ceasefire-phase-flags-delays-in-air-defence-supplies",
+     "kind": "gdelt"
+    },
+    {
+     "source": "heraldglobe.com",
+     "url": "http://www.heraldglobe.com/news/279530610/zelenskyy-warns-of-fresh-russian-missile-attack-ahead-of-next-ceasefire-phase-flags-delays-in-air-defence-supplies",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Middle East in 2026: How Washington's war with Iran reshaped the region",
+   "url": "http://www.middleeaststar.com/news/279530503/middle-east-in-2026-how-washington-war-with-iran-reshaped-the-region",
+   "source": "middleeaststar.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T00:45:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "iraqsun.com",
+     "url": "http://www.iraqsun.com/news/279530503/middle-east-in-2026-how-washington-war-with-iran-reshaped-the-region",
+     "kind": "gdelt"
+    },
+    {
+     "source": "iranherald.com",
+     "url": "http://www.iranherald.com/news/279530503/middle-east-in-2026-how-washington-war-with-iran-reshaped-the-region",
+     "kind": "gdelt"
+    },
+    {
+     "source": "arabherald.com",
+     "url": "http://www.arabherald.com/news/279530503/middle-east-in-2026-how-washington-war-with-iran-reshaped-the-region",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "UN relief chief alarmed by civilian toll of cross-border fighting in Sudan's Gedaref",
+   "url": "http://www.bignewsnetwork.com/news/279530621/un-relief-chief-alarmed-by-civilian-toll-of-cross-border-fighting-in-sudan-gedaref",
+   "source": "bignewsnetwork.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T00:15:00Z",
+   "theatre": "Sudan",
+   "also": [
+    {
+     "source": "english.news.cn",
+     "url": "https://english.news.cn/africa/20261229/c3871dc65ab24203afad7f344425c7c5/c.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Morocco’s Israel ties face public opposition over Gaza war",
+   "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-29T00:11:14Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": []
+  },
+  {
+   "title": "Tony Blair rejected demands to examine files about Dublin bombings",
+   "url": "https://www.hillingdontimes.co.uk/news/national/26850404.tony-blair-rejected-demands-examine-files-dublin-bombings/",
+   "source": "hillingdontimes.co.uk",
+   "kind": "gdelt",
+   "published": "2026-12-29T00:04:00Z",
+   "theatre": "Elsewhere",
+   "also": [
+    {
+     "source": "huntspost.co.uk",
+     "url": "https://www.huntspost.co.uk/news/national/26850404.tony-blair-rejected-demands-examine-files-dublin-bombings/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "bordertelegraph.com",
+     "url": "https://www.bordertelegraph.com/news/national/26850404.tony-blair-rejected-demands-examine-files-dublin-bombings/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "ipswichstar.co.uk",
+     "url": "https://www.ipswichstar.co.uk/news/national/26850404.tony-blair-rejected-demands-examine-files-dublin-bombings/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "An airstrike on a Yemeni market leaves 12 people dead, and other Mideast news",
+   "url": "http://www.thegazette.com/news/national/an-airstrike-on-a-yemeni-market-leaves-12-people-dead-and-other-mideast-news/article_e02c6e79-7d33-5ff5-9124-3f27ffd3490f.html",
+   "source": "thegazette.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T00:03:00Z",
+   "theatre": "Yemen and the Red Sea",
+   "also": [
+    {
+     "source": "mankatofreepress.com",
+     "url": "https://www.mankatofreepress.com/news/state_national_news/an-airstrike-on-a-yemeni-market-leaves-12-people-dead-and-other-mideast-news/article_9d3e43e7-a4e8-557f-8a9e-cf79d0ff025d.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "reflector.com",
+     "url": "http://www.reflector.com/news/national/an-airstrike-on-a-yemeni-market-leaves-12-people-dead-and-other-mideast-news/article_fd627976-ff67-5158-b968-60b659f8a3ac.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "hngnews.com",
+     "url": "http://www.hngnews.com/nation_world/an-airstrike-on-a-yemeni-market-leaves-12-people-dead-and-other-mideast-news/article_ea2d6412-ffba-533e-95a5-a7cfae38a057.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Burnham under pressure to call out Trump over US strike on Cuba",
+   "url": "https://www.brentwoodlive.co.uk/news/national/26850405.burnham-pressure-call-trump-us-strike-cuba/",
+   "source": "brentwoodlive.co.uk",
+   "kind": "gdelt",
+   "published": "2026-12-29T00:01:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "islingtongazette.co.uk",
+     "url": "https://www.islingtongazette.co.uk/news/national/26850405.burnham-pressure-call-trump-us-strike-cuba/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "hamhigh.co.uk",
+     "url": "https://www.hamhigh.co.uk/news/national/26850405.burnham-pressure-call-trump-us-strike-cuba/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "hillingdontimes.co.uk",
+     "url": "https://www.hillingdontimes.co.uk/news/national/26850405.burnham-pressure-call-trump-us-strike-cuba/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "War in Iran 'has added more than £13bn to petrol and diesel bills in the UK'",
+   "url": "https://www.aol.co.uk/articles/war-iran-added-more-13bn-000100000.html",
+   "source": "aol.co.uk",
+   "kind": "gdelt",
+   "published": "2026-12-29T00:01:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "lbc.co.uk",
+     "url": "https://www.lbc.co.uk/article/war-in-iran-has-added-more-than-13bn-to-petrol-and-diesel-bills-in-the-uk-5HjdpzJ_2/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-29T00:00:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "McEntee: Cuba attack 'makes more sense than Iran'",
+   "url": "https://article.wn.com/view/2026/12/28/mcentee_cuba_attack_8216makes_more_sense_than_iran_8217/",
+   "source": "wn.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T00:00:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
+  },
+  {
+   "title": "Why has the US attacked Cuba now?",
+   "url": "https://www.abc.net.au/news/2026-12-29/why-has-trump-attacked-cuba-with-us-military-fighter-jets/107542258",
+   "source": "ABC (Australia)",
+   "kind": "outlet",
+   "published": "2026-12-28T23:59:39Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Georgia-senator led bill aimed at protecting military spouses signed into federal law",
+   "url": "https://www.wsbtv.com/news/local/georgia-senator-led-bill-aimed-protecting-military-spouses-signed-into-federal-law/N4WTNFTF2ZBA5JTNA3JDU2QRVQ/",
+   "source": "wsbtv.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T23:59:00Z",
+   "theatre": "Europe and NATO",
+   "also": []
+  },
+  {
    "title": "Ukraine Strikes Pantsir-S2 Near Adler, Drone Port in Occupied Donetsk",
    "url": "https://www.kyivpost.com/post/94122",
    "source": "kyivpost.com",
@@ -90,6 +352,100 @@
      "kind": "gdelt"
     }
    ]
+  },
+  {
+   "title": "Houthi Attack Kills 2, Injures Dozens in Riyadh",
+   "url": "https://www.rigzone.com/news/wire/houthi_attack_kills_2_injures_dozens_in_riyadh-28-dec-2026-185413-article/",
+   "source": "rigzone.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T23:45:00Z",
+   "theatre": "Yemen and the Red Sea",
+   "also": []
+  },
+  {
+   "title": "Eisenkot's dual strategy in Lebanon: Strike Hezbollah, advance diplomacy - AL-MONITOR: The Middle Eastʼs leading independent news source since 2012",
+   "url": "https://www.al-monitor.com/originals/2026/12/eisenkots-dual-strategy-lebanon-strike-hezbollah-advance-diplomacy",
+   "source": "al-monitor.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T23:45:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": []
+  },
+  {
+   "title": "At least 10 killed in reported Saudi attack on Yemen's Mocha",
+   "url": "https://www.jpost.com:443/middle-east/article-919634",
+   "source": "jpost.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T23:37:00Z",
+   "theatre": "Yemen and the Red Sea",
+   "also": [
+    {
+     "source": "whbl.com",
+     "url": "https://whbl.com/2026/12/28/houthi-run-saba-says-more-than-10-killed-in-reported-saudi-strike-on-yemens-mocha/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "ksevradio.com",
+     "url": "https://ksevradio.com/houthi-run-saba-says-more-than-10-killed-in-reported-saudi-strike-on-yemens-mocha/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Secret report found Air Force was unprepared for Iran War",
+   "url": "https://www.dailykos.com/stories/2026/12/28/800147424/community/an-air-force-farce/",
+   "source": "dailykos.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T23:35:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
+  },
+  {
+   "title": "Gunmen in Nigeria kill 18 in Sunday attack",
+   "url": "https://news.crossmap.com/2026/12/28/gunmen-in-nigeria-kill-18-in-sunday-attack/",
+   "source": "crossmap.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T23:15:00Z",
+   "theatre": "Sahel and West Africa",
+   "also": [
+    {
+     "source": "nigeriasun.com",
+     "url": "http://www.nigeriasun.com/news/279530463/gunmen-kill-at-least-18-in-attack-in-nw-nigeria-media",
+     "kind": "gdelt"
+    },
+    {
+     "source": "english.news.cn",
+     "url": "https://english.news.cn/africa/20261229/d5a02c3fc3124e09b8ebfab8a47296dd/c.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Israeli soldiers kill 16-year-old Palestinian in West Bank, withhold body",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldiers-kill-16-year-old-palestinian-withhold-body-west-bank",
+   "source": "middleeasteye.net",
+   "kind": "gdelt",
+   "published": "2026-12-28T23:15:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": []
+  },
+  {
+   "title": "Progressive Charlestown: Trump launches Epstein War III (after Venezuela and Iran turned out so well)",
+   "url": "https://www.progressive-charlestown.com/2026/12/trump-launches-epstein-war-iii-after.html",
+   "source": "progressive-charlestown.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T23:15:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
+  },
+  {
+   "title": "Two tankers struck near Oman in Strait of Hormuz, testing oil market's calm",
+   "url": "https://investinglive.com/commodities/two-tankers-struck-near-oman-in-strait-of-hormuz-testing-oil-market-s-calm/",
+   "source": "investinglive.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T23:13:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
   },
   {
    "title": "U.S. House Democrats to fast-track war powers resolution: Jeffries",
@@ -133,6 +489,11 @@
      "source": "watoday.com.au",
      "url": "https://www.watoday.com.au/world/europe/putin-admits-russian-missile-crossed-into-finland-says-it-was-unintentional-20261229-p61p5c.html",
      "kind": "gdelt"
+    },
+    {
+     "source": "theage.com.au",
+     "url": "https://www.theage.com.au/world/europe/putin-admits-russian-missile-crossed-into-finland-says-it-was-unintentional-20261229-p61p5c.html",
+     "kind": "gdelt"
     }
    ]
   },
@@ -158,6 +519,60 @@
      "source": "coloradostar.com",
      "url": "http://www.coloradostar.com/news/279530537/yearender-sudan-in-2026-mass-returns-shadowed-by-economic-crisis-widening-war",
      "kind": "gdelt"
+    },
+    {
+     "source": "northkoreatimes.com",
+     "url": "http://www.northkoreatimes.com/news/279530537/yearender-sudan-in-2026-mass-returns-shadowed-by-economic-crisis-widening-war",
+     "kind": "gdelt"
+    },
+    {
+     "source": "mainemirror.com",
+     "url": "http://www.mainemirror.com/news/279530537/yearender-sudan-in-2026-mass-returns-shadowed-by-economic-crisis-widening-war",
+     "kind": "gdelt"
+    },
+    {
+     "source": "orlandoecho.com",
+     "url": "http://www.orlandoecho.com/news/279530537/yearender-sudan-in-2026-mass-returns-shadowed-by-economic-crisis-widening-war",
+     "kind": "gdelt"
+    },
+    {
+     "source": "japanherald.com",
+     "url": "http://www.japanherald.com/news/279530537/yearender-sudan-in-2026-mass-returns-shadowed-by-economic-crisis-widening-war",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Israel kills Hezbollah military chief",
+   "url": "https://www.columbian.com/news/2026/dec/28/israel-kills-hezbollah-military-chief/",
+   "source": "columbian.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T22:37:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": []
+  },
+  {
+   "title": "Bryson Luter sparks Army's Military Bowl triumph over Virginia Tech",
+   "url": "https://www.1075thegame.com/2026/12/28/bryson-luter-sparks-armys-military-bowl-triumph-over-virginia-tech/",
+   "source": "1075thegame.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T22:34:00Z",
+   "theatre": "Elsewhere",
+   "also": [
+    {
+     "source": "thescore1260.com",
+     "url": "https://www.thescore1260.com/2026/12/28/bryson-luter-sparks-armys-military-bowl-triumph-over-virginia-tech/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "921theticket.com",
+     "url": "https://www.921theticket.com/2026/12/28/bryson-luter-sparks-armys-military-bowl-triumph-over-virginia-tech/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "cambodiantimes.com",
+     "url": "http://www.cambodiantimes.com/news/279530562/bryson-luter-sparks-army-military-bowl-triumph-over-virginia-tech",
+     "kind": "gdelt"
     }
    ]
   },
@@ -172,6 +587,58 @@
     {
      "source": "europesun.com",
      "url": "http://www.europesun.com/news/279530460/putin-says-russian-missile-entering-finnish-airspace-caused-by-technical-fault",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Realism about Baltic war risk",
+   "url": "https://www.freemalaysiatoday.com/category/opinion/2026/12/29/realism-about-baltic-war-risk",
+   "source": "freemalaysiatoday.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T22:30:00Z",
+   "theatre": "Europe and NATO",
+   "also": []
+  },
+  {
+   "title": "Kristin Carnahan killed in Georgia",
+   "url": "https://www.wsbtv.com/news/georgia/clinician-killed-while-reading-book-back-porch-during-georgia-christmas-visit/O5CGJ5DI5BE7RGFYLT5MI7JBQM/",
+   "source": "wsbtv.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T22:19:00Z",
+   "theatre": "Europe and NATO",
+   "also": []
+  },
+  {
+   "title": "Two tankers struck by projectiles near Oman while transiting Hormuz",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz",
+   "source": "freemalaysiatoday.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T22:18:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
+  },
+  {
+   "title": "A military menace or a 'garage experiment'? Experts question US claims about Cuban drones",
+   "url": "https://www.sun-sentinel.com/2026/12/28/a-military-menace-or-a-garage-experiment-experts-question-us-claims-about-cuban-drones/",
+   "source": "sun-sentinel.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T22:15:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "orlandosentinel.com",
+     "url": "https://www.orlandosentinel.com/2026/12/28/a-military-menace-or-a-garage-experiment-experts-question-us-claims-about-cuban-drones/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "khqa.com",
+     "url": "https://www.khqa.com/news/nation-world/a-military-menace-or-a-garage-experiment-experts-question-us-claims-about-cuban-drones/article_5b472bb9-5dba-5b4a-b10b-a90beb021a74.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "nvdaily.com",
+     "url": "https://www.nvdaily.com/associated_press_national/a-military-menace-or-a-garage-experiment-experts-question-us-claims-about-cuban-drones/article_8e0f85a0-3ece-5981-ad5a-1cb79997f869.html",
      "kind": "gdelt"
     }
    ]
@@ -195,6 +662,15 @@
    "also": []
   },
   {
+   "title": "Troops rescue six abducted travellers in Niger community",
+   "url": "https://www.premiumtimesng.com/news/top-news/935354-troops-rescue-six-abducted-travellers-in-niger-community.html",
+   "source": "premiumtimesng.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T21:57:00Z",
+   "theatre": "Sahel and West Africa",
+   "also": []
+  },
+  {
    "title": "World reacts to US strikes on Cuba",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
    "source": "Al Jazeera",
@@ -202,6 +678,21 @@
    "published": "2026-12-28T21:54:37Z",
    "theatre": "United States, Cuba and the Caribbean",
    "also": []
+  },
+  {
+   "title": "Israeli army eliminates two Hamas commanders in Gaza Strip",
+   "url": "https://www.trend.az/world/4262384.html",
+   "source": "trend.az",
+   "kind": "gdelt",
+   "published": "2026-12-28T21:54:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": [
+    {
+     "source": "en.apa.az",
+     "url": "https://en.apa.az/asia/israeli-army-announces-killing-of-two-hamas-commanders-in-gaza-545107",
+     "kind": "gdelt"
+    }
+   ]
   },
   {
    "title": "Wall Street slides on Trump's war in Cuba",
@@ -225,8 +716,96 @@
      "source": "nepalnational.com",
      "url": "http://www.nepalnational.com/news/279530479/wall-street-slides-on-trump-s-war-in-cuba",
      "kind": "gdelt"
+    },
+    {
+     "source": "sanantoniopost.com",
+     "url": "http://www.sanantoniopost.com/news/279530479/wall-street-slides-on-trump-s-war-in-cuba",
+     "kind": "gdelt"
+    },
+    {
+     "source": "asiabulletin.com",
+     "url": "http://www.asiabulletin.com/news/279530479/wall-street-slides-on-trump-s-war-in-cuba",
+     "kind": "gdelt"
+    },
+    {
+     "source": "batonrougepost.com",
+     "url": "http://www.batonrougepost.com/news/279530479/wall-street-slides-on-trump-s-war-in-cuba",
+     "kind": "gdelt"
+    },
+    {
+     "source": "chinanationalnews.com",
+     "url": "http://www.chinanationalnews.com/news/279530479/wall-street-slides-on-trump-s-war-in-cuba",
+     "kind": "gdelt"
     }
    ]
+  },
+  {
+   "title": "Democrats vow war powers vote next week, Trump officials to testify",
+   "url": "https://www.mykxlg.com/news/national/democrats-vow-war-powers-vote-next-week-trump-officials-to-testify/article_d00828ec-bbe1-58b6-8b77-bcbd1cac7c21.html",
+   "source": "mykxlg.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T21:43:00Z",
+   "theatre": "Elsewhere",
+   "also": [
+    {
+     "source": "fairfieldsuntimes.com",
+     "url": "https://www.fairfieldsuntimes.com/news/national/democrats-vow-war-powers-vote-next-week-trump-officials-to-testify/article_8880a7ea-c73c-5b6f-a9ab-f1d33a517a00.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wyomingnewsnow.tv",
+     "url": "https://www.wyomingnewsnow.tv/news/national/democrats-vow-war-powers-vote-next-week-trump-officials-to-testify/article_4ae56c89-088a-5ddd-b6f7-a1a91346612b.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "hometownregister.com",
+     "url": "https://www.hometownregister.com/news/national/democrats-vow-war-powers-vote-next-week-trump-officials-to-testify/article_d37e9e84-f16e-56bf-8737-50a5f73aeb7b.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "'The most foolish thing they can do is retaliate,' Trump warns after US strike in Cuba",
+   "url": "https://ktul.com/news/nation-world/the-most-foolish-thing-they-can-do-is-retaliate-trump-warns-cuba-after-us-strike-havana-department-of-war-weapons-drone-missile-program-united-states-military-white-house-president-donald-trump-pete-hegseth-marco-rubio",
+   "source": "ktul.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T21:27:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "fox8tv.com",
+     "url": "https://fox8tv.com/news/nation-world/the-most-foolish-thing-they-can-do-is-retaliate-trump-warns-cuba-after-us-strike-havana-department-of-war-weapons-drone-missile-program-united-states-military-white-house-president-donald-trump-pete-hegseth-marco-rubio",
+     "kind": "gdelt"
+    },
+    {
+     "source": "nbc16.com",
+     "url": "https://nbc16.com/news/nation-world/the-most-foolish-thing-they-can-do-is-retaliate-trump-warns-cuba-after-us-strike-havana-department-of-war-weapons-drone-missile-program-united-states-military-white-house-president-donald-trump-pete-hegseth-marco-rubio",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wlos.com",
+     "url": "https://wlos.com/news/nation-world/the-most-foolish-thing-they-can-do-is-retaliate-trump-warns-cuba-after-us-strike-havana-department-of-war-weapons-drone-missile-program-united-states-military-white-house-president-donald-trump-pete-hegseth-marco-rubio",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "From The Vault: What Comes Next After U.S. Bombs Rock Iran? Erik Prince Explains",
+   "url": "https://radio.foxnews.com/2026/12/28/from-the-vault-what-comes-next-after-u-s-bombs-rock-iran-erik-prince-explains/",
+   "source": "foxnews.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T21:26:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
+  },
+  {
+   "title": "Attacks on Arab citizens by Israeli protesters create climate of fear",
+   "url": "https://www.bostonglobe.com/2026/12/28/world/attacks-arab-citizens-by-israeli-protesters-create-climate-fear/",
+   "source": "bostonglobe.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T21:10:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": []
   },
   {
    "title": "Fact Check Team: Trump's Cuba strike raises new questions",
@@ -249,6 +828,26 @@
     {
      "source": "katu.com",
      "url": "https://katu.com/news/nation-world/fact-check-team-trumps-cuba-strike-raises-new-questions-military-united-states-war-powers",
+     "kind": "gdelt"
+    },
+    {
+     "source": "nbcmontana.com",
+     "url": "https://nbcmontana.com/news/nation-world/fact-check-team-trumps-cuba-strike-raises-new-questions-military-united-states-war-powers",
+     "kind": "gdelt"
+    },
+    {
+     "source": "fox17.com",
+     "url": "https://fox17.com/news/nation-world/fact-check-team-trumps-cuba-strike-raises-new-questions-military-united-states-war-powers",
+     "kind": "gdelt"
+    },
+    {
+     "source": "news3lv.com",
+     "url": "https://news3lv.com/news/nation-world/fact-check-team-trumps-cuba-strike-raises-new-questions-military-united-states-war-powers",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wjactv.com",
+     "url": "https://wjactv.com/news/nation-world/fact-check-team-trumps-cuba-strike-raises-new-questions-military-united-states-war-powers",
      "kind": "gdelt"
     }
    ]
@@ -294,6 +893,26 @@
     {
      "source": "bignewsnetwork.com",
      "url": "http://www.bignewsnetwork.com/news/279530404/explainer-what-behind-israel-latest-strikes-in-lebanon-and-gaza",
+     "kind": "gdelt"
+    },
+    {
+     "source": "middleeaststar.com",
+     "url": "http://www.middleeaststar.com/news/279530404/explainer-what-behind-israel-latest-strikes-in-lebanon-and-gaza",
+     "kind": "gdelt"
+    },
+    {
+     "source": "greekherald.com",
+     "url": "http://www.greekherald.com/news/279530404/explainer-what-behind-israel-latest-strikes-in-lebanon-and-gaza",
+     "kind": "gdelt"
+    },
+    {
+     "source": "iraqsun.com",
+     "url": "http://www.iraqsun.com/news/279530404/explainer-what-behind-israel-latest-strikes-in-lebanon-and-gaza",
+     "kind": "gdelt"
+    },
+    {
+     "source": "arabherald.com",
+     "url": "http://www.arabherald.com/news/279530404/explainer-what-behind-israel-latest-strikes-in-lebanon-and-gaza",
      "kind": "gdelt"
     }
    ]
@@ -435,8 +1054,37 @@
      "source": "romfordrecorder.co.uk",
      "url": "https://www.romfordrecorder.co.uk/news/national/26850374.crowds-gather-london-protest-us-attack-cuba/",
      "kind": "gdelt"
+    },
+    {
+     "source": "brentwoodlive.co.uk",
+     "url": "https://www.brentwoodlive.co.uk/news/national/26850374.crowds-gather-london-protest-us-attack-cuba/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "hillingdontimes.co.uk",
+     "url": "https://www.hillingdontimes.co.uk/news/national/26850374.crowds-gather-london-protest-us-attack-cuba/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "ipswichstar.co.uk",
+     "url": "https://www.ipswichstar.co.uk/news/national/26850374.crowds-gather-london-protest-us-attack-cuba/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "bordertelegraph.com",
+     "url": "https://www.bordertelegraph.com/news/national/26850374.crowds-gather-london-protest-us-attack-cuba/",
+     "kind": "gdelt"
     }
    ]
+  },
+  {
+   "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
+   "url": "http://www.rexburgstandardjournal.com/news/national/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-a-front-line-village/article_1f09b473-9e16-4f55-868e-6deb2c1bd2e1.html",
+   "source": "rexburgstandardjournal.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T20:04:00Z",
+   "theatre": "Russia and Ukraine",
+   "also": []
   },
   {
    "title": "Experts say US strike on Cuba violates domestic and international law",
@@ -519,6 +1167,26 @@
      "source": "katu.com",
      "url": "https://katu.com/news/nation-world/f-35s-bomb-havana-facility-and-naval-shipyard-targeting-alleged-drone-missile-program-pete-hegseth-marco-rubio-america",
      "kind": "gdelt"
+    },
+    {
+     "source": "fox23.com",
+     "url": "https://fox23.com/news/nation-world/f-35s-bomb-havana-facility-and-naval-shipyard-targeting-alleged-drone-missile-program-pete-hegseth-marco-rubio-america",
+     "kind": "gdelt"
+    },
+    {
+     "source": "weartv.com",
+     "url": "https://weartv.com/news/nation-world/f-35s-bomb-havana-facility-and-naval-shipyard-targeting-alleged-drone-missile-program-pete-hegseth-marco-rubio-america",
+     "kind": "gdelt"
+    },
+    {
+     "source": "fox11online.com",
+     "url": "https://fox11online.com/news/nation-world/f-35s-bomb-havana-facility-and-naval-shipyard-targeting-alleged-drone-missile-program-pete-hegseth-marco-rubio-america",
+     "kind": "gdelt"
+    },
+    {
+     "source": "13wham.com",
+     "url": "https://13wham.com/news/nation-world/f-35s-bomb-havana-facility-and-naval-shipyard-targeting-alleged-drone-missile-program-pete-hegseth-marco-rubio-america",
+     "kind": "gdelt"
     }
    ]
   },
@@ -578,6 +1246,16 @@
     {
      "source": "abcnews.com",
      "url": "https://abcnews.com/International/wireStory/attack-gunmen-kills-18-people-northwestern-nigeria-lawmaker-139219484",
+     "kind": "gdelt"
+    },
+    {
+     "source": "latimes.com",
+     "url": "https://www.latimes.com/world-nation/story/2026-12-28/attack-by-gunmen-kills-at-least-18-people-in-northwestern-nigeria-lawmaker-residents-say",
+     "kind": "gdelt"
+    },
+    {
+     "source": "thehindu.com",
+     "url": "https://www.thehindu.com/news/international/nigeria-gunman-attack-death-toll-updates-december-29-2026/article71866559.ece",
      "kind": "gdelt"
     }
    ]
@@ -734,6 +1412,11 @@
      "source": "breitbart.com",
      "url": "https://www.breitbart.com/news/putin-admits-responsibility-for-missile-entering-finland/",
      "kind": "gdelt"
+    },
+    {
+     "source": "philstar.com",
+     "url": "https://www.philstar.com/world/2026/12/29/2579798/putin-admits-responsibility-missile-entering-finland",
+     "kind": "gdelt"
     }
    ]
   },
@@ -861,6 +1544,21 @@
      "source": "singletonargus.com.au",
      "url": "https://www.singletonargus.com.au/story/9414774/democrats-to-seek-limits-on-trumps-war-powers/",
      "kind": "gdelt"
+    },
+    {
+     "source": "odt.co.nz",
+     "url": "https://www.odt.co.nz/news/world/democrats-to-seek-limits-on-trumps-war-powers-nna3iryb",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wabx.net",
+     "url": "https://wabx.net/2026/12/28/cuba-strikes-spur-democrats-to-seek-limits-on-trumps-war-powers/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wtvbam.com",
+     "url": "https://wtvbam.com/2026/12/28/cuba-strikes-spur-democrats-to-seek-limits-on-trumps-war-powers/",
+     "kind": "gdelt"
     }
    ]
   },
@@ -889,7 +1587,18 @@
    "kind": "outlet",
    "published": "2026-12-28T18:15:48Z",
    "theatre": "Russia and Ukraine",
-   "also": []
+   "also": [
+    {
+     "source": "aol.co.uk",
+     "url": "https://www.aol.co.uk/articles/ukraine-war-briefing-putin-admits-010116000.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "theguardian.com",
+     "url": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
+     "kind": "gdelt"
+    }
+   ]
   },
   {
    "title": "India strongly condemns Chad terrorist attack, urges concerted action by international community",
@@ -947,6 +1656,31 @@
     {
      "source": "theeagleonline.com.ng",
      "url": "https://theeagleonline.com.ng/tinubu-condoles-with-chad-over-killing-of-56-soldiers-in-boko-haram-attack/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+   "url": "https://www.wuft.org/2026-12-28/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+   "source": "wuft.org",
+   "kind": "gdelt",
+   "published": "2026-12-28T18:12:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "interlochenpublicradio.org",
+     "url": "https://www.interlochenpublicradio.org/2026-12-28/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+     "kind": "gdelt"
+    },
+    {
+     "source": "publicradiotulsa.org",
+     "url": "https://www.publicradiotulsa.org/npr-national-news/2026-12-28/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wmra.org",
+     "url": "https://www.wmra.org/2026-12-28/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
      "kind": "gdelt"
     }
    ]
@@ -1269,6 +2003,76 @@
      "source": "halsteadgazette.co.uk",
      "url": "https://www.halsteadgazette.co.uk/news/national/26850321.putin-says-missile-crossed-finland-last-week-unintentional-incident/",
      "kind": "gdelt"
+    },
+    {
+     "source": "thegazette.com",
+     "url": "http://www.thegazette.com/news/world/putin-admits-russian-missile-crossed-into-finland-last-week-in-an-unintentional-incident/article_745edd3f-13ac-5ffd-8955-31b1ce794214.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "kob.com",
+     "url": "https://www.kob.com/ap-top-news/putin-admits-russian-missile-crossed-into-finland-last-week-in-an-unintentional-incident/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "couriernews.com",
+     "url": "https://www.couriernews.com/news/national/putin-admits-russian-missile-crossed-into-finland-last-week-in-an-unintentional-incident/article_86df0a6c-8cf7-5bbd-89d4-2c4f65299753.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "reflector.com",
+     "url": "http://www.reflector.com/news/national/putin-admits-russian-missile-crossed-into-finland-last-week-in-an-unintentional-incident/article_86a3db2c-1fc0-5e8f-bce4-6cd4635a264c.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Cuba vows defiance after U.S. military strikes",
+   "url": "https://www.wuwf.org/2026-12-28/cuba-vows-defiance-after-u-s-military-strikes",
+   "source": "wuwf.org",
+   "kind": "gdelt",
+   "published": "2026-12-28T16:59:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "wuft.org",
+     "url": "https://www.wuft.org/2026-12-28/cuba-vows-defiance-after-u-s-military-strikes",
+     "kind": "gdelt"
+    },
+    {
+     "source": "publicradiotulsa.org",
+     "url": "https://www.publicradiotulsa.org/npr-national-news/2026-12-28/cuba-vows-defiance-after-u-s-military-strikes",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wmra.org",
+     "url": "https://www.wmra.org/2026-12-28/cuba-vows-defiance-after-u-s-military-strikes",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Military analyst calls U.S. strikes on Cuba 'reckless'",
+   "url": "https://www.publicradiotulsa.org/npr-national-news/2026-12-28/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+   "source": "publicradiotulsa.org",
+   "kind": "gdelt",
+   "published": "2026-12-28T16:56:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "wutc.org",
+     "url": "https://www.wutc.org/2026-12-28/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wuft.org",
+     "url": "https://www.wuft.org/2026-12-28/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wmra.org",
+     "url": "https://www.wmra.org/2026-12-28/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+     "kind": "gdelt"
     }
    ]
   },
@@ -1462,6 +2266,26 @@
      "source": "krcgtv.com",
      "url": "https://krcgtv.com/news/nation-world/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000",
      "kind": "gdelt"
+    },
+    {
+     "source": "westernadvocate.com.au",
+     "url": "https://www.westernadvocate.com.au/story/9414745/palestinian-death-toll-from-israel-hamas-war-at-75000/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "bordermail.com.au",
+     "url": "https://www.bordermail.com.au/story/9414745/palestinian-death-toll-from-israel-hamas-war-at-75000/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "dailyliberal.com.au",
+     "url": "https://www.dailyliberal.com.au/story/9414745/palestinian-death-toll-from-israel-hamas-war-at-75000/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "maitlandmercury.com.au",
+     "url": "https://www.maitlandmercury.com.au/story/9414745/palestinian-death-toll-from-israel-hamas-war-at-75000/",
+     "kind": "gdelt"
     }
    ]
   },
@@ -1491,6 +2315,31 @@
    "published": "2026-12-28T16:05:00Z",
    "theatre": "Sudan",
    "also": []
+  },
+  {
+   "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks",
+   "url": "https://www.djournal.com/news/business/us-stocks-slip-following-us-strikes-on-cuba-pullback-in-big-tech-stocks/article_b8aacef2-a345-4e07-bc16-95677e02314d.html",
+   "source": "djournal.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T16:00:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "khqa.com",
+     "url": "https://www.khqa.com/news/us-stocks-slip-following-us-strikes-on-cuba-pullback-in-big-tech-stocks/article_62ff5c39-468c-5e21-9c56-cd72e0f98726.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "timesleader.com",
+     "url": "https://www.timesleader.com/news/1772983/us-stocks-slip-following-us-strikes-on-cuba-pullback-in-big-tech-stocks",
+     "kind": "gdelt"
+    },
+    {
+     "source": "thedailytimes.com",
+     "url": "http://www.thedailytimes.com/news/us-stocks-slip-following-us-strikes-on-cuba-pullback-in-big-tech-stocks/article_75259913-da1f-5c32-8aed-837fc23d5b79.html",
+     "kind": "gdelt"
+    }
+   ]
   },
   {
    "title": "Travel disruptions deepen in the Caribbean and beyond after the US attacks Cuba",
@@ -1598,6 +2447,11 @@
      "source": "centralwesterndaily.com.au",
      "url": "https://www.centralwesterndaily.com.au/story/9414745/gaza-death-toll-from-israel-hamas-war-reaches-75000/",
      "kind": "gdelt"
+    },
+    {
+     "source": "geo.tv",
+     "url": "https://www.geo.tv/latest/696845-gaza-war-death-toll-surges-past-75000-as-israeli-attacks-continue-despite-ceasefire",
+     "kind": "gdelt"
     }
    ]
   },
@@ -1617,6 +2471,21 @@
     {
      "source": "wtxl.com",
      "url": "https://www.wtxl.com/world/europe/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-planned-ceasefire",
+     "kind": "gdelt"
+    },
+    {
+     "source": "journalgazette.net",
+     "url": "https://www.journalgazette.net/news/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-planned-ceasefire/article_f7229fb4-5d7d-5907-a9dc-35e766cc895d.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "japantoday.com",
+     "url": "https://japantoday.com/category/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv",
+     "kind": "gdelt"
+    },
+    {
+     "source": "ironmountaindailynews.com",
+     "url": "https://www.ironmountaindailynews.com/news/2026/12/russian-strikes-on-ukraine-bring-new-blackouts/",
      "kind": "gdelt"
     }
    ]
@@ -1717,6 +2586,26 @@
      "source": "klcc.org",
      "url": "https://www.klcc.org/npr-news/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
      "kind": "gdelt"
+    },
+    {
+     "source": "ghanamma.com",
+     "url": "https://www.ghanamma.com/2026/12/29/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war-14/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wvxu.org",
+     "url": "https://www.wvxu.org/news-from-npr/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wclk.com",
+     "url": "https://www.wclk.com/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+     "kind": "gdelt"
+    },
+    {
+     "source": "kmxt.org",
+     "url": "https://www.kmxt.org/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+     "kind": "gdelt"
     }
    ]
   },
@@ -1736,7 +2625,13 @@
    "kind": "outlet",
    "published": "2026-12-28T14:19:07Z",
    "theatre": "United States, Cuba and the Caribbean",
-   "also": []
+   "also": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
+     "kind": "outlet"
+    }
+   ]
   },
   {
    "title": "12 killed in airstrike at Yemeni market",
@@ -1942,6 +2837,15 @@
    "kind": "outlet",
    "published": "2026-12-28T10:15:52Z",
    "theatre": "Yemen and the Red Sea",
+   "also": []
+  },
+  {
+   "title": "Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere",
+   "url": "https://www.westhawaiitoday.com/2026/12/28/nation-world-news/russian-drone-strikes-on-ukraine-kill-one-in-kyiv-and-six-elsewhere/",
+   "source": "westhawaiitoday.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T10:05:00Z",
+   "theatre": "Russia and Ukraine",
    "also": []
   },
   {
