@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T12:35:45Z",
+ "updated_at": "2026-12-29T22:14:32Z",
  "runs": [
   {
    "at": "2026-12-23T10:18:55Z",
@@ -342,6 +342,18 @@
   },
   {
    "at": "2026-12-29T12:35:45Z",
+   "errors": {
+    "fuel": "RuntimeError: data.govt.nz's bot protection turned the read away, directly and through the relay (a bot-protection challenge)"
+   },
+   "counts": {
+    "normal": 8,
+    "watch": 3,
+    "act": 0,
+    "stale": 1
+   }
+  },
+  {
+   "at": "2026-12-29T22:14:32Z",
    "errors": {
     "fuel": "RuntimeError: data.govt.nz's bot protection turned the read away, directly and through the relay (a bot-protection challenge)"
    },
@@ -879,17 +891,17 @@
     "level": "normal",
     "gauge": {
      "Highest scale now": 0,
-     "Geomagnetic forecast": 1
+     "Geomagnetic forecast": 0
     }
    },
    "shipping": {
     "level": "watch",
     "gauge": {
-     "Suez Canal": 58,
-     "Bab el-Mandeb": 38,
-     "Strait of Hormuz": 4,
+     "Suez Canal": 61,
+     "Bab el-Mandeb": 37,
+     "Strait of Hormuz": 3,
      "Malacca Strait": 97,
-     "Taiwan Strait": 85
+     "Taiwan Strait": 95
     }
    },
    "fuel": {
