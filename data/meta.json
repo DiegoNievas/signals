@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-28T23:59:12Z",
+ "updated_at": "2026-12-29T00:00:07Z",
  "errors": {
-  "fuel": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  "fuel": "RuntimeError: data.govt.nz sent a page, not data: <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Interruption</title> </noscript> <meta name=\"viewport\" conten"
  },
  "counts": {
   "normal": 8,
