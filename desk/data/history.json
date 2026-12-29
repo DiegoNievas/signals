@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T02:59:02Z",
+ "updated_at": "2026-12-29T12:35:45Z",
  "runs": [
   {
    "at": "2026-12-23T10:18:55Z",
@@ -330,6 +330,18 @@
   },
   {
    "at": "2026-12-29T02:59:02Z",
+   "errors": {
+    "fuel": "RuntimeError: data.govt.nz's bot protection turned the read away, directly and through the relay (a bot-protection challenge)"
+   },
+   "counts": {
+    "normal": 8,
+    "watch": 3,
+    "act": 0,
+    "stale": 1
+   }
+  },
+  {
+   "at": "2026-12-29T12:35:45Z",
    "errors": {
     "fuel": "RuntimeError: data.govt.nz's bot protection turned the read away, directly and through the relay (a bot-protection challenge)"
    },
@@ -867,7 +879,7 @@
     "level": "normal",
     "gauge": {
      "Highest scale now": 0,
-     "Geomagnetic forecast": 0
+     "Geomagnetic forecast": 1
     }
    },
    "shipping": {
@@ -893,7 +905,7 @@
    "cyber": {
     "level": "watch",
     "gauge": {
-     "NZ incidents, 7 days": 9,
+     "NZ incidents, 7 days": 13,
      "New NCSC NZ alerts, 72 h": 0
     }
    },

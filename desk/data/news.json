@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T02:59:02Z",
+ "generated_at": "2026-12-29T12:35:45Z",
  "sources": [
   "RNZ",
   "BBC",
@@ -11,41 +11,46 @@
  "theatres": [
   {
    "theatre": "United States, Cuba and the Caribbean",
-   "day": 56,
-   "week": 57
-  },
-  {
-   "theatre": "Russia and Ukraine",
-   "day": 25,
-   "week": 26
-  },
-  {
-   "theatre": "Israel, Gaza and Lebanon",
-   "day": 23,
-   "week": 25
+   "day": 64,
+   "week": 81
   },
   {
    "theatre": "Iran and the Gulf",
-   "day": 22,
-   "week": 22
+   "day": 32,
+   "week": 32
+  },
+  {
+   "theatre": "Russia and Ukraine",
+   "day": 29,
+   "week": 34
+  },
+  {
+   "theatre": "Israel, Gaza and Lebanon",
+   "day": 26,
+   "week": 29
   },
   {
    "theatre": "Elsewhere",
+   "day": 15,
+   "week": 15
+  },
+  {
+   "theatre": "Sahel and West Africa",
+   "day": 11,
+   "week": 11
+  },
+  {
+   "theatre": "Sudan",
    "day": 10,
-   "week": 10
+   "week": 11
   },
   {
    "theatre": "Yemen and the Red Sea",
    "day": 9,
-   "week": 10
+   "week": 11
   },
   {
-   "theatre": "Sudan",
-   "day": 8,
-   "week": 9
-  },
-  {
-   "theatre": "Sahel and West Africa",
+   "theatre": "China, Taiwan and the Korean peninsula",
    "day": 6,
    "week": 6
   },
@@ -55,27 +60,1004 @@
    "week": 5
   },
   {
+   "theatre": "Syria and Iraq",
+   "day": 3,
+   "week": 5
+  },
+  {
    "theatre": "Horn of Africa",
    "day": 3,
    "week": 4
   },
   {
-   "theatre": "China, Taiwan and the Korean peninsula",
-   "day": 2,
-   "week": 2
-  },
-  {
    "theatre": "Afghanistan, Pakistan and Kashmir",
-   "day": 1,
-   "week": 1
-  },
-  {
-   "theatre": "Syria and Iraq",
-   "day": 0,
-   "week": 2
+   "day": 3,
+   "week": 3
   }
  ],
  "stories": [
+  {
+   "title": "Pakistan's $14 billion mineral export plan hit after Reko Diq attack: Report",
+   "url": "https://ianslive.in/pakistans-14-billion-mineral-export-plan-hit-after-reko-diq-attack-report--20261229164927",
+   "source": "ianslive.in",
+   "kind": "gdelt",
+   "published": "2026-12-29T12:15:00Z",
+   "theatre": "Afghanistan, Pakistan and Kashmir",
+   "also": [
+    {
+     "source": "prokerala.com",
+     "url": "https://www.prokerala.com/news/articles/a1854930.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Andy Burnham says UK has not seen 'evidence to justify' US strikes in Cuba",
+   "url": "https://www.irvinetimes.com/news/national/26851605.andy-burnham-says-uk-not-seen-evidence-justify-us-strikes-cuba/",
+   "source": "irvinetimes.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T12:12:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "nwemail.co.uk",
+     "url": "https://www.nwemail.co.uk/news/national/26851605.andy-burnham-says-uk-not-seen-evidence-justify-us-strikes-cuba/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "chelmsfordcitynews.co.uk",
+     "url": "https://www.chelmsfordcitynews.co.uk/news/national/26851605.andy-burnham-says-uk-not-seen-evidence-justify-us-strikes-cuba/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "worcesternews.co.uk",
+     "url": "https://www.worcesternews.co.uk/news/national/26851605.andy-burnham-says-uk-not-seen-evidence-justify-us-strikes-cuba/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+   "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-29T11:55:12Z",
+   "theatre": "Sudan",
+   "also": []
+  },
+  {
+   "title": "MSF shuts clinics in South Sudan after armed attacks",
+   "url": "https://www.timeslive.co.za/news/africa/2026-12-29-msf-shuts-clinics-in-south-sudan-after-armed-attacks/",
+   "source": "timeslive.co.za",
+   "kind": "gdelt",
+   "published": "2026-12-29T11:39:00Z",
+   "theatre": "Sudan",
+   "also": [
+    {
+     "source": "arabnews.com",
+     "url": "https://www.arabnews.com/world/msf-temporarily-closes-clinics-in-south-sudan-after-armed-attacks-3018146",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "In Miami, US strikes on Cuba draw mixed emotions",
+   "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-29T11:36:38Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-29T11:23:03Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "'Matter of grave concern': India condemns attack on commercial vessel in Strait of Hormuz killing Indian",
+   "url": "https://ianslive.in/matter-of-grave-concern-india-condemns-attack-on-commercial-vessel-in-strait-of-hormuz-killing-indian--20261229142703",
+   "source": "ianslive.in",
+   "kind": "gdelt",
+   "published": "2026-12-29T11:00:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "moneycontrol.com",
+     "url": "https://www.moneycontrol.com/news/india/india-condemns-attack-on-vessel-in-strait-of-hormuz-after-indian-seafarer-killed-14113137.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "prokerala.com",
+     "url": "https://www.prokerala.com/news/articles/a1854875.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Army helicopters airlift essential supplies to 10 snowbound villages in Kashmir's Tulail",
+   "url": "https://bilkulonline.com/2026/12/29/army-helicopters-airlift-essential-supplies-to-10-snowbound-villages-in-kashmirs-tulail/",
+   "source": "bilkulonline.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T11:00:00Z",
+   "theatre": "Afghanistan, Pakistan and Kashmir",
+   "also": [
+    {
+     "source": "freepressjournal.in",
+     "url": "https://www.freepressjournal.in/india/jammu-kashmir-snowfall-army-helicopters-airlift-essential-supplies-to-10-snowbound-tulail-villages-over-300-tourists-evacuated",
+     "kind": "gdelt"
+    },
+    {
+     "source": "prokerala.com",
+     "url": "https://www.prokerala.com/news/articles/a1854912.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Catch up on the AP's coverage of the US airstrikes on Cuba",
+   "url": "http://www.thegazette.com/news/national/catch-up-on-the-ap-s-coverage-of-the-us-airstrikes-on-cuba/article_6f59a068-8a5b-5254-ba41-dd498136d354.html",
+   "source": "thegazette.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T10:58:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "news-gazette.com",
+     "url": "https://www.news-gazette.com/news/nation-world/catch-up-on-the-ap-s-coverage-of-the-us-airstrikes-on-cuba/article_99f28e06-ce11-5fe9-b06b-8c9447fcf632.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wfmz.com",
+     "url": "https://www.wfmz.com/news/ap/ap-national/catch-up-on-the-ap-s-coverage-of-the-us-airstrikes-on-cuba/article_08ad40c2-4643-5a11-982d-862ff7ea7547.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "kdhnews.com",
+     "url": "https://kdhnews.com/news/nation/catch-up-on-the-ap-s-coverage-of-the-us-airstrikes-on-cuba/article_78e863b1-4cdb-502e-8b64-8fcf0799993d.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "The Cuba attack: A desperate attempt to distract",
+   "url": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-29T10:53:42Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Iran says misunderstandings have arisen with Iraq amid disarmament of militant groups",
+   "url": "https://www.timeslive.co.za/news/world/2026-12-29-iran-says-misunderstandings-have-arisen-with-iraq-amid-disarmament-of-militant-groups/",
+   "source": "timeslive.co.za",
+   "kind": "gdelt",
+   "published": "2026-12-29T10:47:00Z",
+   "theatre": "Syria and Iraq",
+   "also": [
+    {
+     "source": "businessday.co.za",
+     "url": "https://www.businessday.co.za/world/2026-12-29-iran-says-misunderstandings-have-arisen-with-iraq-amid-disarmament-of-militant-groups/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Fight, submit or rise up? What are Cuba’s options after US attack?",
+   "url": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-29T10:41:31Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Putin insists cruise missile that crossed into Finland malfunctioned; analysts are less sure",
+   "url": "https://kvia.com/news/us-world/cnn-world/2026/12/29/putin-insists-cruise-missile-that-crossed-into-finland-malfunctioned-analysts-are-less-sure/",
+   "source": "kvia.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T10:32:00Z",
+   "theatre": "Russia and Ukraine",
+   "also": [
+    {
+     "source": "cbs58.com",
+     "url": "https://www.cbs58.com/news/6k5JcU1iGwrNLizx",
+     "kind": "gdelt"
+    },
+    {
+     "source": "cyprusnews.eu",
+     "url": "https://cyprusnews.eu/cnn-kosmos/putin-insists-cruise-missile-that-crossed-into-finland-malfunctioned-analysts-are-less-sure/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "28 people killed by strike in Yemen, 10-year-old Palestinian killed in Gaza, and other Mideast news",
+   "url": "https://www.niagarafallsreview.ca/news/world/10-year-old-palestinian-girl-killed-by-gunfire-in-gaza-and-other-mideast-news/article_7305dae9-f7aa-5f48-a243-df59840642c9.html",
+   "source": "niagarafallsreview.ca",
+   "kind": "gdelt",
+   "published": "2026-12-29T10:30:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": [
+    {
+     "source": "krmg.com",
+     "url": "https://krmg.com/2026/12/29/28-people-killed-by-strike-in-yemen-10-year-old-palestinian-killed-in-gaza-and-other-mideast-news/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wfmz.com",
+     "url": "https://www.wfmz.com/news/ap/ap-national/10-year-old-palestinian-girl-killed-by-gunfire-in-gaza-and-other-mideast-news/article_23ed7a53-53e5-5a61-ad9e-3298207f27a0.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "gazettextra.com",
+     "url": "http://www.gazettextra.com/news/nation_world/10-year-old-palestinian-girl-killed-by-gunfire-in-gaza-and-other-mideast-news/article_35ee6816-91bd-546f-87f3-bdb7916f3713.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Taiwan detects 7 sorties of Chinese military aircraft, 6 naval vessels around island",
+   "url": "https://news.webindia123.com/news/Articles/World/20261229/4537927.html",
+   "source": "webindia123.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T10:30:00Z",
+   "theatre": "China, Taiwan and the Korean peninsula",
+   "also": [
+    {
+     "source": "shanghainews.net",
+     "url": "http://www.shanghainews.net/news/279531110/taiwan-detects-7-sorties-of-chinese-military-aircraft-6-naval-vessels-around-island",
+     "kind": "gdelt"
+    },
+    {
+     "source": "shanghaisun.com",
+     "url": "http://www.shanghaisun.com/news/279531110/taiwan-detects-7-sorties-of-chinese-military-aircraft-6-naval-vessels-around-island",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Cubans describe shrapnel falling on homes during US attack",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-29T10:18:34Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Iran claims three oil tankers struck mines in Strait of Hormuz",
+   "url": "https://www.hellenicshippingnews.com/iran-claims-three-oil-tankers-struck-mines-in-strait-of-hormuz/",
+   "source": "hellenicshippingnews.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T10:15:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "presstv.co.uk",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/29/784330/irgc-navy-challenges-us-over-strait-of-hormuz-control-cites-tanker-explosions",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Oil prices rise up to 1.5% as tanker attacks in Strait of Hormuz fuel global supply concerns",
+   "url": "https://www.hindustantimes.com/world-news/us-news/oil-prices-rise-up-to-1-5-as-tanker-attacks-in-strait-of-hormuz-fuel-global-supply-concerns-101798538647092.html",
+   "source": "hindustantimes.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T10:00:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "thefrontierpost.com",
+     "url": "https://thefrontierpost.com/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "emirates247.com",
+     "url": "https://www.emirates247.com/business/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern/9337",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Man drinks 'raw goat's milk to deliberately catch' deadly disease to get out of North Korea army",
+   "url": "https://www.mirror.co.uk/news/world-news/north-korea-army-raw-milk-38019572",
+   "source": "mirror.co.uk",
+   "kind": "gdelt",
+   "published": "2026-12-29T09:51:00Z",
+   "theatre": "China, Taiwan and the Korean peninsula",
+   "also": [
+    {
+     "source": "aol.co.uk",
+     "url": "https://www.aol.co.uk/articles/man-drinks-raw-goats-milk-095141000.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+   "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-29T09:43:25Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "41 killed, 71 injured in truck crash in central Nigeria",
+   "url": "http://www.sierraleonetimes.com/news/279531283/41-killed-71-injured-in-truck-crash-in-central-nigeria",
+   "source": "sierraleonetimes.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T09:30:00Z",
+   "theatre": "Sahel and West Africa",
+   "also": [
+    {
+     "source": "kenyastar.com",
+     "url": "http://www.kenyastar.com/news/279531128/four-killed-one-injured-in-nigeria-plane-crash",
+     "kind": "gdelt"
+    },
+    {
+     "source": "bignewsnetwork.com",
+     "url": "http://www.bignewsnetwork.com/news/279531283/41-killed-71-injured-in-truck-crash-in-central-nigeria",
+     "kind": "gdelt"
+    },
+    {
+     "source": "english.news.cn",
+     "url": "https://english.news.cn/20261229/c3756afbbf11497280af07495051d6e5/c.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Yemeni army says at least 260 Houthi fighters killed in Taiz",
+   "url": "https://aa.com.tr/en/middle-east/yemeni-army-says-at-least-260-houthi-fighters-killed-in-taiz/4174323",
+   "source": "aa.com.tr",
+   "kind": "gdelt",
+   "published": "2026-12-29T09:30:00Z",
+   "theatre": "Yemen and the Red Sea",
+   "also": [
+    {
+     "source": "news.az",
+     "url": "https://news.az/news/yemen-army-says-at-least-260-houthi-militants-killed-in-taiz-clashes",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+   "url": "http://www.thegazette.com/news/world/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile/article_2eb67c0b-816f-5c82-b6c8-a176f2e27599.html",
+   "source": "thegazette.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T09:28:00Z",
+   "theatre": "Russia and Ukraine",
+   "also": [
+    {
+     "source": "news-gazette.com",
+     "url": "https://www.news-gazette.com/news/nation-world/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile/article_b142938f-fce9-5b69-b370-f3d8e4dcaa2f.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wxii12.com",
+     "url": "https://www.wxii12.com/article/russia-ukraine-prisoners-swap-kyiv-missile-strike/74809079",
+     "kind": "gdelt"
+    },
+    {
+     "source": "2news.com",
+     "url": "https://www.2news.com/news/national/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile/article_7d1a386b-f9f3-560d-8b8b-37ad8bfdbba4.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Israel revives transit security unit after attacks on Arab bus drivers",
+   "url": "https://www.clevelandjewishnews.com/jns/israel-revives-transit-security-unit-after-attacks-on-arab-bus-drivers/article_ae002c67-4757-5db5-8066-5ffb271c5091.html",
+   "source": "clevelandjewishnews.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T09:18:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": [
+    {
+     "source": "cedarnews.net",
+     "url": "https://cedarnews.net/newstasks/1364144/israel-revives-transit-security-unit-attacks-arab/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "India Condemns Drone Attack On Merchant Vessel In Hormuz In Which 1 Indian Seafarer Was Killed » IndiaPost NewsPaper",
+   "url": "https://indiapost.com/india-condemns-drone-attack-on-merchant-vessel-in-hormuz-in-which-1-indian-seafarer-was-killed/",
+   "source": "indiapost.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T09:15:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "webindia123.com",
+     "url": "https://news.webindia123.com/news/Articles/World/20261229/4538019.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+   "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "kind": "outlet",
+   "published": "2026-12-29T09:13:04Z",
+   "theatre": "Sahel and West Africa",
+   "also": [
+    {
+     "source": "kosovarja-ks.com",
+     "url": "https://www.kosovarja-ks.com/en/2026/12/killed-owerri-plane-crash-including-ukrainian-pilot/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "dailymirror.lk",
+     "url": "https://www.dailymirror.lk/international/Ukrainian-pilot-among-four-killed-in-plane-crash-near-Nigerian-airport/107-358244",
+     "kind": "gdelt"
+    },
+    {
+     "source": "bbc.com",
+     "url": "https://www.bbc.com/news/articles/cw200dg3jmzyo",
+     "kind": "gdelt"
+    },
+    {
+     "source": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Cuban strikes a 'real throwback' to US imperialism a century ago - expert",
+   "url": "https://www.rnz.co.nz/news/world/3382806/cuban-strikes-a-real-throwback-to-us-imperialism-a-century-ago-expert",
+   "source": "RNZ",
+   "kind": "outlet",
+   "published": "2026-12-29T09:10:18Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+   "url": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-29T09:08:44Z",
+   "theatre": "Elsewhere",
+   "also": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cristiano-ronaldo-urges-world-leaders-to-stop-the-wars?traffic_source=rss",
+     "kind": "outlet"
+    }
+   ]
+  },
+  {
+   "title": "Nigeria: Dozens Killed, Scores Injured in Niger Trailer Crash",
+   "url": "https://allafrica.com/stories/202612290240.html",
+   "source": "allafrica.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T09:05:00Z",
+   "theatre": "Sahel and West Africa",
+   "also": [
+    {
+     "source": "premiumtimesng.com",
+     "url": "https://www.premiumtimesng.com/regional/north-central/935417-dozens-killed-scores-injured-in-niger-trailer-crash.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Russian strikes kill three in Ukraine's northeast",
+   "url": "https://www.naharnet.com:443/stories/en/324712-russian-strikes-kill-three-in-ukraine-s-northeast",
+   "source": "naharnet.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T09:00:00Z",
+   "theatre": "Russia and Ukraine",
+   "also": [
+    {
+     "source": "en.apa.az",
+     "url": "https://en.apa.az/europe/russian-strikes-on-ukraines-kharkiv-region-kill-three-545180",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "UK can't support Donald Trump Cuba strike, says Ed Miliband",
+   "url": "https://www.nwemail.co.uk/news/26850717.uk-cant-support-donald-trump-cuba-strike-says-ed-miliband/",
+   "source": "nwemail.co.uk",
+   "kind": "gdelt",
+   "published": "2026-12-29T08:49:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "harrowtimes.co.uk",
+     "url": "https://www.harrowtimes.co.uk/news/26850572.uk-cant-support-donald-trump-cuba-strike-says-ed-miliband/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "clactonandfrintongazette.co.uk",
+     "url": "https://www.clactonandfrintongazette.co.uk/news/national/uk-today/26850572.uk-cant-support-donald-trump-cuba-strike-says-ed-miliband/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "thetelegraphandargus.co.uk",
+     "url": "https://www.thetelegraphandargus.co.uk/news/26851237.uk-cant-support-donald-trump-cuba-strike-says-ed-miliband/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Indian Sailor Killed in Drone Attack on Ship",
+   "url": "https://www.riotimesonline.com/indian-sailor-killed-drone-attack-antigua-flagged-ship-ocean-freedom/",
+   "source": "riotimesonline.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T08:49:00Z",
+   "theatre": "Elsewhere",
+   "also": [
+    {
+     "source": "newstodaynet.com",
+     "url": "https://newstodaynet.com/2026/12/29/indian-seafarer-killed-in-drone-strike-on-ship/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "freemalaysiatoday.com",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/indian-sailor-killed-in-drone-attack-on-ship-says-minister",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "'Attacks must cease': India condemns targeting of vessel in Strait of Hormuz after seafarer killed",
+   "url": "https://www.hindustantimes.com/india-news/attacks-must-cease-india-condemns-attack-on-vessel-in-strait-of-hormuz-after-seafarer-killed-101798533333425.html",
+   "source": "hindustantimes.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T08:40:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
+  },
+  {
+   "title": "'Hezbollah recruited Assad's chemical weapons experts to rebuild military capabilities'",
+   "url": "https://www.clevelandjewishnews.com/jns/hezbollah-recruited-assad-s-chemical-weapons-experts-to-rebuild-military-capabilities/article_52a27803-5b45-5c94-b63f-c308dd6a8099.html",
+   "source": "clevelandjewishnews.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T08:35:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": []
+  },
+  {
+   "title": "Miliband says UK Government cannot support Trump's strike against Cuba",
+   "url": "https://www.standard.co.uk/news/politics/government-cuba-marco-rubio-donald-trump-foreign-secretary-b1310477.html",
+   "source": "standard.co.uk",
+   "kind": "gdelt",
+   "published": "2026-12-29T08:30:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "dumbartonreporter.co.uk",
+     "url": "https://www.dumbartonreporter.co.uk/news/national/26850529.miliband-says-uk-government-cannot-support-trumps-strike-cuba/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "lynnnews.co.uk",
+     "url": "https://www.lynnnews.co.uk/national/miliband-says-uk-government-cannot-support-trump-s-strike-against-cuba-175983/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "rutland-times.co.uk",
+     "url": "https://www.rutland-times.co.uk/national/miliband-says-uk-government-cannot-support-trump-s-strike-against-cuba-175983/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Truck crash kills at least 41, injures more than 70 in Nigeria",
+   "url": "https://www.timeslive.co.za/news/africa/2026-12-29-truck-crash-kills-at-least-41-injures-more-than-70-in-nigeria/",
+   "source": "timeslive.co.za",
+   "kind": "gdelt",
+   "published": "2026-12-29T08:27:00Z",
+   "theatre": "Sahel and West Africa",
+   "also": [
+    {
+     "source": "hurriyetdailynews.com",
+     "url": "https://www.hurriyetdailynews.com/truck-crash-kills-41-in-nigeria-say-authorities-231155",
+     "kind": "gdelt"
+    },
+    {
+     "source": "riotimesonline.com",
+     "url": "https://www.riotimesonline.com/niger-state-truck-crash-kills-41-nigeria-2026/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "kathmandupost.com",
+     "url": "https://kathmandupost.com/world/2026/12/29/truck-crash-kills-at-least-41-in-nigeria",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Trump cites threat to US oil exports in defending military attack on Cuba - Philippine Canadian Inquirer Nationwide Filipino Newspaper",
+   "url": "https://canadianinquirer.net/2026/12/29/trump-cites-threat-to-us-oil-exports-in-defending-military-attack-on-cuba/",
+   "source": "canadianinquirer.net",
+   "kind": "gdelt",
+   "published": "2026-12-29T08:14:00Z",
+   "theatre": "China, Taiwan and the Korean peninsula",
+   "also": []
+  },
+  {
+   "title": "Do Trump's Cuba strikes send a message to China on Taiwan?",
+   "url": "https://cyprusnews.eu/cnn-kosmos/do-trumps-cuba-strikes-send-a-message-to-china-on-taiwan/",
+   "source": "cyprusnews.eu",
+   "kind": "gdelt",
+   "published": "2026-12-29T08:10:00Z",
+   "theatre": "China, Taiwan and the Korean peninsula",
+   "also": []
+  },
+  {
+   "title": "WSJ Refuses to Correct Line Leaving Israel Out of Houthis' Entry into 2026 Iran War",
+   "url": "https://www.camera.org/article/wsj-refuses-to-correct-line-leaving-israel-out-of-houthis-entry-into-2026-iran-war/",
+   "source": "camera.org",
+   "kind": "gdelt",
+   "published": "2026-12-29T08:04:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
+  },
+  {
+   "title": "Quick hits: A graceful grab, a shelled sitter and a Green freeze",
+   "url": "https://www.abc.net.au/news/2026-12-29/quick-hits-australia-new-zealand-boxing-day-test-day-four/107542802",
+   "source": "ABC (Australia)",
+   "kind": "outlet",
+   "published": "2026-12-29T07:58:36Z",
+   "theatre": "Elsewhere",
+   "also": []
+  },
+  {
+   "title": "Troops rescue 6 kidnap victims in Mariga LGA of Niger State",
+   "url": "https://nationalaccordnewspaper.com/troops-rescue-6-kidnap-victims-in-mariga-lga-of-niger-state/",
+   "source": "nationalaccordnewspaper.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T07:51:00Z",
+   "theatre": "Sahel and West Africa",
+   "also": []
+  },
+  {
+   "title": "Palestinian death toll from Israel's Gaza genocide crosses 75,000",
+   "url": "https://www.dailysabah.com/world/mid-east/palestinian-death-toll-from-israels-gaza-genocide-crosses-75000",
+   "source": "dailysabah.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T07:38:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": []
+  },
+  {
+   "title": "Landmine charity says Syrians still face 'horrific' harm from war ordnance",
+   "url": "https://www.ilfordrecorder.co.uk/news/national/26850446.landmine-charity-says-syrians-still-face-horrific-harm-war-ordnance/",
+   "source": "ilfordrecorder.co.uk",
+   "kind": "gdelt",
+   "published": "2026-12-29T07:11:00Z",
+   "theatre": "Syria and Iraq",
+   "also": [
+    {
+     "source": "clydebankpost.co.uk",
+     "url": "https://www.clydebankpost.co.uk/news/national/26850446.landmine-charity-says-syrians-still-face-horrific-harm-war-ordnance/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "guardian-series.co.uk",
+     "url": "https://www.guardian-series.co.uk/news/national/26850446.landmine-charity-says-syrians-still-face-horrific-harm-war-ordnance/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "ipswichstar.co.uk",
+     "url": "https://www.ipswichstar.co.uk/news/national/26850446.landmine-charity-says-syrians-still-face-horrific-harm-war-ordnance/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+   "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-29T07:05:12Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Cuba strike wins Putin's 2026 Fabricated War Award",
+   "url": "https://www.newsbiscuit.com/post/cuba-strike-wins-putin-s-2026-fabricated-war-award",
+   "source": "newsbiscuit.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T07:00:00Z",
+   "theatre": "Russia and Ukraine",
+   "also": []
+  },
+  {
+   "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+   "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-29T06:37:58Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
+  },
+  {
+   "title": "Iran hinted at helping to locate hostage Brian Keenan in exchange for 'The Satanic Verses' ban in Ireland",
+   "url": "https://www.independent.co.uk/news/world/europe/iran-ireland-brian-keenan-salman-rushdie-satanic-verses-b3109213.html",
+   "source": "independent.co.uk",
+   "kind": "gdelt",
+   "published": "2026-12-29T06:33:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "irishtimes.com",
+     "url": "https://www.irishtimes.com/history/2026/12/29/iran-offered-to-locate-hostage-brian-keenan-in-exchange-for-satanic-verses-ban/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+   "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-29T06:31:25Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Indian seafarer killed in drone attack on Antigua and Barbuda-flagged vessel",
+   "url": "https://antiguaobserver.com/indian-seafarer-killed-in-drone-attack-on-antigua-and-barbuda-flagged-vessel/",
+   "source": "antiguaobserver.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T06:30:00Z",
+   "theatre": "Elsewhere",
+   "also": [
+    {
+     "source": "newindianexpress.com",
+     "url": "https://www.newindianexpress.com/india/2026/Dec/29/tamil-nadu-seafarer-killed-in-drone-attack-on-antigua-and-barbuda-flagged-vessel-16-others-on-board-safe",
+     "kind": "gdelt"
+    },
+    {
+     "source": "iranherald.com",
+     "url": "http://www.iranherald.com/news/279531079/indian-seafarer-killed-after-drone-attack-on-antigua-and-barbuda-flagged-vessel-carrying-17-indians",
+     "kind": "gdelt"
+    },
+    {
+     "source": "arabherald.com",
+     "url": "http://www.arabherald.com/news/279531079/indian-seafarer-killed-after-drone-attack-on-antigua-and-barbuda-flagged-vessel-carrying-17-indians",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Ukraine-Russia war latest: Putin says Russian missile shot down in Finland 'malfunctioned'",
+   "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-finland-missile-b3109375.html",
+   "source": "independent.co.uk",
+   "kind": "gdelt",
+   "published": "2026-12-29T06:13:00Z",
+   "theatre": "Russia and Ukraine",
+   "also": []
+  },
+  {
+   "title": "Report: Iran builds covert military networks in Iraq as militias face crackdown",
+   "url": "https://www.israelnationalnews.com/news/439837",
+   "source": "israelnationalnews.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T06:10:00Z",
+   "theatre": "Syria and Iraq",
+   "also": []
+  },
+  {
+   "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-29T05:45:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
+  },
+  {
+   "title": "Thousands march in Havana to condemn US military strikes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2026-12-29T05:22:18Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Walt Zlotow – Is Europe slip sliding into all out war with Russia in 2027?",
+   "url": "https://nuclear-news.net/2026/12/29/5-a-walt-zlotow-0is-europe-slip-sliding-into-all-out-war-with-russia-in-2027/",
+   "source": "nuclear-news.net",
+   "kind": "gdelt",
+   "published": "2026-12-29T05:12:00Z",
+   "theatre": "Russia and Ukraine",
+   "also": []
+  },
+  {
+   "title": "NATO 2026 and 2027: From proxy war to open war with Russia?",
+   "url": "https://nuclear-news.net/2026/12/29/2-b1-nato-2026-and-2027-from-proxy-war-to-open-war-with-russia/",
+   "source": "nuclear-news.net",
+   "kind": "gdelt",
+   "published": "2026-12-29T05:02:00Z",
+   "theatre": "Russia and Ukraine",
+   "also": []
+  },
+  {
+   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
+   "url": "https://www.sun-sentinel.com/2026/12/29/with-cuba-strikes-trump-again-seeks-to-assert-dominance-over-the-western-hemisphere/",
+   "source": "sun-sentinel.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T05:01:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "winnipegfreepress.com",
+     "url": "https://www.winnipegfreepress.com/breakingnews/2026/12/29/with-cuba-strikes-trump-again-seeks-to-assert-dominance-over-the-western-hemisphere",
+     "kind": "gdelt"
+    },
+    {
+     "source": "orlandosentinel.com",
+     "url": "https://www.orlandosentinel.com/2026/12/29/with-cuba-strikes-trump-again-seeks-to-assert-dominance-over-the-western-hemisphere/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "nbcdfw.com",
+     "url": "https://www.nbcdfw.com/news/national-international/cuba-strikes-trump-seeks-dominance-western-hemisphere/4122555/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+   "url": "https://www.krwg.org/national-news/2026-12-29/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+   "source": "krwg.org",
+   "kind": "gdelt",
+   "published": "2026-12-29T05:00:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "wmra.org",
+     "url": "https://www.wmra.org/2026-12-29/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+     "kind": "gdelt"
+    },
+    {
+     "source": "hppr.org",
+     "url": "https://www.hppr.org/npr-news/2026-12-29/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+     "kind": "gdelt"
+    },
+    {
+     "source": "publicradiotulsa.org",
+     "url": "https://www.publicradiotulsa.org/npr-national-news/2026-12-29/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "U.S. strike on Cuba draws global criticism",
+   "url": "https://www.ksmu.org/2026-12-29/u-s-strike-on-cuba-draws-global-criticism",
+   "source": "ksmu.org",
+   "kind": "gdelt",
+   "published": "2026-12-29T04:44:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "kgou.org",
+     "url": "https://www.kgou.org/world/2026-12-29/u-s-strike-on-cuba-draws-global-criticism",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wknofm.org",
+     "url": "https://www.wknofm.org/2026-12-29/u-s-strike-on-cuba-draws-global-criticism",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wqcs.org",
+     "url": "https://www.wqcs.org/2026-12-29/u-s-strike-on-cuba-draws-global-criticism",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "World shares advance despite losses in US technology stocks after strikes on Cuba",
+   "url": "https://abcnews.com/US/wireStory/world-shares-advance-despite-losses-us-technology-stocks-139227786",
+   "source": "abcnews.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T04:17:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "reflector.com",
+     "url": "http://www.reflector.com/news/national/world-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/article_7b811552-a4f2-53f9-a8d5-45392c418245.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "news-gazette.com",
+     "url": "https://www.news-gazette.com/news/nation-world/world-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/article_b867b3a0-3ec8-5932-845f-6610a194faec.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "idahopress.com",
+     "url": "http://www.idahopress.com/news/world/world-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/article_e81ac841-296b-5eca-8122-717202ed9f23.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Russian bombing kills 4, cuts power in Kyiv",
+   "url": "https://www.arkansasonline.com/news/2026/dec/29/russian-bombing-kills-4-cuts-power-in-kyiv/",
+   "source": "arkansasonline.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T04:02:00Z",
+   "theatre": "Russia and Ukraine",
+   "also": []
+  },
+  {
+   "title": "Auckland protesters condemn US strikes on Cuba",
+   "url": "https://www.rnz.co.nz/news/regions_auckland/3382801/auckland-protesters-condemn-us-strikes-on-cuba",
+   "source": "RNZ",
+   "kind": "outlet",
+   "published": "2026-12-29T03:50:37Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Hundreds in Seattle protest US strikes against Cuba, involvement in another foreign war",
+   "url": "https://abcnews4.com/news/nation-world/hundreds-in-seattle-protest-us-strikes-against-cuba-involvement-in-another-foreign-war-president-donald-trump-local-organizations-peaceful-protesters-pike-place-market",
+   "source": "abcnews4.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T03:19:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "turnto10.com",
+     "url": "https://turnto10.com/news/nation-world/hundreds-in-seattle-protest-us-strikes-against-cuba-involvement-in-another-foreign-war-president-donald-trump-local-organizations-peaceful-protesters-pike-place-market",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wcti12.com",
+     "url": "https://wcti12.com/news/nation-world/hundreds-in-seattle-protest-us-strikes-against-cuba-involvement-in-another-foreign-war-president-donald-trump-local-organizations-peaceful-protesters-pike-place-market",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wgme.com",
+     "url": "https://wgme.com/news/nation-world/hundreds-in-seattle-protest-us-strikes-against-cuba-involvement-in-another-foreign-war-president-donald-trump-local-organizations-peaceful-protesters-pike-place-market",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "'Hope': Cuban Americans rally in West Palm Beach following U.S. military strikes on Cuba",
+   "url": "https://wcti12.com/news/nation-world/hope-cuban-americans-rally-in-west-palm-beach-following-us-military-strikes-on-cuba",
+   "source": "wcti12.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T03:05:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "abcnews4.com",
+     "url": "https://abcnews4.com/news/nation-world/hope-cuban-americans-rally-in-west-palm-beach-following-us-military-strikes-on-cuba",
+     "kind": "gdelt"
+    },
+    {
+     "source": "turnto10.com",
+     "url": "https://turnto10.com/news/nation-world/hope-cuban-americans-rally-in-west-palm-beach-following-us-military-strikes-on-cuba",
+     "kind": "gdelt"
+    },
+    {
+     "source": "okcfox.com",
+     "url": "https://okcfox.com/news/nation-world/hope-cuban-americans-rally-in-west-palm-beach-following-us-military-strikes-on-cuba",
+     "kind": "gdelt"
+    }
+   ]
+  },
   {
    "title": "Oil edges up as Hormuz attacks stoke supply concern",
    "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms",
@@ -87,6 +1069,16 @@
     {
      "source": "moneycontrol.com",
      "url": "https://www.moneycontrol.com/world/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-article-14112740.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "cnbc.com",
+     "url": "https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "bdnews24.com",
+     "url": "https://bdnews24.com/business/bw50ewbpsp",
      "kind": "gdelt"
     }
    ]
@@ -136,6 +1128,49 @@
    "kind": "outlet",
    "published": "2026-12-29T01:57:06Z",
    "theatre": "Elsewhere",
+   "also": []
+  },
+  {
+   "title": "Cuban-born Portland food cart owner backs US strike on Cuba, citing decades of suffering",
+   "url": "https://turnto10.com/news/nation-world/cuban-born-portland-food-cart-owner-backs-us-strike-on-cuba-citing-decades-of-suffering",
+   "source": "turnto10.com",
+   "kind": "gdelt",
+   "published": "2026-12-29T01:44:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "abcnews4.com",
+     "url": "https://abcnews4.com/news/nation-world/cuban-born-portland-food-cart-owner-backs-us-strike-on-cuba-citing-decades-of-suffering",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wcti12.com",
+     "url": "https://wcti12.com/news/nation-world/cuban-born-portland-food-cart-owner-backs-us-strike-on-cuba-citing-decades-of-suffering",
+     "kind": "gdelt"
+    },
+    {
+     "source": "kpic.com",
+     "url": "https://kpic.com/news/nation-world/cuban-born-portland-food-cart-owner-backs-us-strike-on-cuba-citing-decades-of-suffering",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+   "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "kind": "outlet",
+   "published": "2026-12-29T01:41:10Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+   "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "kind": "outlet",
+   "published": "2026-12-29T01:01:47Z",
+   "theatre": "United States, Cuba and the Caribbean",
    "also": []
   },
   {
@@ -299,8 +1334,37 @@
      "source": "lbc.co.uk",
      "url": "https://www.lbc.co.uk/article/war-in-iran-has-added-more-than-13bn-to-petrol-and-diesel-bills-in-the-uk-5HjdpzJ_2/",
      "kind": "gdelt"
+    },
+    {
+     "source": "kilburntimes.co.uk",
+     "url": "https://www.kilburntimes.co.uk/news/national/26850441.war-iran-has-added-gbp13bn-petrol-diesel-bills-uk/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "harrowtimes.co.uk",
+     "url": "https://www.harrowtimes.co.uk/news/national/26850441.war-iran-has-added-gbp13bn-petrol-diesel-bills-uk/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "eppingforestguardian.co.uk",
+     "url": "https://www.eppingforestguardian.co.uk/news/national/26850441.war-iran-has-added-gbp13bn-petrol-diesel-bills-uk/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "clactonandfrintongazette.co.uk",
+     "url": "https://www.clactonandfrintongazette.co.uk/news/national/26850441.war-iran-has-added-gbp13bn-petrol-diesel-bills-uk/",
+     "kind": "gdelt"
     }
    ]
+  },
+  {
+   "title": "British drivers hit with £13 billion fuel bill thanks to Iran war",
+   "url": "https://www.independent.co.uk/news/uk/home-news/uk-fuel-prices-iran-war-b3109212.html",
+   "source": "independent.co.uk",
+   "kind": "gdelt",
+   "published": "2026-12-29T00:01:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
   },
   {
    "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
@@ -387,6 +1451,16 @@
     {
      "source": "ksevradio.com",
      "url": "https://ksevradio.com/houthi-run-saba-says-more-than-10-killed-in-reported-saudi-strike-on-yemens-mocha/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "samaa.tv",
+     "url": "https://www.samaa.tv/2087363049-at-least-15-killed-in-alleged-saudi-strike-on-yemen-s-mocha",
+     "kind": "gdelt"
+    },
+    {
+     "source": "dunyanews.tv",
+     "url": "https://dunyanews.tv/en/World/990736-houthirun-saba-says-at-least-15-killed-in-saudi-strike-on-yemens-moc",
      "kind": "gdelt"
     }
    ]
@@ -1127,6 +2201,11 @@
      "source": "goshennews.com",
      "url": "https://www.goshennews.com/news/national_news/putin-admits-russian-missile-crossed-into-finland-last-week-says-it-was-an-unintentional-incident/article_1d8a585b-9d55-5ae7-9fea-543adaea9382.html",
      "kind": "gdelt"
+    },
+    {
+     "source": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/world/europe/putin-russian-missile-finland-b3109293.html",
+     "kind": "gdelt"
     }
    ]
   },
@@ -1340,6 +2419,26 @@
      "source": "tribune.com.pk",
      "url": "https://tribune.com.pk/story/2647855/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows",
      "kind": "gdelt"
+    },
+    {
+     "source": "northkoreatimes.com",
+     "url": "http://www.northkoreatimes.com/news/279530590/pentagon-drops-cxmt-from-list-of-chinese-military-companies",
+     "kind": "gdelt"
+    },
+    {
+     "source": "europesun.com",
+     "url": "http://www.europesun.com/news/279530590/pentagon-drops-cxmt-from-list-of-chinese-military-companies",
+     "kind": "gdelt"
+    },
+    {
+     "source": "tucsonpost.com",
+     "url": "http://www.tucsonpost.com/news/279530590/pentagon-drops-cxmt-from-list-of-chinese-military-companies",
+     "kind": "gdelt"
+    },
+    {
+     "source": "albuquerqueexpress.com",
+     "url": "http://www.albuquerqueexpress.com/news/279530590/pentagon-drops-cxmt-from-list-of-chinese-military-companies",
+     "kind": "gdelt"
     }
    ]
   },
@@ -1368,6 +2467,26 @@
     {
      "source": "channelnewsasia.com",
      "url": "https://www.channelnewsasia.com/world/putin-admits-finland-missile-incursion-6740201",
+     "kind": "gdelt"
+    },
+    {
+     "source": "newdelhitimes.com",
+     "url": "https://www.newdelhitimes.com/putin-admits-russian-missile-finland-stubb-kh-101-malfunction/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "tribune.com.pk",
+     "url": "https://tribune.com.pk/story/2647975/russias-putin-admits-finland-missile-incursion-blames-technical-fault",
+     "kind": "gdelt"
+    },
+    {
+     "source": "kenw.org",
+     "url": "https://www.kenw.org/npr-news/2026-12-28/putin-admits-russian-missile-crossed-into-finland-in-an-unintentional-incident",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wyomingpublicmedia.org",
+     "url": "https://www.wyomingpublicmedia.org/2026-12-28/putin-admits-russian-missile-crossed-into-finland-in-an-unintentional-incident",
      "kind": "gdelt"
     }
    ]
@@ -1893,14 +3012,34 @@
      "source": "wahpetondailynews.com",
      "url": "https://www.wahpetondailynews.com/news/national/cuba-calls-for-emergency-meeting-of-un-security-council-after-us-strikes",
      "kind": "gdelt"
+    },
+    {
+     "source": "publicradiotulsa.org",
+     "url": "https://www.publicradiotulsa.org/npr-national-news/2026-12-29/u-n-security-council-to-hold-emergency-meeting-on-trumps-cuba-attack",
+     "kind": "gdelt"
+    },
+    {
+     "source": "ksmu.org",
+     "url": "https://www.ksmu.org/2026-12-29/u-n-security-council-to-hold-emergency-meeting-on-trumps-cuba-attack",
+     "kind": "gdelt"
+    },
+    {
+     "source": "tspr.org",
+     "url": "https://www.tspr.org/npr-news/2026-12-29/u-n-security-council-to-hold-emergency-meeting-on-trumps-cuba-attack",
+     "kind": "gdelt"
+    },
+    {
+     "source": "krwg.org",
+     "url": "https://www.krwg.org/national-news/2026-12-29/u-n-security-council-to-hold-emergency-meeting-on-trumps-cuba-attack",
+     "kind": "gdelt"
     }
    ]
   },
   {
    "title": "Putin admits Russian cruise missile entered Finnish airspace",
-   "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
-   "source": "bbc.co.uk",
-   "kind": "gdelt",
+   "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "kind": "outlet",
    "published": "2026-12-28T17:42:00Z",
    "theatre": "Russia and Ukraine",
    "also": [
@@ -1932,6 +3071,21 @@
     {
      "source": "politico.eu",
      "url": "https://www.politico.eu/article/russia-vladimir-putin-admits-missile-finland-airspace-helsinki/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+     "kind": "gdelt"
+    },
+    {
+     "source": "rttnews.com",
+     "url": "https://www.rttnews.com/3725829/russia-admits-cruise-missile-entered-finnish-airspace.aspx",
+     "kind": "gdelt"
+    },
+    {
+     "source": "almontasaf.net",
+     "url": "https://www.almontasaf.net/news156378.html",
      "kind": "gdelt"
     }
    ]
@@ -2022,6 +3176,26 @@
     {
      "source": "reflector.com",
      "url": "http://www.reflector.com/news/national/putin-admits-russian-missile-crossed-into-finland-last-week-in-an-unintentional-incident/article_86a3db2c-1fc0-5e8f-bce4-6cd4635a264c.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "20 Black Marvel Superheroes Who Should Appear In 'Secret Wars'",
+   "url": "https://myk104.com/10208/marvel-black-superheroes-who-should-appear-avengers-secret-wars/",
+   "source": "myk104.com",
+   "kind": "gdelt",
+   "published": "2026-12-28T17:00:00Z",
+   "theatre": "Elsewhere",
+   "also": [
+    {
+     "source": "thebeatdfw.com",
+     "url": "https://thebeatdfw.com/4551379/marvel-black-superheroes-who-should-appear-avengers-secret-wars/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "92q.com",
+     "url": "https://92q.com/5923887/marvel-black-superheroes-who-should-appear-avengers-secret-wars/",
      "kind": "gdelt"
     }
    ]
@@ -2286,6 +3460,26 @@
      "source": "maitlandmercury.com.au",
      "url": "https://www.maitlandmercury.com.au/story/9414745/palestinian-death-toll-from-israel-hamas-war-at-75000/",
      "kind": "gdelt"
+    },
+    {
+     "source": "wknofm.org",
+     "url": "https://www.wknofm.org/news-from-npr/2026-12-29/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75-000",
+     "kind": "gdelt"
+    },
+    {
+     "source": "ualrpublicradio.org",
+     "url": "https://www.ualrpublicradio.org/npr-news/2026-12-29/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75-000",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wcsufm.org",
+     "url": "https://www.wcsufm.org/latest-from-npr/2026-12-29/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75-000",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wvik.org",
+     "url": "https://www.wvik.org/npr-top-stories/2026-12-29/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75-000",
+     "kind": "gdelt"
     }
    ]
   },
@@ -2451,6 +3645,26 @@
     {
      "source": "geo.tv",
      "url": "https://www.geo.tv/latest/696845-gaza-war-death-toll-surges-past-75000-as-israeli-attacks-continue-despite-ceasefire",
+     "kind": "gdelt"
+    },
+    {
+     "source": "omanobserver.om",
+     "url": "https://www.omanobserver.om/article/1201771/world/region/gaza-war-death-toll-reaches-75000-health-ministry",
+     "kind": "gdelt"
+    },
+    {
+     "source": "dailytrust.com",
+     "url": "https://dailytrust.com/gaza-war-death-toll-reaches-75000/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "ewn.co.za",
+     "url": "https://www.ewn.co.za/2026/12/29/gaza-war-death-toll-reaches-75-000-health-ministry",
+     "kind": "gdelt"
+    },
+    {
+     "source": "asianage.com",
+     "url": "https://www.asianage.com/west-asia/gaza-war-death-toll-reaches-75000-health-ministry-2018292",
      "kind": "gdelt"
     }
    ]
