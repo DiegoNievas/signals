@@ -412,21 +412,38 @@ MSO = {"petrol": 28, "diesel": 21, "jet fuel": 24}
 FUEL_DATASET = "https://catalogue.data.govt.nz/api/3/action/package_show?id=536383ca-3907-491e-89d7-ca307cb74db7"
 
 
+CHALLENGE = re.compile(rb"Pardon Our Interruption|_Incapsula_Resource|cf-chl-|captcha", re.I)
+
+
+def get_data(url, key, timeout=60):
+    """A data file read directly, or through the site's relay when bot protection sends a challenge page instead."""
+    try:
+        b = get(url, timeout=timeout)
+        if not CHALLENGE.search(b[:4000]):
+            return b
+    except urllib.error.HTTPError as e:
+        if e.code != 403:
+            raise
+    try:
+        return get(RELAY + key, timeout=timeout)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError("data.govt.nz's bot protection turned the read away, directly and through the relay"
+                           + (" (a bot-protection challenge)" if e.code == 502 else f" (HTTP {e.code})")) from e
+
+
+FUEL_FILES = [("petrol", "petrol", "fuel-petrol"), ("diesel", "diesel", "fuel-diesel"), ("jet fuel", "jet", "fuel-jet")]
+
+
 def fuel_series():
     """{date: {fuel: {category: days}}} from MBIE's weekly fuel stock data."""
     import csv, io
-    raw = get(FUEL_DATASET)
-    try:
-        res = json.loads(raw)["result"]["resources"]
-    except ValueError:
-        txt = re.sub(r"\s+", " ", raw[:300].decode("utf-8", "replace"))
-        raise RuntimeError("data.govt.nz sent a page, not data" + (": a bot-protection challenge" if re.search(r"challenge|captcha|cf-|incapsula|just a moment", txt, re.I) else f": {txt[:120]}"))
+    res = json.loads(get_data(FUEL_DATASET, "fuel-dataset"))["result"]["resources"]
     out = {}
-    for f, key in [("petrol", "petrol"), ("diesel", "diesel"), ("jet fuel", "jet")]:
-        r = next((r for r in res if key in (r.get("name") or "").lower() and (r.get("format") or "").upper() == "CSV"), None)
+    for f, name, key in FUEL_FILES:
+        r = next((r for r in res if name in (r.get("name") or "").lower() and (r.get("format") or "").upper() == "CSV"), None)
         if not r:
             raise RuntimeError(f"no {f} file in MBIE's data.govt.nz dataset")
-        for row in csv.reader(io.StringIO(get(r["url"], timeout=60).decode("utf-8-sig", "replace"))):
+        for row in csv.reader(io.StringIO(get_data(r["url"], key).decode("utf-8-sig", "replace"))):
             if len(row) >= 3 and re.match(r"\d{4}-\d{2}-\d{2}$", row[0].strip()):
                 out.setdefault(row[0].strip(), {}).setdefault(f, {})[row[2].strip().lower()] = float(row[1])
     return out

@@ -3,6 +3,11 @@
 // (never rendered as HTML on this site), and Netlify's CDN keeps each copy for 30 minutes.
 const SOURCES = {
   'ncsc-alerts': 'https://www.ncsc.govt.nz/alerts/',
+  // MBIE's weekly fuel stock data on data.govt.nz, whose bot protection turns GitHub's servers away.
+  'fuel-dataset': 'https://catalogue.data.govt.nz/api/3/action/package_show?id=536383ca-3907-491e-89d7-ca307cb74db7',
+  'fuel-petrol': 'https://catalogue.data.govt.nz/dataset/536383ca-3907-491e-89d7-ca307cb74db7/resource/63734dc7-9837-4c9b-9f8c-2410db36b26f/download/petrol-days-of-supply.csv',
+  'fuel-diesel': 'https://catalogue.data.govt.nz/dataset/536383ca-3907-491e-89d7-ca307cb74db7/resource/8ebf7a57-5a79-4b82-b18f-ba8799de7d0c/download/diesel-days-of-supply.csv',
+  'fuel-jet': 'https://catalogue.data.govt.nz/dataset/536383ca-3907-491e-89d7-ca307cb74db7/resource/584b6119-6282-4de0-8462-1e784fb3c2ef/download/jetfuel-days-of-supply.csv',
 };
 const UA = 'signals.diegonievas.com collector (+https://signals.diegonievas.com)';
 
@@ -17,7 +22,7 @@ export default async (req, context) => {
   }
   const body = await r.text();
   // A bot-protection challenge page is not the source: report it as a failure, never cache it.
-  const challenged = /_Incapsula_Resource|cf-chl-|captcha/i.test(body.slice(0, 4000)) && body.length < 20000;
+  const challenged = /_Incapsula_Resource|cf-chl-|captcha|Pardon Our Interruption/i.test(body.slice(0, 4000)) && body.length < 20000;
   const ok = r.ok && !challenged;
   return new Response(ok ? body : (challenged ? 'The source served a bot-protection challenge instead of the page' : body), {
     status: ok ? 200 : 502,
