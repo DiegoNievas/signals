@@ -39,7 +39,15 @@
         const d = g.value - g.week_ago, worse = g.bad === 'below' ? d < 0 : d > 0;
         c.append(el('div', 'gtrend' + (d === 0 ? '' : worse ? ' worse' : ' better'), d === 0 ? `Same as ${day(g.week_ago_date)}` : `${worse ? 'Moving towards' : 'Moving away from'} the line: ${fmt(g.week_ago)} on ${day(g.week_ago_date)}`));
       } else c.append(el('div', 'gtrend', 'Trend appears after a week of readings'));
-      if (s.since) c.append(el('div', 'gsince', `Signal at ${LV[s.level] || s.level} since ${day(s.since)}`));
+      if (s.since) {
+        // A signal can have several figures: say which one put it at its level, so a clear figure
+        // on a signal at Watch doesn't read as a contradiction.
+        const lv = LV[s.level] || s.level, others = s.gauges.filter((x) => x !== g && x.closeness != null && x.closeness >= 1);
+        const t = (s.level === 'watch' || s.level === 'act') && !past && others.length
+          ? `${s.area} is at ${lv} since ${day(s.since)} because of ${others.length > 1 ? 'other figures' : 'another figure'}: ${others.map((x) => x.label).join(', ')}`
+          : `${s.area}: ${lv} since ${day(s.since)}`;
+        c.append(el('div', 'gsince', t));
+      }
       box.append(c);
     }
     const stale = desk.signals.filter((s) => s.level === 'stale').map((s) => s.area);
