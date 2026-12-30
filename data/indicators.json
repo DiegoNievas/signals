@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T06:32:45Z",
+ "generated_at": "2026-12-30T16:08:01Z",
  "layers": [
   {
    "id": "global",
@@ -92,7 +92,7 @@
     "mom_pct": -1.3,
     "yoy_pct": 5.4
    },
-   "last_ok": "2026-12-30T06:32:45Z",
+   "last_ok": "2026-12-30T16:08:01Z",
    "error": null,
    "not_meaning": "It doesn't mean prices here are falling: local costs also drive supermarket prices."
   },
@@ -148,7 +148,7 @@
     "value": 119.0,
     "p90_10y": 167.7
    },
-   "last_ok": "2026-12-30T06:32:45Z",
+   "last_ok": "2026-12-30T16:08:01Z",
    "error": null,
    "not_meaning": "It doesn't mean the world is calm. It means news coverage of conflict and threats is within its usual range."
   },
@@ -712,7 +712,7 @@
      }
     ]
    },
-   "last_ok": "2026-12-30T06:32:45Z",
+   "last_ok": "2026-12-30T16:08:01Z",
    "error": null,
    "not_meaning": "It doesn't mean any danger in New Zealand. It is advice for people travelling to that destination."
   },
@@ -884,7 +884,7 @@
      }
     ]
    },
-   "last_ok": "2026-12-30T06:32:45Z",
+   "last_ok": "2026-12-30T16:08:01Z",
    "error": null,
    "not_meaning": "It doesn't mean there are no outbreaks: WHO reports several each month, and some are serious where they happen."
   },
@@ -897,11 +897,11 @@
    "threshold": "Watch if any current NOAA scale (geomagnetic, solar radiation or radio blackout) is at level 3 or higher, or a geomagnetic storm of G4 or higher is forecast for the next three days.",
    "reach": "Direct but rare. Strong geomagnetic storms can affect power grids, GPS and radio everywhere, including New Zealand.",
    "level": "normal",
-   "what": "Now: geomagnetic G0, solar radiation S0, radio blackout R0. Highest geomagnetic level forecast for the next three days: G0.",
-   "as_of": "2026-12-30T06:31:00Z",
+   "what": "Now: geomagnetic G0, solar radiation S0, radio blackout R0. Highest geomagnetic level forecast for the next three days: G1.",
+   "as_of": "2026-12-30T16:05:00Z",
    "glance": {
     "big": "G0",
-    "label": "geomagnetic now; G0 forecast",
+    "label": "geomagnetic now; G1 forecast",
     "viz": {
      "type": "bars",
      "bad": "above",
@@ -934,9 +934,9 @@
     "G": 0,
     "S": 0,
     "R": 0,
-    "G_forecast_max": 0
+    "G_forecast_max": 1
    },
-   "last_ok": "2026-12-30T06:32:45Z",
+   "last_ok": "2026-12-30T16:08:01Z",
    "error": null,
    "not_meaning": "Minor storms (G1 and G2) are common and bring auroras, not disruption."
   },
@@ -1002,9 +1002,9 @@
      "Strait of Hormuz"
     ],
     "baseline": "2023-01-01 to 2023-10-31",
-    "read_via": "live"
+    "read_via": "download file (live service: RuntimeError: PortWatch: Unable to perform query. Too many requests.)"
    },
-   "last_ok": "2026-12-30T06:32:45Z",
+   "last_ok": "2026-12-30T16:08:01Z",
    "error": null,
    "not_meaning": "It doesn't mean shortages here. Ships reroute; the usual effect is cost and delay, not empty shelves."
   },
@@ -1035,7 +1035,7 @@
    "reach": "New Zealand reaches the rest of the internet through a handful of undersea cables. Banking, payments and many services depend on them.",
    "level": "normal",
    "what": "IODA: 0 country-level outage events of an hour or more in the last 24 hours.",
-   "as_of": "2026-12-30T06:32:45Z",
+   "as_of": "2026-12-30T16:08:01Z",
    "glance": {
     "big": "0",
     "label": "national outages of an hour or more, last 24 hours",
@@ -1045,7 +1045,7 @@
     "events": 0,
     "ioda": []
    },
-   "last_ok": "2026-12-30T06:32:45Z",
+   "last_ok": "2026-12-30T16:08:01Z",
    "error": null,
    "not_meaning": "It doesn't cover outages at a single provider or in one town, which these national measures can miss."
   },
@@ -1059,7 +1059,7 @@
    "reach": "Direct and fast. Cyber incidents reach New Zealand organisations within hours, wherever the attacker is.",
    "level": "watch",
    "what": "10 confirmed incidents in New Zealand in the last 7 days on the tracker; no new NCSC NZ alert in the last 72 hours.",
-   "as_of": "2026-12-30T06:32:45Z",
+   "as_of": "2026-12-30T16:08:01Z",
    "glance": {
     "big": "10",
     "label": "confirmed NZ incidents in 7 days (watch at 2)",
@@ -1171,7 +1171,7 @@
      }
     ]
    },
-   "last_ok": "2026-12-30T06:32:45Z",
+   "last_ok": "2026-12-30T16:08:01Z",
    "error": null,
    "not_meaning": "It doesn't mean you are at risk. Most incidents affect one organisation's data or services; follow any advice from that organisation."
   },
@@ -1185,7 +1185,7 @@
    "reach": "This is New Zealand's national grid, run by Transpower.",
    "level": "normal",
    "what": "No low residual, grid emergency or warning notices from Transpower in the last 72 hours.",
-   "as_of": "2026-12-30T06:32:45Z",
+   "as_of": "2026-12-30T16:08:01Z",
    "glance": {
     "big": "0",
     "label": "grid warnings in the last 72 hours; last one 19 Aug",
@@ -1289,7 +1289,7 @@
      "date": "2026-08-19T02:54:42Z"
     }
    },
-   "last_ok": "2026-12-30T06:32:45Z",
+   "last_ok": "2026-12-30T16:08:01Z",
    "error": null,
    "not_meaning": "It doesn't cover local outages from storms or faults, which your lines company reports."
   },
@@ -1303,7 +1303,7 @@
    "reach": "New Zealand's own earthquakes and volcanoes, measured by GeoNet.",
    "level": "normal",
    "what": "No strong earthquakes (MMI 6 or more) in the last 24 hours; no volcano at alert level 3 or higher (White Island level 2, Ruapehu level 1).",
-   "as_of": "2026-12-30T06:32:45Z",
+   "as_of": "2026-12-30T16:08:01Z",
    "glance": {
     "big": "0",
     "label": "strong earthquakes in 24 hours; volcano alert levels:",
@@ -1349,7 +1349,7 @@
      }
     ]
    },
-   "last_ok": "2026-12-30T06:32:45Z",
+   "last_ok": "2026-12-30T16:08:01Z",
    "error": null,
    "not_meaning": "Small felt earthquakes happen most days and don't change this indicator."
   }
