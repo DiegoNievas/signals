@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T06:25:21Z",
+ "updated_at": "2026-12-31T16:26:42Z",
  "runs": [
   {
    "at": "2026-12-23T10:18:55Z",
@@ -402,6 +402,18 @@
   },
   {
    "at": "2026-12-31T06:25:21Z",
+   "errors": {
+    "fuel": "RuntimeError: data.govt.nz's bot protection turned the read away, directly and through the relay (a bot-protection challenge)"
+   },
+   "counts": {
+    "normal": 8,
+    "watch": 3,
+    "act": 0,
+    "stale": 1
+   }
+  },
+  {
+   "at": "2026-12-31T16:26:42Z",
    "errors": {
     "fuel": "RuntimeError: data.govt.nz's bot protection turned the read away, directly and through the relay (a bot-protection challenge)"
    },
