@@ -1,0 +1,53 @@
+name: Alerts
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # every 15 minutes (GitHub may run it a few minutes late)
+  push:
+    branches: [main]
+    paths: [data/manual.json]   # an act entry is sent as soon as it is pushed
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Send a test message"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: alerts
+  cancel-in-progress: false
+
+jobs:
+  alerts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test message
+        if: ${{ inputs.test }}
+        env:
+          PUSHOVER_TOKEN: ${{ secrets.PUSHOVER_TOKEN }}
+          PUSHOVER_USER: ${{ secrets.PUSHOVER_USER }}
+        run: python3 scripts/alerts.py test
+      - name: Check and send
+        env:
+          PUSHOVER_TOKEN: ${{ secrets.PUSHOVER_TOKEN }}
+          PUSHOVER_USER: ${{ secrets.PUSHOVER_USER }}
+        run: python3 scripts/alerts.py
+      - name: Validate
+        run: python3 scripts/validate.py
+      - name: Save what was sent
+        run: |
+          git config user.name "signals-bot"
+          git config user.email "noreply@github.com"
+          git add data/alerts.json
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "Alerts: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin main && exit 0; sleep 5; done
+          exit 1

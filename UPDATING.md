@@ -56,6 +56,17 @@ A new signal carries `review_until` in `scripts/indicators.py`, two weeks after 
 - **global-grids:** update when NERC publishes a seasonal assessment (summer around May, winter around November). Record the date, the areas at elevated and high risk, and the page opened. `high_risk_areas` non-empty sets watch.
 - **act:** only when an official body (NEMA, Civil Defence, Health NZ, Transpower, a council) asks the public to do something. Add `{"<indicator id>": {"quote": "<their words, exactly>", "by": "<who>", "url": "https://…", "set": "<ISO time>", "expires": "<ISO time, at most 14 days ahead>"}}`. Notify Diego whenever one is added.
 
+## Phone alerts (`scripts/alerts.py`)
+
+Agreed by Diego on 2 January 2027. A GitHub workflow (`alerts.yml`) runs every 15 minutes, and straight away when `data/manual.json` is pushed, and sends Pushover notifications to Diego's phone. It never changes a signal.
+
+- **act** (an entry in `data/manual.json`, not expired): emergency priority, repeated every 2 minutes for up to an hour until acknowledged. A second message when it is removed or expires.
+- **Official instruction seen:** a new Emergency Mobile Alert on NEMA's public feed, or a MetService Red Warning (with MetService's own "Action:" wording). High priority. This only says an instruction exists; act is still set by hand, quoting it.
+- **A public signal moving to or from watch or act**, with the tile's text. Losing a read (no recent data) is not a change.
+- **Daily summary** at 8 am NZ time, sent quietly.
+
+What has been sent is kept in `data/alerts.json`. Needs the repo secrets `PUSHOVER_TOKEN` and `PUSHOVER_USER`; run the workflow by hand with "Send a test message" to check them.
+
 ## "Heard about this?" (`data/heard.json`)
 
 A card is added only after its primary source has been opened. Each card has: the headline as it circulated and where it was seen; what the primary source says (numbers, dates, the official assessment); risk to NZ in plain words with the reason; what would change that; linked sources. Cards expire after 30 days.

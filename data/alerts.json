@@ -1,0 +1,21 @@
+{
+ "act_sent": {},
+ "official_seen": [],
+ "levels": {
+  "global-grids": "normal",
+  "food": "normal",
+  "geopolitics": "normal",
+  "travel": "watch",
+  "outbreaks": "normal",
+  "space-weather": "normal",
+  "shipping": "watch",
+  "fuel": "stale",
+  "internet": "normal",
+  "cyber": "watch",
+  "nz-power": "normal",
+  "nz-hazards": "normal"
+ },
+ "summary_day": "2027-01-02",
+ "initialised": "2027-01-02T10:40:33Z",
+ "errors": []
+}
