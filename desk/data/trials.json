@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T06:21:07Z",
+ "updated_at": "2027-01-02T15:21:30Z",
  "trials": [
   {
    "id": "travel-l3",
@@ -9,9 +9,9 @@
    "rule": "Watch if MFAT raises any destination to level 3 (Avoid non-essential travel) or level 4 in the last 7 days.",
    "why": "Tests whether the public travel signal should also count level 3 raises.",
    "level": "watch",
-   "what": "Raised in the last 7 days: Cuba (to Do not travel), United Arab Emirates (to Do not travel).",
+   "what": "Raised in the last 7 days: Cuba (to Do not travel), United Arab Emirates (to Do not travel), Bahrain (to Do not travel), Israel and the Occupied Palestinian Territories (to Do not travel), Jordan (to Do not travel), Kuwait (to Do not travel), Oman (to Do not travel), Qatar (to Do not travel).",
    "glance": {
-    "big": "2",
+    "big": "8",
     "label": "raised to level 3 or 4, last 7 days"
    },
    "raised": [
@@ -24,9 +24,39 @@
      "name": "United Arab Emirates",
      "to": "Do not travel",
      "seen": "2027-01-02T06:21:07Z"
+    },
+    {
+     "name": "Bahrain",
+     "to": "Do not travel",
+     "seen": "2027-01-02T15:21:30Z"
+    },
+    {
+     "name": "Israel and the Occupied Palestinian Territories",
+     "to": "Do not travel",
+     "seen": "2027-01-02T15:21:30Z"
+    },
+    {
+     "name": "Jordan",
+     "to": "Do not travel",
+     "seen": "2027-01-02T15:21:30Z"
+    },
+    {
+     "name": "Kuwait",
+     "to": "Do not travel",
+     "seen": "2027-01-02T15:21:30Z"
+    },
+    {
+     "name": "Oman",
+     "to": "Do not travel",
+     "seen": "2027-01-02T15:21:30Z"
+    },
+    {
+     "name": "Qatar",
+     "to": "Do not travel",
+     "seen": "2027-01-02T15:21:30Z"
     }
    ],
-   "last_ok": "2027-01-02T06:21:07Z",
+   "last_ok": "2027-01-02T15:21:30Z",
    "error": null
   },
   {
@@ -112,7 +142,7 @@
      "quote": null
     }
    ],
-   "last_ok": "2027-01-02T06:21:07Z",
+   "last_ok": "2027-01-02T15:21:30Z",
    "error": null
   },
   {
@@ -228,7 +258,7 @@
     }
    },
    "as_of": "2026-12-28",
-   "last_ok": "2027-01-02T06:21:07Z",
+   "last_ok": "2027-01-02T15:21:30Z",
    "error": null
   }
  ]

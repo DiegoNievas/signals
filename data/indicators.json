@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:21:07Z",
+ "generated_at": "2027-01-02T15:21:30Z",
  "layers": [
   {
    "id": "global",
@@ -92,7 +92,7 @@
     "mom_pct": -1.3,
     "yoy_pct": 5.4
    },
-   "last_ok": "2027-01-02T06:21:07Z",
+   "last_ok": "2027-01-02T15:21:30Z",
    "error": null,
    "not_meaning": "It doesn't mean prices here are falling: local costs also drive supermarket prices."
   },
@@ -148,7 +148,7 @@
     "value": 119.0,
     "p90_10y": 167.7
    },
-   "last_ok": "2027-01-02T06:21:07Z",
+   "last_ok": "2027-01-02T15:21:30Z",
    "error": null,
    "not_meaning": "It doesn't mean the world is calm. It means news coverage of conflict and threats is within its usual range."
   },
@@ -162,41 +162,41 @@
    "reach": "Direct for New Zealanders overseas or planning to travel. \"Do not travel\" advice affects travel insurance and how much help MFAT can give there.",
    "in_review_until": "2027-01-06",
    "level": "watch",
-   "what": "MFAT advises New Zealanders not to travel to 25 destinations; newly raised to Do not travel: Cuba, United Arab Emirates.",
+   "what": "MFAT advises New Zealanders not to travel to 31 destinations; newly raised to Do not travel: Cuba, United Arab Emirates, Bahrain, Israel and the Occupied Palestinian Territories, Jordan, Kuwait, Oman, Qatar.",
    "as_of": "2027-01-02",
    "glance": {
-    "big": "25",
-    "label": "destinations at ‘Do not travel’; new: Cuba, United Arab Emirates",
+    "big": "31",
+    "label": "destinations at ‘Do not travel’; new: Cuba, United Arab Emirates, Bahrain, Israel and the Occupied Palestinian Territories, Jordan, Kuwait, Oman, Qatar",
     "viz": {
      "type": "bars",
      "bad": "none",
      "items": [
       {
        "label": "Do not travel",
-       "value": 25,
+       "value": 31,
        "mark": null,
-       "max": 80,
-       "text": "25"
+       "max": 77,
+       "text": "31"
       },
       {
        "label": "Avoid non-essential",
-       "value": 10,
+       "value": 7,
        "mark": null,
-       "max": 80,
-       "text": "10"
+       "max": 77,
+       "text": "7"
       },
       {
        "label": "Increased caution",
-       "value": 80,
+       "value": 77,
        "mark": null,
-       "max": 80,
-       "text": "80"
+       "max": 77,
+       "text": "77"
       },
       {
        "label": "Normal precautions",
        "value": 38,
        "mark": null,
-       "max": 80,
+       "max": 77,
        "text": "38"
       }
      ]
@@ -206,6 +206,11 @@
       "title": "Afghanistan",
       "text": "Do not travel to Afghanistan (level 4 of 4).",
       "url": "https://www.safetravel.govt.nz/destinations/afghanistan"
+     },
+     {
+      "title": "Bahrain",
+      "text": "Do not travel to Bahrain due to ongoing security threats in the Middle East region, with military and retaliatory strikes occurring between the United States and Iran (Level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/bahrain"
      },
      {
       "title": "Belarus",
@@ -239,17 +244,32 @@
      },
      {
       "title": "Iran",
-      "text": "Do not travel to Iran due to the volatile security situation in the region, the risk of arbitrary arrest or detention and the potential for violent civil unrest.",
+      "text": "Do not travel to Iran due to ongoing military strikes, the volatile security situation in the Middle East, the risk of arbitrary arrest or detention, and the potential for violent civil unrest.",
       "url": "https://www.safetravel.govt.nz/destinations/iran"
      },
      {
       "title": "Iraq",
-      "text": "Do not travel to Iraq including the Kurdistan region due to the volatile and unpredictable security situation, the ongoing threat of terrorism, violent extremism and organised crime. The deteriorating security situation int he Middle East is creating risks posed by military strikes and armed conflict (level 4 of 4).",
+      "text": "Do not travel to Iraq, including the Kurdistan region, due to ongoing military strikes, the volatile security situation, the ongoing threat of terrorism, violent extremism and organised crime. The deteriorating security situation in the Middle East is creating risks posed by military strikes and armed conflict (level 4 of 4).",
       "url": "https://www.safetravel.govt.nz/destinations/iraq"
      },
      {
+      "title": "Israel and the Occupied Palestinian Territories",
+      "text": "Do not travel to the Israel due to ongoing security threats in the Middle East region, with military and retaliatory strikes occurring between the United States and Iran (Level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/israel-and-the-occupied-palestinian-territories"
+     },
+     {
+      "title": "Jordan",
+      "text": "Do not travel to Jordan due to ongoing security threats in the Middle East region, with military and retaliatory strikes occurring between the United States and Iran (Level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/jordan"
+     },
+     {
+      "title": "Kuwait",
+      "text": "Do not travel to Kuwait due to ongoing security threats in the Middle East region, with military and retaliatory strikes occurring between the United States and Iran (Level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/kuwait"
+     },
+     {
       "title": "Lebanon",
-      "text": "Do not travel to Lebanon due to the volatile security situation (level 4 of 4).",
+      "text": "Do not travel to Lebanon due to ongoing security threats in-country and across the Middle East region, with military and retaliatory strikes occurring between the United States and Iran (Level 4 of 4).",
       "url": "https://www.safetravel.govt.nz/destinations/lebanon"
      },
      {
@@ -278,13 +298,23 @@
       "url": "https://www.safetravel.govt.nz/destinations/north-korea"
      },
      {
+      "title": "Oman",
+      "text": "Do not travel to Oman due to ongoing security threats in the Middle East region, with military and retaliatory strikes occurring between the United States and Iran (Level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/oman"
+     },
+     {
+      "title": "Qatar",
+      "text": "Do not travel to Qatar due to ongoing security threats in the Middle East region, with military and retaliatory strikes occurring between the United States and Iran (Level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/qatar"
+     },
+     {
       "title": "Russia (Russian Federation)",
       "text": "Do not travel to Russia due to the potential for the security situation to deteriorate with little warning (level 4 of 4).",
       "url": "https://www.safetravel.govt.nz/destinations/russia"
      },
      {
       "title": "Saudi Arabia",
-      "text": "Do not travel to Saudi Arabia due to military conflict and ongoing missile and drone strikes (Level 4 of 4).",
+      "text": "Do not travel to Saudi Arabia due to ongoing security threats in the Middle East region, including ongoing military and retaliatory strikes occurring between the United States and Iran (Level 4 of 4).",
       "url": "https://www.safetravel.govt.nz/destinations/saudi-arabia"
      },
      {
@@ -324,7 +354,7 @@
      },
      {
       "title": "Yemen",
-      "text": "Do not travel to Yemen (including the island of Socotra). The ongoing conflict and the extreme threat of terrorism and kidnapping presents a significant risk to New Zealanders in Yemen (level 4 of 4).",
+      "text": "Do not travel to Yemen (including the island of Socotra). Ongoing conflict and the extreme threat of terrorism and kidnapping presents a significant risk to New Zealanders in Yemen (level 4 of 4).",
       "url": "https://www.safetravel.govt.nz/destinations/yemen"
      }
     ],
@@ -332,9 +362,9 @@
    },
    "details": {
     "counts": {
-     "avoid": 25,
-     "high": 10,
-     "medium": 80,
+     "avoid": 31,
+     "high": 7,
+     "medium": 77,
      "low": 38,
      "normal": 69
     },
@@ -355,7 +385,7 @@
      "Austria": "low",
      "Azerbaijan": "medium",
      "Bahamas": "normal",
-     "Bahrain": "high",
+     "Bahrain": "avoid",
      "Bangladesh": "medium",
      "Barbados": "normal",
      "Belarus": "avoid",
@@ -434,16 +464,16 @@
      "Iran": "avoid",
      "Iraq": "avoid",
      "Ireland": "low",
-     "Israel and the Occupied Palestinian Territories": "high",
+     "Israel and the Occupied Palestinian Territories": "avoid",
      "Italy": "medium",
      "Jamaica": "medium",
      "Japan": "low",
-     "Jordan": "medium",
+     "Jordan": "avoid",
      "Kazakhstan": "medium",
      "Kenya": "medium",
      "Kiribati": "normal",
      "Kosovo": "medium",
-     "Kuwait": "high",
+     "Kuwait": "avoid",
      "Kyrgyzstan": "medium",
      "Laos": "low",
      "Latvia": "normal",
@@ -488,7 +518,7 @@
      "North Macedonia ": "normal",
      "Northern Mariana Islands": "normal",
      "Norway": "low",
-     "Oman": "medium",
+     "Oman": "avoid",
      "Pakistan": "high",
      "Palau": "normal",
      "Panama": "medium",
@@ -499,7 +529,7 @@
      "Poland ": "low",
      "Portugal": "low",
      "Puerto Rico": "normal",
-     "Qatar": "medium",
+     "Qatar": "avoid",
      "Republic of Naoero": "normal",
      "Republic of the Congo": "medium",
      "Romania": "low",
@@ -574,6 +604,42 @@
       "from": "Exercise increased caution",
       "seen": "2027-01-02T06:21:07Z",
       "url": "https://www.safetravel.govt.nz/destinations/united-arab-emirates"
+     },
+     {
+      "name": "Bahrain",
+      "from": "Avoid non-essential travel",
+      "seen": "2027-01-02T15:21:30Z",
+      "url": "https://www.safetravel.govt.nz/destinations/bahrain"
+     },
+     {
+      "name": "Israel and the Occupied Palestinian Territories",
+      "from": "Avoid non-essential travel",
+      "seen": "2027-01-02T15:21:30Z",
+      "url": "https://www.safetravel.govt.nz/destinations/israel-and-the-occupied-palestinian-territories"
+     },
+     {
+      "name": "Jordan",
+      "from": "Exercise increased caution",
+      "seen": "2027-01-02T15:21:30Z",
+      "url": "https://www.safetravel.govt.nz/destinations/jordan"
+     },
+     {
+      "name": "Kuwait",
+      "from": "Avoid non-essential travel",
+      "seen": "2027-01-02T15:21:30Z",
+      "url": "https://www.safetravel.govt.nz/destinations/kuwait"
+     },
+     {
+      "name": "Oman",
+      "from": "Exercise increased caution",
+      "seen": "2027-01-02T15:21:30Z",
+      "url": "https://www.safetravel.govt.nz/destinations/oman"
+     },
+     {
+      "name": "Qatar",
+      "from": "Exercise increased caution",
+      "seen": "2027-01-02T15:21:30Z",
+      "url": "https://www.safetravel.govt.nz/destinations/qatar"
      }
     ],
     "do_not_travel": [
@@ -582,6 +648,12 @@
       "url": "https://www.safetravel.govt.nz/destinations/afghanistan",
       "updated": "27 July 2026",
       "reason": "Do not travel to Afghanistan (level 4 of 4)."
+     },
+     {
+      "name": "Bahrain",
+      "url": "https://www.safetravel.govt.nz/destinations/bahrain",
+      "updated": "02 January 2027",
+      "reason": "Do not travel to Bahrain due to ongoing security threats in the Middle East region, with military and retaliatory strikes occurring between the United States and Iran (Level 4 of 4)."
      },
      {
       "name": "Belarus",
@@ -622,20 +694,38 @@
      {
       "name": "Iran",
       "url": "https://www.safetravel.govt.nz/destinations/iran",
-      "updated": "04 August 2026",
-      "reason": "Do not travel to Iran due to the volatile security situation in the region, the risk of arbitrary arrest or detention and the potential for violent civil unrest."
+      "updated": "02 January 2027",
+      "reason": "Do not travel to Iran due to ongoing military strikes, the volatile security situation in the Middle East, the risk of arbitrary arrest or detention, and the potential for violent civil unrest."
      },
      {
       "name": "Iraq",
       "url": "https://www.safetravel.govt.nz/destinations/iraq",
-      "updated": "08 June 2026",
-      "reason": "Do not travel to Iraq including the Kurdistan region due to the volatile and unpredictable security situation, the ongoing threat of terrorism, violent extremism and organised crime. The deteriorating security situation int he Middle East is creating risks posed by military strikes and armed conflict (level 4 of 4)."
+      "updated": "02 January 2027",
+      "reason": "Do not travel to Iraq, including the Kurdistan region, due to ongoing military strikes, the volatile security situation, the ongoing threat of terrorism, violent extremism and organised crime. The deteriorating security situation in the Middle East is creating risks posed by military strikes and armed conflict (level 4 of 4)."
+     },
+     {
+      "name": "Israel and the Occupied Palestinian Territories",
+      "url": "https://www.safetravel.govt.nz/destinations/israel-and-the-occupied-palestinian-territories",
+      "updated": "02 January 2027",
+      "reason": "Do not travel to the Israel due to ongoing security threats in the Middle East region, with military and retaliatory strikes occurring between the United States and Iran (Level 4 of 4)."
+     },
+     {
+      "name": "Jordan",
+      "url": "https://www.safetravel.govt.nz/destinations/jordan",
+      "updated": "02 January 2027",
+      "reason": "Do not travel to Jordan due to ongoing security threats in the Middle East region, with military and retaliatory strikes occurring between the United States and Iran (Level 4 of 4)."
+     },
+     {
+      "name": "Kuwait",
+      "url": "https://www.safetravel.govt.nz/destinations/kuwait",
+      "updated": "02 January 2027",
+      "reason": "Do not travel to Kuwait due to ongoing security threats in the Middle East region, with military and retaliatory strikes occurring between the United States and Iran (Level 4 of 4)."
      },
      {
       "name": "Lebanon",
       "url": "https://www.safetravel.govt.nz/destinations/lebanon",
-      "updated": "25 June 2026",
-      "reason": "Do not travel to Lebanon due to the volatile security situation (level 4 of 4)."
+      "updated": "02 January 2027",
+      "reason": "Do not travel to Lebanon due to ongoing security threats in-country and across the Middle East region, with military and retaliatory strikes occurring between the United States and Iran (Level 4 of 4)."
      },
      {
       "name": "Libya",
@@ -668,6 +758,18 @@
       "reason": "Do not travel to North Korea due to extensive restrictions placed on foreigners, serious risk of arrest and detention, and an uncertain security situation that could change with very little warning. The security situation on the Korean Peninsula remains volatile – technically North Korea and South Korea are still at war (level 4 of 4)."
      },
      {
+      "name": "Oman",
+      "url": "https://www.safetravel.govt.nz/destinations/oman",
+      "updated": "02 January 2027",
+      "reason": "Do not travel to Oman due to ongoing security threats in the Middle East region, with military and retaliatory strikes occurring between the United States and Iran (Level 4 of 4)."
+     },
+     {
+      "name": "Qatar",
+      "url": "https://www.safetravel.govt.nz/destinations/qatar",
+      "updated": "02 January 2027",
+      "reason": "Do not travel to Qatar due to ongoing security threats in the Middle East region, with military and retaliatory strikes occurring between the United States and Iran (Level 4 of 4)."
+     },
+     {
       "name": "Russia (Russian Federation)",
       "url": "https://www.safetravel.govt.nz/destinations/russia",
       "updated": "17 August 2026",
@@ -676,8 +778,8 @@
      {
       "name": "Saudi Arabia",
       "url": "https://www.safetravel.govt.nz/destinations/saudi-arabia",
-      "updated": "14 October 2026",
-      "reason": "Do not travel to Saudi Arabia due to military conflict and ongoing missile and drone strikes (Level 4 of 4)."
+      "updated": "02 January 2027",
+      "reason": "Do not travel to Saudi Arabia due to ongoing security threats in the Middle East region, including ongoing military and retaliatory strikes occurring between the United States and Iran (Level 4 of 4)."
      },
      {
       "name": "Somalia",
@@ -724,12 +826,12 @@
      {
       "name": "Yemen",
       "url": "https://www.safetravel.govt.nz/destinations/yemen",
-      "updated": "22 May 2026",
-      "reason": "Do not travel to Yemen (including the island of Socotra). The ongoing conflict and the extreme threat of terrorism and kidnapping presents a significant risk to New Zealanders in Yemen (level 4 of 4)."
+      "updated": "02 January 2027",
+      "reason": "Do not travel to Yemen (including the island of Socotra). Ongoing conflict and the extreme threat of terrorism and kidnapping presents a significant risk to New Zealanders in Yemen (level 4 of 4)."
      }
     ]
    },
-   "last_ok": "2027-01-02T06:21:07Z",
+   "last_ok": "2027-01-02T15:21:30Z",
    "error": null,
    "not_meaning": "It doesn't mean any danger in New Zealand. It is advice for people travelling to that destination."
   },
@@ -901,7 +1003,7 @@
      }
     ]
    },
-   "last_ok": "2027-01-02T06:21:07Z",
+   "last_ok": "2027-01-02T15:21:30Z",
    "error": null,
    "not_meaning": "It doesn't mean there are no outbreaks: WHO reports several each month, and some are serious where they happen."
   },
@@ -915,7 +1017,7 @@
    "reach": "Direct but rare. Strong geomagnetic storms can affect power grids, GPS and radio everywhere, including New Zealand.",
    "level": "normal",
    "what": "Now: geomagnetic G0, solar radiation S0, radio blackout R0. Highest geomagnetic level forecast for the next three days: G0.",
-   "as_of": "2027-01-02T06:19:00Z",
+   "as_of": "2027-01-02T15:20:00Z",
    "glance": {
     "big": "G0",
     "label": "geomagnetic now; G0 forecast",
@@ -953,7 +1055,7 @@
     "R": 0,
     "G_forecast_max": 0
    },
-   "last_ok": "2027-01-02T06:21:07Z",
+   "last_ok": "2027-01-02T15:21:30Z",
    "error": null,
    "not_meaning": "Minor storms (G1 and G2) are common and bring auroras, not disruption."
   },
@@ -1021,7 +1123,7 @@
     "baseline": "2023-01-01 to 2023-10-31",
     "read_via": "live"
    },
-   "last_ok": "2027-01-02T06:21:07Z",
+   "last_ok": "2027-01-02T15:21:30Z",
    "error": null,
    "not_meaning": "It doesn't mean shortages here. Ships reroute; the usual effect is cost and delay, not empty shelves."
   },
@@ -1052,7 +1154,7 @@
    "reach": "New Zealand reaches the rest of the internet through a handful of undersea cables. Banking, payments and many services depend on them.",
    "level": "normal",
    "what": "IODA: 0 country-level outage events of an hour or more in the last 24 hours.",
-   "as_of": "2027-01-02T06:21:07Z",
+   "as_of": "2027-01-02T15:21:30Z",
    "glance": {
     "big": "0",
     "label": "national outages of an hour or more, last 24 hours",
@@ -1062,7 +1164,7 @@
     "events": 0,
     "ioda": []
    },
-   "last_ok": "2027-01-02T06:21:07Z",
+   "last_ok": "2027-01-02T15:21:30Z",
    "error": null,
    "not_meaning": "It doesn't cover outages at a single provider or in one town, which these national measures can miss."
   },
@@ -1076,7 +1178,7 @@
    "reach": "Direct and fast. Cyber incidents reach New Zealand organisations within hours, wherever the attacker is.",
    "level": "watch",
    "what": "7 confirmed incidents in New Zealand in the last 7 days on the tracker; no new NCSC NZ alert in the last 72 hours.",
-   "as_of": "2027-01-02T06:21:07Z",
+   "as_of": "2027-01-02T15:21:30Z",
    "glance": {
     "big": "7",
     "label": "confirmed NZ incidents in 7 days (watch at 2)",
@@ -1173,7 +1275,7 @@
      }
     ]
    },
-   "last_ok": "2027-01-02T06:21:07Z",
+   "last_ok": "2027-01-02T15:21:30Z",
    "error": null,
    "not_meaning": "It doesn't mean you are at risk. Most incidents affect one organisation's data or services; follow any advice from that organisation."
   },
@@ -1187,7 +1289,7 @@
    "reach": "This is New Zealand's national grid, run by Transpower.",
    "level": "normal",
    "what": "No low residual, grid emergency or warning notices from Transpower in the last 72 hours.",
-   "as_of": "2027-01-02T06:21:07Z",
+   "as_of": "2027-01-02T15:21:30Z",
    "glance": {
     "big": "0",
     "label": "grid warnings in the last 72 hours; last one 19 Aug",
@@ -1291,7 +1393,7 @@
      "date": "2026-08-19T02:54:42Z"
     }
    },
-   "last_ok": "2027-01-02T06:21:07Z",
+   "last_ok": "2027-01-02T15:21:30Z",
    "error": null,
    "not_meaning": "It doesn't cover local outages from storms or faults, which your lines company reports."
   },
@@ -1305,7 +1407,7 @@
    "reach": "New Zealand's own earthquakes and volcanoes, measured by GeoNet.",
    "level": "normal",
    "what": "No strong earthquakes (MMI 6 or more) in the last 24 hours; no volcano at alert level 3 or higher (White Island level 2, Ruapehu level 1).",
-   "as_of": "2027-01-02T06:21:07Z",
+   "as_of": "2027-01-02T15:21:30Z",
    "glance": {
     "big": "0",
     "label": "strong earthquakes in 24 hours; volcano alert levels:",
@@ -1351,7 +1453,7 @@
      }
     ]
    },
-   "last_ok": "2027-01-02T06:21:07Z",
+   "last_ok": "2027-01-02T15:21:30Z",
    "error": null,
    "not_meaning": "Small felt earthquakes happen most days and don't change this indicator."
   }
