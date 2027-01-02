@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:16:04Z",
+ "generated_at": "2027-01-02T06:21:07Z",
  "layers": [
   {
    "id": "global",
@@ -92,7 +92,7 @@
     "mom_pct": -1.3,
     "yoy_pct": 5.4
    },
-   "last_ok": "2027-01-01T22:16:04Z",
+   "last_ok": "2027-01-02T06:21:07Z",
    "error": null,
    "not_meaning": "It doesn't mean prices here are falling: local costs also drive supermarket prices."
   },
@@ -148,7 +148,7 @@
     "value": 119.0,
     "p90_10y": 167.7
    },
-   "last_ok": "2027-01-01T22:16:04Z",
+   "last_ok": "2027-01-02T06:21:07Z",
    "error": null,
    "not_meaning": "It doesn't mean the world is calm. It means news coverage of conflict and threats is within its usual range."
   },
@@ -162,41 +162,41 @@
    "reach": "Direct for New Zealanders overseas or planning to travel. \"Do not travel\" advice affects travel insurance and how much help MFAT can give there.",
    "in_review_until": "2027-01-06",
    "level": "watch",
-   "what": "MFAT advises New Zealanders not to travel to 24 destinations; newly raised to Do not travel: Cuba.",
-   "as_of": "2026-12-29",
+   "what": "MFAT advises New Zealanders not to travel to 25 destinations; newly raised to Do not travel: Cuba, United Arab Emirates.",
+   "as_of": "2027-01-02",
    "glance": {
-    "big": "24",
-    "label": "destinations at ‘Do not travel’; new: Cuba",
+    "big": "25",
+    "label": "destinations at ‘Do not travel’; new: Cuba, United Arab Emirates",
     "viz": {
      "type": "bars",
      "bad": "none",
      "items": [
       {
        "label": "Do not travel",
-       "value": 24,
+       "value": 25,
        "mark": null,
-       "max": 81,
-       "text": "24"
+       "max": 80,
+       "text": "25"
       },
       {
        "label": "Avoid non-essential",
        "value": 10,
        "mark": null,
-       "max": 81,
+       "max": 80,
        "text": "10"
       },
       {
        "label": "Increased caution",
-       "value": 81,
+       "value": 80,
        "mark": null,
-       "max": 81,
-       "text": "81"
+       "max": 80,
+       "text": "80"
       },
       {
        "label": "Normal precautions",
        "value": 38,
        "mark": null,
-       "max": 81,
+       "max": 80,
        "text": "38"
       }
      ]
@@ -313,6 +313,11 @@
       "url": "https://www.safetravel.govt.nz/destinations/ukraine"
      },
      {
+      "title": "United Arab Emirates",
+      "text": "Do not travel to the United Arab Emirates due to ongoing security threats in the Middle East region, with military and retaliatory strikes occurring between the United States and Iran (Level 4 of 4).",
+      "url": "https://www.safetravel.govt.nz/destinations/united-arab-emirates"
+     },
+     {
       "title": "Venezuela",
       "text": "Do not travel to Venezuela due to the state of emergency following the earthquake on 24 June 2026, the unstable political and economic situation, risk of arbitrary detention, ongoing high levels of violent crime, the potential for violent civil unrest, and shortages of food, medicine and other basic supplies (level 4 of 4).",
       "url": "https://www.safetravel.govt.nz/destinations/venezuela"
@@ -327,9 +332,9 @@
    },
    "details": {
     "counts": {
-     "avoid": 24,
+     "avoid": 25,
      "high": 10,
-     "medium": 81,
+     "medium": 80,
      "low": 38,
      "normal": 69
     },
@@ -543,7 +548,7 @@
      "Tuvalu": "normal",
      "Uganda": "medium",
      "Ukraine": "avoid",
-     "United Arab Emirates": "medium",
+     "United Arab Emirates": "avoid",
      "United Kingdom": "medium",
      "United States of America": "medium",
      "Uruguay": "normal",
@@ -563,6 +568,12 @@
       "from": "Avoid non-essential travel",
       "seen": "2026-12-28T21:39:51Z",
       "url": "https://www.safetravel.govt.nz/destinations/cuba"
+     },
+     {
+      "name": "United Arab Emirates",
+      "from": "Exercise increased caution",
+      "seen": "2027-01-02T06:21:07Z",
+      "url": "https://www.safetravel.govt.nz/destinations/united-arab-emirates"
      }
     ],
     "do_not_travel": [
@@ -699,6 +710,12 @@
       "reason": "Do not Travel to Ukraine due to Russia’s invasion and ongoing military aggression (level 4 of 4)."
      },
      {
+      "name": "United Arab Emirates",
+      "url": "https://www.safetravel.govt.nz/destinations/united-arab-emirates",
+      "updated": "02 January 2027",
+      "reason": "Do not travel to the United Arab Emirates due to ongoing security threats in the Middle East region, with military and retaliatory strikes occurring between the United States and Iran (Level 4 of 4)."
+     },
+     {
       "name": "Venezuela",
       "url": "https://www.safetravel.govt.nz/destinations/venezuela",
       "updated": "25 June 2026",
@@ -712,7 +729,7 @@
      }
     ]
    },
-   "last_ok": "2027-01-01T22:16:04Z",
+   "last_ok": "2027-01-02T06:21:07Z",
    "error": null,
    "not_meaning": "It doesn't mean any danger in New Zealand. It is advice for people travelling to that destination."
   },
@@ -884,7 +901,7 @@
      }
     ]
    },
-   "last_ok": "2027-01-01T22:16:04Z",
+   "last_ok": "2027-01-02T06:21:07Z",
    "error": null,
    "not_meaning": "It doesn't mean there are no outbreaks: WHO reports several each month, and some are serious where they happen."
   },
@@ -897,11 +914,11 @@
    "threshold": "Watch if any current NOAA scale (geomagnetic, solar radiation or radio blackout) is at level 3 or higher, or a geomagnetic storm of G4 or higher is forecast for the next three days.",
    "reach": "Direct but rare. Strong geomagnetic storms can affect power grids, GPS and radio everywhere, including New Zealand.",
    "level": "normal",
-   "what": "Now: geomagnetic G0, solar radiation S0, radio blackout R0. Highest geomagnetic level forecast for the next three days: G1.",
-   "as_of": "2027-01-01T22:13:00Z",
+   "what": "Now: geomagnetic G0, solar radiation S0, radio blackout R0. Highest geomagnetic level forecast for the next three days: G0.",
+   "as_of": "2027-01-02T06:19:00Z",
    "glance": {
     "big": "G0",
-    "label": "geomagnetic now; G1 forecast",
+    "label": "geomagnetic now; G0 forecast",
     "viz": {
      "type": "bars",
      "bad": "above",
@@ -934,9 +951,9 @@
     "G": 0,
     "S": 0,
     "R": 0,
-    "G_forecast_max": 1
+    "G_forecast_max": 0
    },
-   "last_ok": "2027-01-01T22:16:04Z",
+   "last_ok": "2027-01-02T06:21:07Z",
    "error": null,
    "not_meaning": "Minor storms (G1 and G2) are common and bring auroras, not disruption."
   },
@@ -1004,7 +1021,7 @@
     "baseline": "2023-01-01 to 2023-10-31",
     "read_via": "live"
    },
-   "last_ok": "2027-01-01T22:16:04Z",
+   "last_ok": "2027-01-02T06:21:07Z",
    "error": null,
    "not_meaning": "It doesn't mean shortages here. Ships reroute; the usual effect is cost and delay, not empty shelves."
   },
@@ -1035,7 +1052,7 @@
    "reach": "New Zealand reaches the rest of the internet through a handful of undersea cables. Banking, payments and many services depend on them.",
    "level": "normal",
    "what": "IODA: 0 country-level outage events of an hour or more in the last 24 hours.",
-   "as_of": "2027-01-01T22:16:04Z",
+   "as_of": "2027-01-02T06:21:07Z",
    "glance": {
     "big": "0",
     "label": "national outages of an hour or more, last 24 hours",
@@ -1045,7 +1062,7 @@
     "events": 0,
     "ioda": []
    },
-   "last_ok": "2027-01-01T22:16:04Z",
+   "last_ok": "2027-01-02T06:21:07Z",
    "error": null,
    "not_meaning": "It doesn't cover outages at a single provider or in one town, which these national measures can miss."
   },
@@ -1058,20 +1075,15 @@
    "threshold": "Watch if the cyber incident tracker lists two or more confirmed incidents in New Zealand in the last 7 days, or NCSC NZ has published a new alert in the last 72 hours.",
    "reach": "Direct and fast. Cyber incidents reach New Zealand organisations within hours, wherever the attacker is.",
    "level": "watch",
-   "what": "8 confirmed incidents in New Zealand in the last 7 days on the tracker; no new NCSC NZ alert in the last 72 hours.",
-   "as_of": "2027-01-01T22:16:04Z",
+   "what": "7 confirmed incidents in New Zealand in the last 7 days on the tracker; no new NCSC NZ alert in the last 72 hours.",
+   "as_of": "2027-01-02T06:21:07Z",
    "glance": {
-    "big": "8",
+    "big": "7",
     "label": "confirmed NZ incidents in 7 days (watch at 2)",
     "viz": null
    },
    "details": {
     "nz_incidents": [
-     {
-      "target": "Coastguard New Zealand",
-      "date": "2026-12-25",
-      "url": "https://www.1news.co.nz/2026/12/25/coastguard-hit-by-christmas-day-cyber-attack/"
-     },
      {
       "target": "New Zealand Police (externally provided system)",
       "date": "2026-12-27",
@@ -1161,7 +1173,7 @@
      }
     ]
    },
-   "last_ok": "2027-01-01T22:16:04Z",
+   "last_ok": "2027-01-02T06:21:07Z",
    "error": null,
    "not_meaning": "It doesn't mean you are at risk. Most incidents affect one organisation's data or services; follow any advice from that organisation."
   },
@@ -1175,7 +1187,7 @@
    "reach": "This is New Zealand's national grid, run by Transpower.",
    "level": "normal",
    "what": "No low residual, grid emergency or warning notices from Transpower in the last 72 hours.",
-   "as_of": "2027-01-01T22:16:04Z",
+   "as_of": "2027-01-02T06:21:07Z",
    "glance": {
     "big": "0",
     "label": "grid warnings in the last 72 hours; last one 19 Aug",
@@ -1279,7 +1291,7 @@
      "date": "2026-08-19T02:54:42Z"
     }
    },
-   "last_ok": "2027-01-01T22:16:04Z",
+   "last_ok": "2027-01-02T06:21:07Z",
    "error": null,
    "not_meaning": "It doesn't cover local outages from storms or faults, which your lines company reports."
   },
@@ -1293,7 +1305,7 @@
    "reach": "New Zealand's own earthquakes and volcanoes, measured by GeoNet.",
    "level": "normal",
    "what": "No strong earthquakes (MMI 6 or more) in the last 24 hours; no volcano at alert level 3 or higher (White Island level 2, Ruapehu level 1).",
-   "as_of": "2027-01-01T22:16:04Z",
+   "as_of": "2027-01-02T06:21:07Z",
    "glance": {
     "big": "0",
     "label": "strong earthquakes in 24 hours; volcano alert levels:",
@@ -1339,7 +1351,7 @@
      }
     ]
    },
-   "last_ok": "2027-01-01T22:16:04Z",
+   "last_ok": "2027-01-02T06:21:07Z",
    "error": null,
    "not_meaning": "Small felt earthquakes happen most days and don't change this indicator."
   }

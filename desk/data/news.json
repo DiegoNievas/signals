@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:16:04Z",
+ "generated_at": "2027-01-02T06:21:07Z",
  "sources": [
   "RNZ",
   "BBC",
@@ -10,59 +10,59 @@
  "errors": {},
  "theatres": [
   {
-   "theatre": "United States, Cuba and the Caribbean",
-   "day": 28,
-   "week": 126
-  },
-  {
    "theatre": "Israel, Gaza and Lebanon",
-   "day": 27,
-   "week": 53
+   "day": 36,
+   "week": 57
   },
   {
    "theatre": "Iran and the Gulf",
-   "day": 20,
-   "week": 59
+   "day": 34,
+   "week": 68
+  },
+  {
+   "theatre": "United States, Cuba and the Caribbean",
+   "day": 31,
+   "week": 124
   },
   {
    "theatre": "Russia and Ukraine",
-   "day": 14,
-   "week": 49
+   "day": 13,
+   "week": 40
   },
   {
    "theatre": "Elsewhere",
-   "day": 12,
+   "day": 11,
    "week": 25
   },
   {
    "theatre": "Afghanistan, Pakistan and Kashmir",
    "day": 11,
-   "week": 26
+   "week": 24
+  },
+  {
+   "theatre": "Syria and Iraq",
+   "day": 8,
+   "week": 10
   },
   {
    "theatre": "Sudan",
    "day": 5,
-   "week": 19
+   "week": 18
   },
   {
    "theatre": "Yemen and the Red Sea",
    "day": 3,
-   "week": 13
+   "week": 10
   },
   {
-   "theatre": "Syria and Iraq",
+   "theatre": "China, Taiwan and the Korean peninsula",
    "day": 2,
-   "week": 4
+   "week": 6
   },
   {
    "theatre": "DR Congo and Great Lakes",
    "day": 2,
-   "week": 3
-  },
-  {
-   "theatre": "China, Taiwan and the Korean peninsula",
-   "day": 1,
-   "week": 7
+   "week": 4
   },
   {
    "theatre": "Sahel and West Africa",
@@ -72,15 +72,1090 @@
   {
    "theatre": "Horn of Africa",
    "day": 1,
-   "week": 6
+   "week": 5
   },
   {
    "theatre": "Europe and NATO",
    "day": 1,
-   "week": 4
+   "week": 2
+  },
+  {
+   "theatre": "Myanmar",
+   "day": 1,
+   "week": 1
   }
  ],
  "stories": [
+  {
+   "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+   "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2027-01-02T06:01:19Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
+  },
+  {
+   "title": "Why did Trump attack Iran now?",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2027-01-02T05:47:36Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
+  },
+  {
+   "title": "IDF footage shows hundreds of 'military targets' in Iran being struck by US-Israel forces",
+   "url": "http://www.heraldglobe.com/news/279538466/idf-footage-shows-hundreds-of-military-targets-in-iran-being-struck-by-us-israel-forces",
+   "source": "heraldglobe.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T05:30:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": [
+    {
+     "source": "indiapost.com",
+     "url": "https://indiapost.com/idf-footage-shows-hundreds-of-military-targets-in-iran-being-struck-by-us-israel-forces/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "kenyastar.com",
+     "url": "http://www.kenyastar.com/news/279538466/idf-footage-shows-hundreds-of-military-targets-in-iran-being-struck-by-us-israel-forces",
+     "kind": "gdelt"
+    },
+    {
+     "source": "batonrougepost.com",
+     "url": "http://www.batonrougepost.com/news/279538466/idf-footage-shows-hundreds-of-military-targets-in-iran-being-struck-by-us-israel-forces",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Iran strikes back at Israeli, US bases; Indian Embassies in Tehran, Israel advise nationals to remain indoors",
+   "url": "http://www.calcuttanews.net/news/279538460/iran-strikes-back-at-israeli-us-bases-indian-embassies-in-tehran-israel-advise-nationals-to-remain-indoors",
+   "source": "calcuttanews.net",
+   "kind": "gdelt",
+   "published": "2027-01-02T05:30:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": [
+    {
+     "source": "batonrougepost.com",
+     "url": "http://www.batonrougepost.com/news/279538460/iran-strikes-back-at-israeli-us-bases-indian-embassies-in-tehran-israel-advise-nationals-to-remain-indoors",
+     "kind": "gdelt"
+    },
+    {
+     "source": "kenyastar.com",
+     "url": "http://www.kenyastar.com/news/279538460/iran-strikes-back-at-israeli-us-bases-indian-embassies-in-tehran-israel-advise-nationals-to-remain-indoors",
+     "kind": "gdelt"
+    },
+    {
+     "source": "bignewsnetwork.com",
+     "url": "http://www.bignewsnetwork.com/news/279538460/iran-strikes-back-at-israeli-us-bases-indian-embassies-in-tehran-israel-advise-nationals-to-remain-indoors",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Senior Iranian official Ali Bagheri Kani killed in US-Israeli strikes",
+   "url": "https://en.apa.az/asia/senior-iranian-official-ali-bagheri-kani-killed-in-us-israeli-strikes-545766",
+   "source": "en.apa.az",
+   "kind": "gdelt",
+   "published": "2027-01-02T05:15:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": [
+    {
+     "source": "orissapost.com",
+     "url": "https://www.orissapost.com/ex-foreign-minister-ali-bagheri-kani-killed-in-us-israeli-strikes/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "morungexpress.com",
+     "url": "https://www.morungexpress.com/ex-foreign-minister-ali-bagheri-kani-killed-in-us-israeli-strikes-iranian-media",
+     "kind": "gdelt"
+    },
+    {
+     "source": "siasat.com",
+     "url": "https://www.siasat.com/senior-iranian-official-ali-bagheri-kani-killed-in-us-israeli-strikes-3612041/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Cuba says equipment produced at US-bombed facility intended solely for defense",
+   "url": "http://www.china.org.cn/2027-01/02/content_118836800.shtml",
+   "source": "china.org.cn",
+   "kind": "gdelt",
+   "published": "2027-01-02T05:00:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "en.ce.cn",
+     "url": "http://en.ce.cn/main/latest/202701/t20270102_3350941.shtml",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Reports: Explosions heard in Baghdad, strikes in Karbala and Babil provinces",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/reports-explosions-heard-baghdad-strikes-karbala-and-babil-provinces",
+   "source": "middleeasteye.net",
+   "kind": "gdelt",
+   "published": "2027-01-02T05:00:00Z",
+   "theatre": "Syria and Iraq",
+   "also": []
+  },
+  {
+   "title": "Iraq reports attacks on PMF headquarters and three other sites",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-reports-attacks-pmf-headquarters-and-three-other-sites",
+   "source": "middleeasteye.net",
+   "kind": "gdelt",
+   "published": "2027-01-02T05:00:00Z",
+   "theatre": "Syria and Iraq",
+   "also": []
+  },
+  {
+   "title": "Iran conflict spreads as UAE, Jordan report missile threats and Iraq attacks",
+   "url": "https://middle-east-online.com/en/iran-conflict-spreads-uae-jordan-report-missile-threats-and-iraq-attacks",
+   "source": "middle-east-online.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T04:45:00Z",
+   "theatre": "Syria and Iraq",
+   "also": []
+  },
+  {
+   "title": "US and Israel attack Iran again: What we know so far",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2027-01-02T04:35:53Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
+  },
+  {
+   "title": "Iran's Saeed Jalili killed in US-Israeli attack",
+   "url": "https://www.trend.az/world/4263472.html",
+   "source": "trend.az",
+   "kind": "gdelt",
+   "published": "2027-01-02T04:13:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": [
+    {
+     "source": "en.apa.az",
+     "url": "https://en.apa.az/asia/saeed-jalili-and-his-son-killed-in-us-and-israeli-attack-545760",
+     "kind": "gdelt"
+    },
+    {
+     "source": "morungexpress.com",
+     "url": "https://www.morungexpress.com/irans-top-hardliner-saeed-jalili-killed-with-family-in-us-israeli-attack-report",
+     "kind": "gdelt"
+    },
+    {
+     "source": "middleeasteye.net",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-former-nuclear-negotiator-saeed-jalili-and-family-killed-us",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Trump cites Iran chemical weapons threat in strikes",
+   "url": "https://www.4029tv.com/article/trump-iran-strikes-chemical-weapons-fentanyl/74828851",
+   "source": "4029tv.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T04:04:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "wdbo.com",
+     "url": "https://www.wdbo.com/news/politics/trump-cites-threat/QMKVHNIH5Q7FHMFRR6CIOO4ME4/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "theadvocate.com.au",
+     "url": "https://www.theadvocate.com.au/story/9416330/trump-cites-fentanyl-threat-to-justify-new-iran-strikes/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "newcastleherald.com.au",
+     "url": "https://www.newcastleherald.com.au/story/9416330/trump-cites-fentanyl-threat-to-justify-new-iran-strikes/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Eyewitness captures moment US-Israel strike hits Iran",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2027-01-02T04:03:12Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
+  },
+  {
+   "title": "As US strikes Iran, White House claims Tehran's assassination plot against Trump, senior officials",
+   "url": "http://www.argentinastar.com/news/279538326/as-us-strikes-iran-white-house-claims-tehran-assassination-plot-against-trump-senior-officials",
+   "source": "argentinastar.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T04:00:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "newzealandstar.com",
+     "url": "http://www.newzealandstar.com/news/279538326/as-us-strikes-iran-white-house-claims-tehran-assassination-plot-against-trump-senior-officials",
+     "kind": "gdelt"
+    },
+    {
+     "source": "heraldglobe.com",
+     "url": "http://www.heraldglobe.com/news/279538326/as-us-strikes-iran-white-house-claims-tehran-assassination-plot-against-trump-senior-officials",
+     "kind": "gdelt"
+    },
+    {
+     "source": "parisguardian.com",
+     "url": "http://www.parisguardian.com/news/279538326/as-us-strikes-iran-white-house-claims-tehran-assassination-plot-against-trump-senior-officials",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "\"Aim of op to downgrade Iran's nuclear capabilities\": Israeli Policy analyst says strikes don't come as surprise",
+   "url": "http://www.asiabulletin.com/news/279538327/aim-of-op-to-downgrade-iran-nuclear-capabilities-israeli-policy-analyst-says-strikes-dont-come-as-surprise",
+   "source": "asiabulletin.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T04:00:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": [
+    {
+     "source": "northkoreatimes.com",
+     "url": "http://www.northkoreatimes.com/news/279538327/aim-of-op-to-downgrade-iran-nuclear-capabilities-israeli-policy-analyst-says-strikes-dont-come-as-surprise",
+     "kind": "gdelt"
+    },
+    {
+     "source": "australiannews.net",
+     "url": "http://www.australiannews.net/news/279538327/aim-of-op-to-downgrade-iran-nuclear-capabilities-israeli-policy-analyst-says-strikes-dont-come-as-surprise",
+     "kind": "gdelt"
+    },
+    {
+     "source": "webindia123.com",
+     "url": "https://news.webindia123.com/news/Articles/World/20270102/4539539.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "US-Israel strikes target Iran’s supreme leader and other officials",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2027-01-02T03:52:07Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
+  },
+  {
+   "title": "5 days under snow & a second strike: Gurez avalanche toll rises to 72 in Kashmir, 120 rescued",
+   "url": "https://www.businesstoday.in/india/story/five-days-under-snow-and-a-second-strike-gurez-avalanche-toll-rises-to-72-in-kashmir-120-rescued-576797-2027-01-02",
+   "source": "businesstoday.in",
+   "kind": "gdelt",
+   "published": "2027-01-02T03:52:00Z",
+   "theatre": "Afghanistan, Pakistan and Kashmir",
+   "also": []
+  },
+  {
+   "title": "Trump warns strikes on Iran not finished amid Burnham's appeal for restraint",
+   "url": "https://www.wimbledonguardian.co.uk/news/national/26860073.trump-warns-strikes-iran-not-finished-amid-burnhams-appeal-restraint/",
+   "source": "wimbledonguardian.co.uk",
+   "kind": "gdelt",
+   "published": "2027-01-02T03:46:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "westerntelegraph.co.uk",
+     "url": "https://www.westerntelegraph.co.uk/news/national/26860073.trump-warns-strikes-iran-not-finished-amid-burnhams-appeal-restraint/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "braintreeandwithamtimes.co.uk",
+     "url": "https://www.braintreeandwithamtimes.co.uk/news/national/26860073.trump-warns-strikes-iran-not-finished-amid-burnhams-appeal-restraint/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "greenocktelegraph.co.uk",
+     "url": "https://www.greenocktelegraph.co.uk/news/national/26860073.trump-warns-strikes-iran-not-finished-amid-burnhams-appeal-restraint/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Russia-Ukraine New Year's truce expires",
+   "url": "http://www.russiaherald.com/news/279537959/russia-ukraine-new-year-truce-expires",
+   "source": "russiaherald.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T03:45:00Z",
+   "theatre": "Russia and Ukraine",
+   "also": [
+    {
+     "source": "europesun.com",
+     "url": "http://www.europesun.com/news/279537959/russia-ukraine-new-year-truce-expires",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "A look at the 'mother of all bombs' that the US military says it used against Iran",
+   "url": "https://www.ktvo.com/news/nation-world/a-look-at-the-mother-of-all-bombs-that-the-us-military-says-it-used/article_3474a37b-7bbe-5e6a-925c-931295679b86.html",
+   "source": "ktvo.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T03:36:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "winknews.com",
+     "url": "https://www.winknews.com/news/international/a-look-at-the-mother-of-all-bombs-that-the-us-military-says-it-used/article_04a0123a-a2b4-59c5-9a0b-29ee0e412c6f.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wdbo.com",
+     "url": "https://www.wdbo.com/news/politics/look-mother-all/XV73N6P2EU327NGIZ6ZWEKQK6U/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "kdhnews.com",
+     "url": "https://kdhnews.com/news/ap/a-look-at-the-mother-of-all-bombs-that-the-us-military-says-it-used/article_37998c00-e28f-5efd-8c96-d455a60004f5.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Canada raises travel risk levels in Middle East amid military strikes",
+   "url": "https://www.chroniclejournal.com/news/national/canada-raises-travel-risk-levels-in-middle-east-amid-military-strikes/article_8628924c-c48f-5495-8378-82c58296c92d.html",
+   "source": "chroniclejournal.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T03:24:00Z",
+   "theatre": "Elsewhere",
+   "also": [
+    {
+     "source": "thepeterboroughexaminer.com",
+     "url": "https://www.thepeterboroughexaminer.com/business/canada-raises-travel-risk-levels-in-middle-east-amid-military-strikes/article_0edc62a6-e925-53f4-8620-fc33c895aaa8.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "pentictonherald.ca",
+     "url": "https://www.pentictonherald.ca/news/national_news/article_ead2e6ca-db7d-5b77-a38c-a25ba1ddf712.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "panow.com",
+     "url": "https://panow.com/2027/01/01/canada-raises-travel-risk-levels-in-middle-east-amid-military-strikes/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Pakistan Strikes in Afghanistan: Army Vows More Attacks",
+   "url": "https://www.khaama.com/pakistan-strikes-in-afghanistan-163-vows-more/",
+   "source": "khaama.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T03:24:00Z",
+   "theatre": "Afghanistan, Pakistan and Kashmir",
+   "also": []
+  },
+  {
+   "title": "Senior Iranian leader Saeed Jalili killed in US-Israel strike, IDF assessing status of Mojtaba Khamenei",
+   "url": "http://www.asiabulletin.com/news/279538257/senior-iranian-leader-saeed-jalili-killed-in-us-israel-strike-idf-assessing-status-of-mojtaba-khamenei",
+   "source": "asiabulletin.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T03:15:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": [
+    {
+     "source": "iranherald.com",
+     "url": "http://www.iranherald.com/news/279538257/senior-iranian-leader-saeed-jalili-killed-in-us-israel-strike-idf-assessing-status-of-mojtaba-khamenei",
+     "kind": "gdelt"
+    },
+    {
+     "source": "indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/news/defence/senior-iranian-leader-saeed-jalili-killed-in-us-israel-strike-idf-assessing-status-of-mojtaba-khamenei/articleshow/137238144.cms",
+     "kind": "gdelt"
+    },
+    {
+     "source": "webindia123.com",
+     "url": "https://news.webindia123.com/news/Articles/World/20270102/4539528.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "World News: Ukraine says six killed in Russia strikes",
+   "url": "https://www.gdnonline.com:443/Details/1417467",
+   "source": "gdnonline.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T03:15:00Z",
+   "theatre": "Russia and Ukraine",
+   "also": []
+  },
+  {
+   "title": "Doug Ford says there was a deadly home invasion on New Year's Eve",
+   "url": "https://www.chch.com/chch-news/doug-ford-says-there-was-a-deadly-home-invasion-on-new-years-eve/",
+   "source": "chch.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T03:14:00Z",
+   "theatre": "Elsewhere",
+   "also": [
+    {
+     "source": "cbc.ca",
+     "url": "https://www.cbc.ca/news/canada/toronto/doug-ford-says-there-was-a-deadly-home-invasion-new-years-eve-9.7479161",
+     "kind": "gdelt"
+    },
+    {
+     "source": "toronto.citynews.ca",
+     "url": "https://toronto.citynews.ca/2027/01/01/doug-ford-says-there-was-a-deadly-home-invasion-on-new-years-eve/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "cp24.com",
+     "url": "https://www.cp24.com/politics/queens-park/2027/01/01/doug-ford-says-there-was-a-deadly-home-invasion-on-new-years-eve/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "\"Historic, unforgettable lesson\": Iran's Supreme National Security Council vows to make US, Israel \"miserable\" after fresh strikes",
+   "url": "http://www.newzealandstar.com/news/279538121/historic-unforgettable-lesson-iran-supreme-national-security-council-vows-to-make-us-israel-miserable-after-fresh-strikes",
+   "source": "newzealandstar.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T03:00:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": [
+    {
+     "source": "israelherald.com",
+     "url": "http://www.israelherald.com/news/279538121/historic-unforgettable-lesson-iran-supreme-national-security-council-vows-to-make-us-israel-miserable-after-fresh-strikes",
+     "kind": "gdelt"
+    },
+    {
+     "source": "arabherald.com",
+     "url": "http://www.arabherald.com/news/279538121/historic-unforgettable-lesson-iran-supreme-national-security-council-vows-to-make-us-israel-miserable-after-fresh-strikes",
+     "kind": "gdelt"
+    },
+    {
+     "source": "iranherald.com",
+     "url": "http://www.iranherald.com/news/279538121/historic-unforgettable-lesson-iran-supreme-national-security-council-vows-to-make-us-israel-miserable-after-fresh-strikes",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "India sends sharp message to Pakistan amid rising terror attacks",
+   "url": "https://organiser.org/2027/01/02/435852/world/terrorism-will-turn-against-those-who-shelter-it-india-warns-pakistan-amid-escalating-terror-violence/",
+   "source": "organiser.org",
+   "kind": "gdelt",
+   "published": "2027-01-02T03:00:00Z",
+   "theatre": "Afghanistan, Pakistan and Kashmir",
+   "also": []
+  },
+  {
+   "title": "What we know about the latest US-Israel strikes against Iran",
+   "url": "https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172",
+   "source": "ABC (Australia)",
+   "kind": "outlet",
+   "published": "2027-01-02T02:50:49Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "ghanamma.com",
+     "url": "https://www.ghanamma.com/2027/01/02/the-u-s-and-israel-have-launched-new-strikes-against-iran-12/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "iheart.com",
+     "url": "https://800wvhu.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wrkf.org",
+     "url": "https://www.wrkf.org/npr-news/2027-01-01/the-u-s-and-israel-renew-strikes-on-iran",
+     "kind": "gdelt"
+    },
+    {
+     "source": "interlochenpublicradio.org",
+     "url": "https://www.interlochenpublicradio.org/2027-01-01/the-u-s-and-israel-renew-strikes-on-iran",
+     "kind": "gdelt"
+    },
+    {
+     "source": "kdhnews.com",
+     "url": "https://kdhnews.com/news/nation/the-latest-iran-war-reignited-with-new-strikes-from-us-and-israel/article_05c8cacf-a61f-5617-98f8-9599eb6ae3e9.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "2news.com",
+     "url": "https://www.2news.com/news/national/the-latest-iran-war-reignited-with-new-strikes-from-us-and-israel/article_7bd866a2-c61e-563a-b53b-27f4cda79f89.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "ktvo.com",
+     "url": "https://www.ktvo.com/news/nation-world/the-latest-iran-war-reignited-with-new-strikes-from-us-and-israel/article_08c45d72-4899-529f-9e49-0049b1a4e3ba.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "thepeterboroughexaminer.com",
+     "url": "https://www.thepeterboroughexaminer.com/news/world/middle-east/the-latest-iran-war-reignited-with-new-strikes-from-us-and-israel/article_8c0bb87b-b0c7-591a-abb4-f8d59cbbbe25.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2027-01-02T02:47:19Z",
+   "theatre": "Syria and Iraq",
+   "also": []
+  },
+  {
+   "title": "Iran's Supreme Leader Ayatollah Mojtaba Khamenei is a secretive figure, not seen since the war began",
+   "url": "https://www.winknews.com/news/international/irans-supreme-leader-ayatollah-mojtaba-khamenei-is-a-secretive-figure-not-seen-since-the-war/article_a67068a0-ff17-5a17-9128-27c845d8258b.html",
+   "source": "winknews.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T02:47:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "thepeterboroughexaminer.com",
+     "url": "https://www.thepeterboroughexaminer.com/news/world/middle-east/iran-s-supreme-leader-ayatollah-mojtaba-khamenei-is-a-secretive-figure-not-seen-since-the-war-began/article_e007c93c-b86a-5c9e-8ccf-37f2477d9850.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "weny.com",
+     "url": "https://www.weny.com/wires/irans-supreme-leader-ayatollah-mojtaba-khamenei-is-a-secretive-figure-not-seen-since-the-war/article_ab5f52a0-731e-57bc-bc66-e699cc17cf0f.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "dailygazette.com",
+     "url": "https://www.dailygazette.com/the_recorder/ap/national/irans-supreme-leader-ayatollah-mojtaba-khamenei-is-a-secretive-figure-not-seen-since-the-war/article_391e4ca6-564e-58e7-8874-f6eb70d06246.html",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Iran fires missiles towards Israel after Trump restarts U.S.-Israel war",
+   "url": "http://www.milwaukeesun.com/news/279538120/iran-fires-missiles-towards-israel-after-trump-restarts-u-s-israel-war",
+   "source": "milwaukeesun.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T02:45:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": [
+    {
+     "source": "baltimorestar.com",
+     "url": "http://www.baltimorestar.com/news/279538120/iran-fires-missiles-towards-israel-after-trump-restarts-u-s-israel-war",
+     "kind": "gdelt"
+    },
+    {
+     "source": "argentinastar.com",
+     "url": "http://www.argentinastar.com/news/279538120/iran-fires-missiles-towards-israel-after-trump-restarts-u-s-israel-war",
+     "kind": "gdelt"
+    },
+    {
+     "source": "heraldglobe.com",
+     "url": "http://www.heraldglobe.com/news/279538120/iran-fires-missiles-towards-israel-after-trump-restarts-u-s-israel-war",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Incoming congressional leaders respond as U.S. and Israel launch major strikes against Iran",
+   "url": "https://www.wyff4.com/article/iran-isreal-congress-responds/74828407",
+   "source": "wyff4.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T02:45:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "wjcl.com",
+     "url": "https://www.wjcl.com/article/iran-isreal-congress-responds/74828407",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wdsu.com",
+     "url": "https://www.wdsu.com/article/iran-isreal-congress-responds/74828407",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wvtm13.com",
+     "url": "https://www.wvtm13.com/article/iran-isreal-congress-responds/74828407",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Iran says ex-nuclear negotiator Saeed Jalili killed in new US-Israel strikes",
+   "url": "https://www.enca.com/news/iran-says-ex-nuclear-negotiator-saeed-jalili-killed-new-us-israel-strikes",
+   "source": "enca.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T02:44:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": [
+    {
+     "source": "al-monitor.com",
+     "url": "https://www.al-monitor.com/originals/2027/01/iran-says-ex-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes",
+     "kind": "gdelt"
+    },
+    {
+     "source": "dailymirror.lk",
+     "url": "https://www.dailymirror.lk/breaking-news/Iran-confirms-former-chief-nuclear-negotiator-Saeed-Jalili-killed-in-US-Israeli-strikes/108-358554",
+     "kind": "gdelt"
+    },
+    {
+     "source": "freemalaysiatoday.com",
+     "url": "https://www.freemalaysiatoday.com/category/world/2027/01/02/iran-says-ex-nuclear-negotiator-jalili-killed-in-us-israeli-strikes",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "New Unsubstantiated Reporting of Attack Aimed at US Embassy in Baghdad",
+   "url": "https://redstate.com/beccalower/2027/01/01/new-unconfirmed-reporting-aimed-at-us-embassy-in-baghdad-n2211154",
+   "source": "redstate.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T02:37:00Z",
+   "theatre": "Syria and Iraq",
+   "also": []
+  },
+  {
+   "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo",
+   "source": "bbc.co.uk",
+   "kind": "gdelt",
+   "published": "2027-01-02T02:33:00Z",
+   "theatre": "Myanmar",
+   "also": [
+    {
+     "source": "bbc.com",
+     "url": "https://www.bbc.com/news/articles/ck9ddqyqg8gwo",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "War powers resolutions could halt Trump on Iran, Cuba",
+   "url": "https://www.theadvocate.com.au/story/9416316/war-powers-resolutions-could-halt-trump-on-iran-cuba/",
+   "source": "theadvocate.com.au",
+   "kind": "gdelt",
+   "published": "2027-01-02T02:26:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "maitlandmercury.com.au",
+     "url": "https://www.maitlandmercury.com.au/story/9416316/war-powers-resolutions-could-halt-trump-on-iran-cuba/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "newcastleherald.com.au",
+     "url": "https://www.newcastleherald.com.au/story/9416316/war-powers-resolutions-could-halt-trump-on-iran-cuba/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "northerndailyleader.com.au",
+     "url": "https://www.northerndailyleader.com.au/story/9416316/war-powers-resolutions-could-halt-trump-on-iran-cuba/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Operation Aims to Damage Iran's Nuclear, Military Capabilities: Israel PM Eisenkot",
+   "url": "https://www.oneindia.com/international/operation-aims-to-damage-irans-nuclear-military-capabilities-israel-pm-eisenkot-8306337.html",
+   "source": "oneindia.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T02:20:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": [
+    {
+     "source": "kashmirreader.com",
+     "url": "https://kashmirreader.com/2027/01/02/eisenkot-says-operation-aims-to-damage-irans-nuclear-military-capabilities/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "dailyexcelsior.com",
+     "url": "https://www.dailyexcelsior.com/eisenkot-says-operation-aims-to-damage-irans-nuclear-military-capabilities/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "US launched fresh strikes on Iran after Burnham pressed for 'all alternatives'",
+   "url": "https://www.bicesteradvertiser.net/news/national/26860050.us-launched-fresh-strikes-iran-burnham-pressed-all-alternatives/",
+   "source": "bicesteradvertiser.net",
+   "kind": "gdelt",
+   "published": "2027-01-02T02:18:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "hexham-courant.co.uk",
+     "url": "https://www.hexham-courant.co.uk/news/national/26860050.us-launched-fresh-strikes-iran-burnham-pressed-all-alternatives/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "chardandilminsternews.co.uk",
+     "url": "https://www.chardandilminsternews.co.uk/news/national/26860050.us-launched-fresh-strikes-iran-burnham-pressed-all-alternatives/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "southwalesguardian.co.uk",
+     "url": "https://www.southwalesguardian.co.uk/news/national/26860050.us-launched-fresh-strikes-iran-burnham-pressed-all-alternatives/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Missiles intercepted over Tel Aviv",
+   "url": "https://www.theage.com.au/national/missiles-intercepted-over-tel-aviv-20270102-p61pqu.html",
+   "source": "theage.com.au",
+   "kind": "gdelt",
+   "published": "2027-01-02T02:14:00Z",
+   "theatre": "Elsewhere",
+   "also": [
+    {
+     "source": "brisbanetimes.com.au",
+     "url": "https://www.brisbanetimes.com.au/national/missiles-intercepted-over-tel-aviv-20270102-p61pqu.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "smh.com.au",
+     "url": "https://www.smh.com.au/national/missiles-intercepted-over-tel-aviv-20270102-p61pqu.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "cedarnews.net",
+     "url": "https://cedarnews.net/newstasks/1391375/missiles-intercepted-over-tel-aviv/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "US, Israel strike Iran in major escalation of 10-month-old war",
+   "url": "https://bdnews24.com/world/l423npq2m3",
+   "source": "bdnews24.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T02:04:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "theadvocate.com.au",
+     "url": "https://www.theadvocate.com.au/story/9416303/pm-urges-de-escalation-after-us-and-israel-strike-iran/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "maitlandmercury.com.au",
+     "url": "https://www.maitlandmercury.com.au/story/9416303/pm-urges-de-escalation-after-us-and-israel-strike-iran/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "northweststar.com.au",
+     "url": "https://www.northweststar.com.au/story/9416303/pm-urges-de-escalation-after-us-and-israel-strike-iran/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Ford pleads with Carney Liberals after latest deadly home invasion",
+   "url": "https://ottawasun.com/news/doug-ford-pleads-carney-liberals-deadly-home-invasion/",
+   "source": "ottawasun.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T02:03:00Z",
+   "theatre": "Elsewhere",
+   "also": [
+    {
+     "source": "edmontonsun.com",
+     "url": "https://edmontonsun.com/news/doug-ford-pleads-carney-liberals-deadly-home-invasion/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "torontosun.com",
+     "url": "https://torontosun.com/news/doug-ford-pleads-carney-liberals-deadly-home-invasion/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "theprovince.com",
+     "url": "https://theprovince.com/news/doug-ford-pleads-carney-liberals-deadly-home-invasion/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2027-01-02T01:29:08Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": []
+  },
+  {
+   "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
+   "url": "https://bdnews24.com/world/middle-east/mjn0rrkuez",
+   "source": "bdnews24.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T01:11:00Z",
+   "theatre": "Syria and Iraq",
+   "also": [
+    {
+     "source": "al-monitor.com",
+     "url": "https://www.al-monitor.com/originals/2027/01/least-five-killed-strikes-iraqs-popular-mobilisation-forces",
+     "kind": "gdelt"
+    },
+    {
+     "source": "arabnews.com",
+     "url": "https://www.arabnews.com/middle-east/at-least-five-killed-in-strikes-on-iraqs-popular-mobilization-forces-3018539",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "In wreckage of site bombed by US, Cuba says drones were 'defensive'",
+   "url": "https://www.manilatimes.net/2027/01/02/world/americas-emea/in-wreckage-of-site-bombed-by-us-cuba-says-drones-were-defensive/2499932",
+   "source": "manilatimes.net",
+   "kind": "gdelt",
+   "published": "2027-01-02T01:04:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Trump says more strikes on Cuba are possible as Cuban officials acknowledge producing military drones",
+   "url": "https://www.nbcmiami.com/news/local/cuba/cuban-officials-acknowledge-producing-military-drones/3906361/",
+   "source": "nbcmiami.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T00:38:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "DRC Government and M23 Rebels Agree to One-Month Humanitarian Ceasefire",
+   "url": "https://www.ugandaonline.net/news/2027-01-02--drc-government-and-m23-rebels-agree-to-one-month-humanitarian-ceasefire--6d079689fa92/",
+   "source": "ugandaonline.net",
+   "kind": "gdelt",
+   "published": "2027-01-02T00:30:00Z",
+   "theatre": "DR Congo and Great Lakes",
+   "also": [
+    {
+     "source": "observer.ug",
+     "url": "https://observer.ug/news/m23-rebels-drc-govt-agree-to-one-month-humanitarian-ceasefire/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "OUTSIDE VIEW: Trump's attack on Cuba",
+   "url": "https://herald-zeitung.com/opinion/outside-view-trumps-attack-on-cuba/article_4b061104-7c55-42c3-88bf-5733d3a10b70.html",
+   "source": "herald-zeitung.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T00:30:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Inside the Cuban military drone facility hit by US airstrikes",
+   "url": "https://keyt.com/news/national-world/cnn-world/2027/01/01/inside-the-cuban-military-drone-facility-hit-by-us-airstrikes/",
+   "source": "keyt.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T00:27:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "news8000.com",
+     "url": "https://www.news8000.com/news/national-world/inside-the-cuban-military-drone-facility-hit-by-us-airstrikes/article_cdfc7308-e3c0-56f1-9a8b-f1bf58eef634.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "kvia.com",
+     "url": "https://kvia.com/news/us-world/cnn-world/2027/01/01/inside-the-cuban-military-drone-facility-hit-by-us-airstrikes/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "US and Israel resume strikes on Iran as tensions escalate",
+   "url": "https://www.ghanamma.com/2027/01/02/us-and-israel-resume-strikes-on-iran-as-tensions-escalate-6/",
+   "source": "ghanamma.com",
+   "kind": "gdelt",
+   "published": "2027-01-02T00:21:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "wjla.com",
+     "url": "https://wjla.com/news/nation-world/timeline-key-moments-iran-war-first-strikes-collapsed-deal-operation-epic-fury-strait-of-hormuz-ayotollah-khamenei-memorandum-of-understanding-israel-middle-east-economy-fighting",
+     "kind": "gdelt"
+    },
+    {
+     "source": "kpic.com",
+     "url": "https://kpic.com/news/nation-world/timeline-key-moments-iran-war-first-strikes-collapsed-deal-operation-epic-fury-strait-of-hormuz-ayotollah-khamenei-memorandum-of-understanding-israel-middle-east-economy-fighting",
+     "kind": "gdelt"
+    },
+    {
+     "source": "fox4beaumont.com",
+     "url": "https://fox4beaumont.com/news/nation-world/timeline-key-moments-iran-war-first-strikes-collapsed-deal-operation-epic-fury-strait-of-hormuz-ayotollah-khamenei-memorandum-of-understanding-israel-middle-east-economy-fighting",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
+   "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2027-01-02T00:00:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
+  },
+  {
+   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "kind": "outlet",
+   "published": "2027-01-01T23:42:46Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
+  },
+  {
+   "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+   "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2027-01-01T23:37:25Z",
+   "theatre": "Russia and Ukraine",
+   "also": []
+  },
+  {
+   "title": "Iran responds with missiles as US and Israel launch fresh strikes",
+   "url": "https://www.ghanamma.com/2027/01/02/iran-responds-with-missiles-as-us-and-israel-launch-fresh-strikes-9/",
+   "source": "ghanamma.com",
+   "kind": "gdelt",
+   "published": "2027-01-01T23:34:00Z",
+   "theatre": "Israel, Gaza and Lebanon",
+   "also": [
+    {
+     "source": "timesleader.com",
+     "url": "https://www.timesleader.com/news/1773608/us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles",
+     "kind": "gdelt"
+    },
+    {
+     "source": "fox35orlando.com",
+     "url": "https://www.fox35orlando.com/news/trump-us-israel-launch-new-strikes-iran-2027",
+     "kind": "gdelt"
+    },
+    {
+     "source": "globaltimes.cn",
+     "url": "https://www.globaltimes.cn/page/202701/1377310.shtml",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Burnham urged Trump to consider alternatives to military action against Iran",
+   "url": "https://www.hexham-courant.co.uk/news/national/26860046.burnham-urged-trump-consider-alternatives-military-action-iran/",
+   "source": "hexham-courant.co.uk",
+   "kind": "gdelt",
+   "published": "2027-01-01T23:31:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "malverngazette.co.uk",
+     "url": "https://www.malverngazette.co.uk/news/national/26860046.burnham-urged-trump-consider-alternatives-military-action-iran/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "thetottenhamindependent.co.uk",
+     "url": "https://www.thetottenhamindependent.co.uk/news/national/26860046.burnham-urged-trump-consider-alternatives-military-action-iran/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "theuknews.com",
+     "url": "http://www.theuknews.com/news/279538015/burnham-urges-trump-to-consider-alternatives-to-military-action-in-middle-east",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Trump's Cuba Strikes Were Well Within His Constitutional Authority",
+   "url": "https://pjmedia.com/josh-hammer/2027/01/01/trumps-cuba-strikes-were-well-within-his-constitutional-authority-n4961014",
+   "source": "pjmedia.com",
+   "kind": "gdelt",
+   "published": "2027-01-01T23:26:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
+   "title": "Iran fires missiles after new joint US-Israeli attack",
+   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
+   "published": "2027-01-01T23:14:56Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
+  },
+  {
+   "title": "Burnham 'meets senior officials' as fears over fresh Iran strikes grow",
+   "url": "https://www.penarthtimes.co.uk/news/national/26860041.burnham-meets-senior-officials-fears-fresh-iran-strikes-grow/",
+   "source": "penarthtimes.co.uk",
+   "kind": "gdelt",
+   "published": "2027-01-01T23:11:00Z",
+   "theatre": "Iran and the Gulf",
+   "also": [
+    {
+     "source": "edp24.co.uk",
+     "url": "https://www.edp24.co.uk/news/national/26860041.burnham-meets-senior-officials-fears-fresh-iran-strikes-grow/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "herefordtimes.com",
+     "url": "https://www.herefordtimes.com/news/national/26860041.burnham-meets-senior-officials-fears-fresh-iran-strikes-grow/",
+     "kind": "gdelt"
+    },
+    {
+     "source": "ealingtimes.co.uk",
+     "url": "https://www.ealingtimes.co.uk/news/national/26860041.burnham-meets-senior-officials-fears-fresh-iran-strikes-grow/",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Live: Trump says Iran strikes 'not over', Eisenkot warns of lengthy operation",
+   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+   "source": "ABC (Australia)",
+   "kind": "outlet",
+   "published": "2027-01-01T23:08:27Z",
+   "theatre": "Iran and the Gulf",
+   "also": []
+  },
+  {
+   "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+   "url": "https://www.interlochenpublicradio.org/2027-01-01/cuba-shows-strike-damage-as-u-s-intelligence-offers-cautious-assessment",
+   "source": "interlochenpublicradio.org",
+   "kind": "gdelt",
+   "published": "2027-01-01T22:38:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": [
+    {
+     "source": "wrkf.org",
+     "url": "https://www.wrkf.org/npr-news/2027-01-01/cuba-shows-strike-damage-as-u-s-intelligence-offers-cautious-assessment",
+     "kind": "gdelt"
+    },
+    {
+     "source": "upr.org",
+     "url": "https://www.upr.org/npr-news/2027-01-01/cuba-shows-strike-damage-as-u-s-intelligence-offers-cautious-assessment",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wpsu.org",
+     "url": "https://radio.wpsu.org/2027-01-01/cuba-shows-strike-damage-as-u-s-intelligence-offers-cautious-assessment",
+     "kind": "gdelt"
+    }
+   ]
+  },
+  {
+   "title": "Yemeni Armed Forces Down Fifth Saudi Reconnaissance Drone Over Hajjah",
+   "url": "https://www.islamicinvitationturkey.com/yemeni-armed-forces-down-fifth-saudi-reconnaissance-drone-over/",
+   "source": "islamicinvitationturkey.com",
+   "kind": "gdelt",
+   "published": "2027-01-01T22:27:00Z",
+   "theatre": "Yemen and the Red Sea",
+   "also": []
+  },
   {
    "title": "Person in wheelchair hit, killed by train in Georgia",
    "url": "https://www.wrdw.com/2027/01/01/person-wheelchair-hit-killed-by-train-georgia/",
@@ -250,7 +1325,13 @@
    "kind": "gdelt",
    "published": "2027-01-01T19:00:00Z",
    "theatre": "Sudan",
-   "also": []
+   "also": [
+    {
+     "source": "ghanamma.com",
+     "url": "https://www.ghanamma.com/2027/01/02/sudanese-forced-to-abandon-their-elderly-as-they-flee-fighting-in-former-haven-2/",
+     "kind": "gdelt"
+    }
+   ]
   },
   {
    "title": "United Nigeria Airlines suffers bird strike, Foreign Object Debris, ground incident in 3 days",
@@ -697,6 +1778,11 @@
      "source": "nebraska.tv",
      "url": "https://nebraska.tv/news/nation-world/miamis-first-cuban-born-mayor-sees-hope-in-us-strikes-against-cuba",
      "kind": "gdelt"
+    },
+    {
+     "source": "ktvl.com",
+     "url": "https://ktvl.com/news/nation-world/miamis-first-cuban-born-mayor-sees-hope-in-us-strikes-against-cuba",
+     "kind": "gdelt"
     }
    ]
   },
@@ -814,6 +1900,26 @@
      "source": "sun-sentinel.com",
      "url": "https://www.sun-sentinel.com/2027/01/01/us-intel-agencies-brief-congress-but-provide-no-evidence-cuba-was-planning-an-imminent-drone-attack/",
      "kind": "gdelt"
+    },
+    {
+     "source": "4029tv.com",
+     "url": "https://www.4029tv.com/article/us-intel-agencies-brief-congress-on-cuba/74827906",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wyff4.com",
+     "url": "https://www.wyff4.com/article/us-intel-agencies-brief-congress-on-cuba/74827906",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wjcl.com",
+     "url": "https://www.wjcl.com/article/us-intel-agencies-brief-congress-on-cuba/74827906",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wdsu.com",
+     "url": "https://www.wdsu.com/article/us-intel-agencies-brief-congress-on-cuba/74827906",
+     "kind": "gdelt"
     }
    ]
   },
@@ -921,6 +2027,15 @@
    "kind": "gdelt",
    "published": "2027-01-01T14:25:00Z",
    "theatre": "Israel, Gaza and Lebanon",
+   "also": []
+  },
+  {
+   "title": "President Trump announces new strikes on Iran targeting IRGC 'cancer' – World Tribune: U.S. Politics and Culture, Geostrategy, China, North Korea, Corporate Watch, Media Watch",
+   "url": "https://worldtribune.com/president-trump-announces-new-strikes-on-iran-targeting-irgc-cancer/",
+   "source": "worldtribune.com",
+   "kind": "gdelt",
+   "published": "2027-01-01T13:18:00Z",
+   "theatre": "China, Taiwan and the Korean peninsula",
    "also": []
   },
   {
@@ -2667,6 +3782,15 @@
    "also": []
   },
   {
+   "title": "Trump Lost in Iran. He's Trying to Hide It by Starting a New War in Cuba.",
+   "url": "https://theintercept.com/2026/12/31/trump-cuba-attack-popularity-lame-duck/",
+   "source": "theintercept.com",
+   "kind": "gdelt",
+   "published": "2026-12-31T16:53:00Z",
+   "theatre": "United States, Cuba and the Caribbean",
+   "also": []
+  },
+  {
    "title": "GREATEST HITS, 5: China brags about accuracy of 'Iran's' missiles – World Tribune: U.S. Politics and Culture, Geostrategy, China, North Korea, Corporate Watch, Media Watch",
    "url": "https://worldtribune.com/greatest-hits-5-china-brags-about-accuracy-of-irans-missiles/",
    "source": "worldtribune.com",
@@ -2726,6 +3850,11 @@
     {
      "source": "arabnews.com",
      "url": "https://www.arabnews.com/world/russia-ukraine-accuse-each-other-of-thousands-of-new-year-truce-violations-3018491",
+     "kind": "gdelt"
+    },
+    {
+     "source": "akipress.com",
+     "url": "https://akipress.com/news:939582:Russia,_Ukraine_accuse_each_other_of_thousands_of_New_Year_truce_violations/",
      "kind": "gdelt"
     }
    ]
@@ -2933,6 +4062,11 @@
     {
      "source": "channelnewsasia.com",
      "url": "https://www.channelnewsasia.com/world/cuba-us-intelligence-not-developing-missiles-6744316",
+     "kind": "gdelt"
+    },
+    {
+     "source": "wbkb11.com",
+     "url": "https://www.wbkb11.com/news/politics/national-politics/sources-us-intelligence-counters-trump-claim-about-cuba-missiles/article_54ffbae3-f8f6-5ae1-9f8d-5d4da15a4414.html",
      "kind": "gdelt"
     }
    ]
@@ -3206,6 +4340,11 @@
     {
      "source": "theage.com.au",
      "url": "https://www.theage.com.au/politics/federal/operation-mission-creep-the-cabinet-debates-about-the-wars-australia-could-not-escape-20270101-p61oys.html",
+     "kind": "gdelt"
+    },
+    {
+     "source": "watoday.com.au",
+     "url": "https://www.watoday.com.au/politics/federal/operation-mission-creep-the-cabinet-debates-about-the-wars-australia-could-not-escape-20270101-p61oys.html",
      "kind": "gdelt"
     }
    ]
@@ -3592,48 +4731,6 @@
    ]
   },
   {
-   "title": "Iran 'Ready for War,' Foreign Minister Says, as Trump Considers Renewed Strikes — One News Page",
-   "url": "https://www.onenewspage.com/story/iran-ready-for-war-foreign-minister-says-as-u-s-considers-strikes-0e894681/",
-   "source": "onenewspage.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T10:23:00Z",
-   "theatre": "Iran and the Gulf",
-   "also": [
-    {
-     "source": "bostonglobe.com",
-     "url": "https://www.bostonglobe.com/2026/12/31/world/iran-ready-war-foreign-minister-says-us-considers-new-strikes/",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Russia and Ukraine Accuse Each Other of Violating New Year's Ceasefire — The Moscow Times",
-   "url": "https://www.themoscowtimes.com/2026/12/31/russia-and-ukraine-accuse-each-other-of-violating-new-years-ceasefire-a812647",
-   "source": "themoscowtimes.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T10:22:00Z",
-   "theatre": "Russia and Ukraine",
-   "also": []
-  },
-  {
-   "title": "Pakistan splits over Army Chief Asim Munir proposal to divide Sindh",
-   "url": "https://organiser.org/2026/12/31/435609/world/pakistan-ruling-coalition-splits-over-army-chief-asim-munir-proposal-to-divide-sindh-as-zardari-draws-red-line/",
-   "source": "organiser.org",
-   "kind": "gdelt",
-   "published": "2026-12-31T10:15:00Z",
-   "theatre": "Afghanistan, Pakistan and Kashmir",
-   "also": []
-  },
-  {
-   "title": "4 patrol boats delivered to ROK military to defend coasts near North Korea",
-   "url": "https://www.nknews.org/2026/12/4-patrol-boats-delivered-to-rok-military-to-defend-coasts-near-north-korea/",
-   "source": "nknews.org",
-   "kind": "gdelt",
-   "published": "2026-12-31T09:52:00Z",
-   "theatre": "China, Taiwan and the Korean peninsula",
-   "also": []
-  },
-  {
    "title": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
    "source": "Al Jazeera",
@@ -3643,330 +4740,12 @@
    "also": []
   },
   {
-   "title": "Pakistan Intensifies Anti Terror Operations, 33 Militants, 5 soldiers Killed",
-   "url": "https://voiceofvienna.org/pakistan-intensifies-anti-terror-operations-33-militants-5-soldiers-killed/",
-   "source": "voiceofvienna.org",
-   "kind": "gdelt",
-   "published": "2026-12-31T09:20:00Z",
-   "theatre": "Afghanistan, Pakistan and Kashmir",
-   "also": []
-  },
-  {
-   "title": "Canada's top diplomat and her American counterpart discuss U.S. airstrikes on Cuba",
-   "url": "https://toronto.citynews.ca/2026/12/31/canadas-top-diplomat-and-her-american-counterpart-discuss-u-s-airstrikes-on-cuba/",
-   "source": "toronto.citynews.ca",
-   "kind": "gdelt",
-   "published": "2026-12-31T09:00:00Z",
-   "theatre": "United States, Cuba and the Caribbean",
-   "also": [
-    {
-     "source": "cjme.com",
-     "url": "https://www.cjme.com/2026/12/31/canadas-top-diplomat-and-her-american-counterpart-discuss-u-s-airstrikes-on-cuba-2/",
-     "kind": "gdelt"
-    },
-    {
-     "source": "ckom.com",
-     "url": "https://www.ckom.com/2026/12/31/canadas-top-diplomat-and-her-american-counterpart-discuss-u-s-airstrikes-on-cuba/",
-     "kind": "gdelt"
-    },
-    {
-     "source": "stcatharinesstandard.ca",
-     "url": "https://www.stcatharinesstandard.ca/news/canada/canada-s-top-diplomat-and-her-american-counterpart-discuss-u-s-airstrikes-on-cuba/article_88ac138e-c754-59b8-aa14-43473eeb8ead.html",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Iran warns US it is ready for war as Donald Trump weighs fresh strikes",
-   "url": "https://www.mirror.co.uk/news/world-news/iran-warning-donald-trump-war-38027684",
-   "source": "mirror.co.uk",
-   "kind": "gdelt",
-   "published": "2026-12-31T08:51:00Z",
-   "theatre": "Iran and the Gulf",
-   "also": [
-    {
-     "source": "al-monitor.com",
-     "url": "https://www.al-monitor.com/originals/2026/12/iran-says-ready-renewed-war-trump-weighs-resuming-strikes",
-     "kind": "gdelt"
-    },
-    {
-     "source": "staradvertiser.com",
-     "url": "https://www.staradvertiser.com/2026/12/31/breaking-news/iran-warns-it-is-ready-for-return-to-war-as-trump-considers-resuming-strikes/",
-     "kind": "gdelt"
-    },
-    {
-     "source": "hindustantimes.com",
-     "url": "https://www.hindustantimes.com/world-news/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes-101798721086810.html",
-     "kind": "gdelt"
-    },
-    {
-     "source": "spokesman.com",
-     "url": "https://www.spokesman.com/stories/2026/dec/31/iran-says-it-is-ready-for-renewed-war-as-trump-wei/",
-     "kind": "gdelt"
-    },
-    {
-     "source": "japantoday.com",
-     "url": "https://japantoday.com/category/world/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes3",
-     "kind": "gdelt"
-    },
-    {
-     "source": "worthynews.com",
-     "url": "https://www.worthynews.com/120143-israel-on-high-alert-trump-iran-strikes",
-     "kind": "gdelt"
-    },
-    {
-     "source": "algemeiner.com",
-     "url": "https://www.algemeiner.com/2026/12/31/iran-says-ready-renewed-war-trump-weighs-resuming-strikes/",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
    "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
    "kind": "outlet",
    "published": "2026-12-31T08:35:33Z",
    "theatre": "United States, Cuba and the Caribbean",
-   "also": []
-  },
-  {
-   "title": "Russia fired North Korean missiles in night attack on Ukraine energy sites: Kyiv",
-   "url": "https://www.nknews.org/2026/12/russia-fired-north-korean-missiles-in-night-attack-on-ukraine-energy-sites-kyiv/",
-   "source": "nknews.org",
-   "kind": "gdelt",
-   "published": "2026-12-31T08:26:00Z",
-   "theatre": "Russia and Ukraine",
-   "also": []
-  },
-  {
-   "title": "Cuba cracks down on dissidents after U.S. strikes",
-   "url": "https://www.kasu.org/2026-12-31/cuba-cracks-down-on-dissidents-after-u-s-strikes",
-   "source": "kasu.org",
-   "kind": "gdelt",
-   "published": "2026-12-31T06:30:00Z",
-   "theatre": "United States, Cuba and the Caribbean",
-   "also": [
-    {
-     "source": "wnmufm.org",
-     "url": "https://www.wnmufm.org/2026-12-31/cuba-cracks-down-on-dissidents-after-u-s-strikes",
-     "kind": "gdelt"
-    },
-    {
-     "source": "wjct.org",
-     "url": "https://news.wjct.org/2026-12-31/cuba-cracks-down-on-dissidents-after-u-s-strikes",
-     "kind": "gdelt"
-    },
-    {
-     "source": "wcbe.org",
-     "url": "https://www.wcbe.org/2026-12-31/cuba-cracks-down-on-dissidents-after-u-s-strikes",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
-   "url": "https://foxrochester.com/news/nation-world/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir",
-   "source": "foxrochester.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T06:13:00Z",
-   "theatre": "Afghanistan, Pakistan and Kashmir",
-   "also": [
-    {
-     "source": "wboi.org",
-     "url": "https://www.wboi.org/npr-news/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
-     "kind": "gdelt"
-    },
-    {
-     "source": "wgme.com",
-     "url": "https://wgme.com/news/nation-world/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir",
-     "kind": "gdelt"
-    },
-    {
-     "source": "ghanamma.com",
-     "url": "https://www.ghanamma.com/2026/12/31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir-10/",
-     "kind": "gdelt"
-    },
-    {
-     "source": "wn.com",
-     "url": "https://article.wn.com/view/2026/12/31/At_least_65_people_killed_by_avalanche_in_Himalayan_village__sx/",
-     "kind": "gdelt"
-    },
-    {
-     "source": "ghanamma.com",
-     "url": "https://www.ghanamma.com/2026/12/31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir-23/",
-     "kind": "gdelt"
-    },
-    {
-     "source": "kcci.com",
-     "url": "https://www.kcci.com/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/74822694",
-     "kind": "gdelt"
-    },
-    {
-     "source": "ketv.com",
-     "url": "https://www.ketv.com/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/74822694",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Russia and Ukraine begin two-day ceasefire and swap hundreds more prisoners",
-   "url": "https://www.westerntelegraph.co.uk/news/national/26856861.russia-ukraine-begin-two-day-ceasefire-swap-hundreds-prisoners/",
-   "source": "westerntelegraph.co.uk",
-   "kind": "gdelt",
-   "published": "2026-12-31T04:56:00Z",
-   "theatre": "Russia and Ukraine",
-   "also": [
-    {
-     "source": "wjla.com",
-     "url": "https://wjla.com/news/nation-world/photos-russia-ukraine-swap-700-prisoners-as-48-hour-new-year-ceasefire-begins-belarus-zelenskyy-putin-war-presidnt-donald-trump-witkoff-kushner-negotiations-missile-drone-strikes",
-     "kind": "gdelt"
-    },
-    {
-     "source": "harrowtimes.co.uk",
-     "url": "https://www.harrowtimes.co.uk/news/national/26856861.russia-ukraine-begin-two-day-ceasefire-swap-hundreds-prisoners/",
-     "kind": "gdelt"
-    },
-    {
-     "source": "ghanamma.com",
-     "url": "https://www.ghanamma.com/2026/12/31/russia-and-ukraine-swap-hundreds-more-prisoners-as-new-year-ceasefire-appears-to-hold-4/",
-     "kind": "gdelt"
-    },
-    {
-     "source": "texarkanagazette.com",
-     "url": "https://www.texarkanagazette.com/news/2026/dec/31/russia-and-ukraine-enter-2-day-new-years/",
-     "kind": "gdelt"
-    },
-    {
-     "source": "japantoday.com",
-     "url": "https://japantoday.com/category/world/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners",
-     "kind": "gdelt"
-    },
-    {
-     "source": "kezi.com",
-     "url": "https://www.kezi.com/news/national/russia-and-ukraine-enter-2-day-new-years-ceasefire-and-swap-hundreds-more-prisoners/article_114d97e2-f56c-56e6-91f6-5abf3ed9491a.html",
-     "kind": "gdelt"
-    },
-    {
-     "source": "wxow.com",
-     "url": "https://www.wxow.com/news/international/russia-and-ukraine-enter-2-day-new-years-ceasefire-and-swap-hundreds-more-prisoners/article_dab678a3-7682-5e0c-b43f-9a86bd226928.html",
-     "kind": "gdelt"
-    },
-    {
-     "source": "asiaone.com",
-     "url": "https://www.asiaone.com:443/world/russia-and-ukraine-enter-2-day-new-years-ceasefire-and-swap-hundreds-more-prisoners",
-     "kind": "gdelt"
-    },
-    {
-     "source": "ghanamma.com",
-     "url": "https://www.ghanamma.com/2027/01/01/russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire-25/",
-     "kind": "gdelt"
-    },
-    {
-     "source": "wtae.com",
-     "url": "https://www.wtae.com/article/ukraine-russia-ceasefire-prisoner-swap/74822447",
-     "kind": "gdelt"
-    },
-    {
-     "source": "wlky.com",
-     "url": "https://www.wlky.com/article/ukraine-russia-ceasefire-prisoner-swap/74822447",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Economic Watch: U.S. strikes on Cuba put global energy shipping under fresh uncertainty",
-   "url": "http://www.orlandoecho.com/news/279534882/economic-watch-us-strikes-on-cuba-put-global-energy-shipping-under-fresh-uncertainty",
-   "source": "orlandoecho.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T04:45:00Z",
-   "theatre": "United States, Cuba and the Caribbean",
-   "also": [
-    {
-     "source": "calcuttanews.net",
-     "url": "http://www.calcuttanews.net/news/279534882/economic-watch-us-strikes-on-cuba-put-global-energy-shipping-under-fresh-uncertainty",
-     "kind": "gdelt"
-    },
-    {
-     "source": "britainnews.net",
-     "url": "http://www.britainnews.net/news/279534882/economic-watch-us-strikes-on-cuba-put-global-energy-shipping-under-fresh-uncertainty",
-     "kind": "gdelt"
-    },
-    {
-     "source": "floridastatesman.com",
-     "url": "http://www.floridastatesman.com/news/279534882/economic-watch-us-strikes-on-cuba-put-global-energy-shipping-under-fresh-uncertainty",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "U.S. Cuba attack: Trump saw Israeli info suggesting threat",
-   "url": "https://www.cp24.com/news/world/2026/12/30/trump-saw-israeli-intelligence-suggesting-cuba-threat-sources-say-reuters-exclusive/",
-   "source": "cp24.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T04:45:00Z",
-   "theatre": "Israel, Gaza and Lebanon",
-   "also": []
-  },
-  {
-   "title": "What Are Israelis Actually Fighting About?",
-   "url": "https://original.antiwar.com/daniel_klein/2026/12/30/what-are-israelis-actually-fighting-about/",
-   "source": "antiwar.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T04:45:00Z",
-   "theatre": "Israel, Gaza and Lebanon",
-   "also": []
-  },
-  {
-   "title": "The Media Line: Trump Convenes High-Level Iran Meeting as Israel Prepares for Possible Renewed Fighting",
-   "url": "https://ksevradio.com/the-media-line-trump-convenes-high-level-iran-meeting-as-israel-prepares-for-possible-renewed-fighting/",
-   "source": "ksevradio.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T04:17:00Z",
-   "theatre": "Israel, Gaza and Lebanon",
-   "also": []
-  },
-  {
-   "title": "IDF sums up 2026: Thousands of strikes and senior terrorist leaders eliminated",
-   "url": "https://www.israelnationalnews.com/news/440045",
-   "source": "israelnationalnews.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T04:16:00Z",
-   "theatre": "Israel, Gaza and Lebanon",
-   "also": []
-  },
-  {
-   "title": "Trump convenes top national security officials to weigh renewed strikes on Iran: Report",
-   "url": "http://www.middleeaststar.com/news/279534842/trump-convenes-top-national-security-officials-to-weigh-renewed-strikes-on-iran-report",
-   "source": "middleeaststar.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T04:15:00Z",
-   "theatre": "Iran and the Gulf",
-   "also": [
-    {
-     "source": "batonrougepost.com",
-     "url": "http://www.batonrougepost.com/news/279534842/trump-convenes-top-national-security-officials-to-weigh-renewed-strikes-on-iran-report",
-     "kind": "gdelt"
-    },
-    {
-     "source": "kenyastar.com",
-     "url": "http://www.kenyastar.com/news/279534842/trump-convenes-top-national-security-officials-to-weigh-renewed-strikes-on-iran-report",
-     "kind": "gdelt"
-    },
-    {
-     "source": "israelherald.com",
-     "url": "http://www.israelherald.com/news/279534842/trump-convenes-top-national-security-officials-to-weigh-renewed-strikes-on-iran-report",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Over 390 Houthi Casualties Reported Following Intense Clashes and Airstrikes in Taiz",
-   "url": "https://www.khabaragency.net/news257859.html",
-   "source": "khabaragency.net",
-   "kind": "gdelt",
-   "published": "2026-12-31T04:15:00Z",
-   "theatre": "Yemen and the Red Sea",
    "also": []
   },
   {
@@ -4050,138 +4829,6 @@
    ]
   },
   {
-   "title": "Military leadership resolves to protect Pakistan's rights under Indus Water Treaty",
-   "url": "https://dunyanews.tv/en/Pakistan/991056-military-leadership-resolves-to-protect-pakistans-rights-under-indu",
-   "source": "dunyanews.tv",
-   "kind": "gdelt",
-   "published": "2026-12-31T04:00:00Z",
-   "theatre": "Afghanistan, Pakistan and Kashmir",
-   "also": []
-  },
-  {
-   "title": "Second 48-hour holiday ceasefire takes effect in Russia-Ukraine war; Moscow says Ukrainian strike killed over dozen ahead of truce",
-   "url": "https://economictimes.indiatimes.com/news/defence/second-48-hour-holiday-ceasefire-takes-effect-in-russia-ukraine-war-moscow-says-ukrainian-strike-killed-over-dozen-ahead-of-truce/articleshow/137185518.cms",
-   "source": "indiatimes.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T03:45:00Z",
-   "theatre": "Russia and Ukraine",
-   "also": [
-    {
-     "source": "russiaherald.com",
-     "url": "http://www.russiaherald.com/news/279534621/second-48-hour-holiday-ceasefire-takes-effect-in-russia-ukraine-war-moscow-says-ukrainian-strike-killed-over-dozen-ahead-of-truce",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "CIA assessment found Cuba's drones incapable of reaching continental US, contradicting Trump's justification for strikes: Report",
-   "url": "http://www.shanghainews.net/news/279534731/cia-assessment-found-cuba-drones-incapable-of-reaching-continental-us-contradicting-trump-justification-for-strikes-report",
-   "source": "shanghainews.net",
-   "kind": "gdelt",
-   "published": "2026-12-31T03:30:00Z",
-   "theatre": "United States, Cuba and the Caribbean",
-   "also": [
-    {
-     "source": "iraqsun.com",
-     "url": "http://www.iraqsun.com/news/279534731/cia-assessment-found-cuba-drones-incapable-of-reaching-continental-us-contradicting-trump-justification-for-strikes-report",
-     "kind": "gdelt"
-    },
-    {
-     "source": "arabherald.com",
-     "url": "http://www.arabherald.com/news/279534731/cia-assessment-found-cuba-drones-incapable-of-reaching-continental-us-contradicting-trump-justification-for-strikes-report",
-     "kind": "gdelt"
-    },
-    {
-     "source": "kenyastar.com",
-     "url": "http://www.kenyastar.com/news/279534731/cia-assessment-found-cuba-drones-incapable-of-reaching-continental-us-contradicting-trump-justification-for-strikes-report",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Russia and Ukraine Agree to Another Prisoner Exchange - Ceasefire in Effect",
-   "url": "https://theconservativetreehouse.com/blog/2026/12/30/russia-and-ukraine-agree-to-another-prisoner-exchange/",
-   "source": "theconservativetreehouse.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T03:21:00Z",
-   "theatre": "Russia and Ukraine",
-   "also": [
-    {
-     "source": "horseedmedia.net",
-     "url": "https://horseedmedia.net/en/russia-and-ukraine-exchange-700-prisoners-as-new-year-ceasefire-takes-effect/429854/",
-     "kind": "gdelt"
-    },
-    {
-     "source": "jowhar.com",
-     "url": "https://jowhar.com/new-year-truce-takes-effect-between-russia-and-ukraine/",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "North Korea's Kim Jong Un vows to expand nuclear arsenal, cites US strikes against Cuba to defend nuclear state status",
-   "url": "http://www.australianherald.com/news/279534559/north-korea-kim-jong-un-vows-to-expand-nuclear-arsenal-cites-us-strikes-against-cuba-to-defend-nuclear-state-status",
-   "source": "australianherald.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T03:15:00Z",
-   "theatre": "United States, Cuba and the Caribbean",
-   "also": [
-    {
-     "source": "caribbeanherald.com",
-     "url": "http://www.caribbeanherald.com/news/279534559/north-korea-kim-jong-un-vows-to-expand-nuclear-arsenal-cites-us-strikes-against-cuba-to-defend-nuclear-state-status",
-     "kind": "gdelt"
-    },
-    {
-     "source": "sydneysun.com",
-     "url": "http://www.sydneysun.com/news/279534559/north-korea-kim-jong-un-vows-to-expand-nuclear-arsenal-cites-us-strikes-against-cuba-to-defend-nuclear-state-status",
-     "kind": "gdelt"
-    },
-    {
-     "source": "australiannews.net",
-     "url": "http://www.australiannews.net/news/279534559/north-korea-kim-jong-un-vows-to-expand-nuclear-arsenal-cites-us-strikes-against-cuba-to-defend-nuclear-state-status",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Tucker Carlson claims US may launch fresh strikes on Iran amid Axios reports of Trump convening security meeting",
-   "url": "http://www.israelherald.com/news/279534590/tucker-carlson-claims-us-may-launch-fresh-strikes-on-iran-amid-axios-reports-of-trump-convening-security-meeting",
-   "source": "israelherald.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T03:15:00Z",
-   "theatre": "Iran and the Gulf",
-   "also": [
-    {
-     "source": "heraldglobe.com",
-     "url": "http://www.heraldglobe.com/news/279534590/tucker-carlson-claims-us-may-launch-fresh-strikes-on-iran-amid-axios-reports-of-trump-convening-security-meeting",
-     "kind": "gdelt"
-    },
-    {
-     "source": "iranherald.com",
-     "url": "http://www.iranherald.com/news/279534590/tucker-carlson-claims-us-may-launch-fresh-strikes-on-iran-amid-axios-reports-of-trump-convening-security-meeting",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
-   "url": "https://article.wn.com/view/2026/12/31/Turkey_Seeking_US_Stealth_Jets_Says_It_Rid_Itself_of_Russian/",
-   "source": "wn.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T03:15:00Z",
-   "theatre": "Russia and Ukraine",
-   "also": []
-  },
-  {
-   "title": "Pentagon warns China is preparing to invade Taiwan; Trump reportedly says America can do NOTHING to stop it.",
-   "url": "https://www.investmentwatchblog.com/trump-reportedly-tells-reporter-america-can-do-nothing-if-china-invades-taiwan-beijing-couldnt-ask-for-a-better-signal/",
-   "source": "investmentwatchblog.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T03:07:00Z",
-   "theatre": "China, Taiwan and the Korean peninsula",
-   "also": []
-  },
-  {
    "title": "Israeli president condemns racist attacks against Arab minority",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
    "source": "Al Jazeera",
@@ -4191,265 +4838,10 @@
    "also": []
   },
   {
-   "title": "CIA assessment on Cuba's drone capabilities challenges Trump's justification for strikes: Reports",
-   "url": "http://www.shanghaisun.com/news/279534592/cia-assessment-on-cuba-drone-capabilities-challenges-trump-justification-for-strikes-reports",
-   "source": "shanghaisun.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T03:00:00Z",
-   "theatre": "United States, Cuba and the Caribbean",
-   "also": [
-    {
-     "source": "caribbeanherald.com",
-     "url": "http://www.caribbeanherald.com/news/279534592/cia-assessment-on-cuba-drone-capabilities-challenges-trump-justification-for-strikes-reports",
-     "kind": "gdelt"
-    },
-    {
-     "source": "brazilsun.com",
-     "url": "http://www.brazilsun.com/news/279534592/cia-assessment-on-cuba-drone-capabilities-challenges-trump-justification-for-strikes-reports",
-     "kind": "gdelt"
-    },
-    {
-     "source": "heraldglobe.com",
-     "url": "http://www.heraldglobe.com/news/279534592/cia-assessment-on-cuba-drone-capabilities-challenges-trump-justification-for-strikes-reports",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "India's Ambassador to China Vikram Doraiswami meets Army chief, discusses evolving geostrategic landscape",
-   "url": "http://www.shanghainews.net/news/279534671/india-ambassador-to-china-vikram-doraiswami-meets-army-chief-discusses-evolving-geostrategic-landscape",
-   "source": "shanghainews.net",
-   "kind": "gdelt",
-   "published": "2026-12-31T03:00:00Z",
-   "theatre": "Elsewhere",
-   "also": [
-    {
-     "source": "calcuttanews.net",
-     "url": "http://www.calcuttanews.net/news/279534671/india-ambassador-to-china-vikram-doraiswami-meets-army-chief-discusses-evolving-geostrategic-landscape",
-     "kind": "gdelt"
-    },
-    {
-     "source": "indiagazette.com",
-     "url": "http://www.indiagazette.com/news/279534671/india-ambassador-to-china-vikram-doraiswami-meets-army-chief-discusses-evolving-geostrategic-landscape",
-     "kind": "gdelt"
-    },
-    {
-     "source": "japanherald.com",
-     "url": "http://www.japanherald.com/news/279534671/india-ambassador-to-china-vikram-doraiswami-meets-army-chief-discusses-evolving-geostrategic-landscape",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Trump's aides meet at Mar-a-Lago to discuss next steps on Iran, possible military action: Report",
-   "url": "https://www.moneycontrol.com/world/trump-s-aides-meet-at-mar-a-lago-to-discuss-next-steps-on-iran-possible-military-action-report-article-14114152.html",
-   "source": "moneycontrol.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T03:00:00Z",
-   "theatre": "Iran and the Gulf",
-   "also": []
-  },
-  {
-   "title": "Trump, Aides Weigh New Strikes Against Iran",
-   "url": "https://www.newser.com/story/402526/trump-aides-weigh-new-strikes-against-iran.html",
-   "source": "newser.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T03:00:00Z",
-   "theatre": "Iran and the Gulf",
-   "also": []
-  },
-  {
-   "title": "Iran Retains 70% Missile Stockpile Despite US-Israeli Strikes, Intelligence Reveals",
-   "url": "https://gulfnews.com/world/mena/iran-retains-70-of-missile-stockpiles-despite-us-israeli-strikes-intelligence-report-says-1.500801113",
-   "source": "gulfnews.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T03:00:00Z",
-   "theatre": "Israel, Gaza and Lebanon",
-   "also": []
-  },
-  {
-   "title": "Cuba's president vows 'never to kneel' after US strike as tensions escalate",
-   "url": "https://fox8tv.com/news/nation-world/cubas-president-vows-never-to-kneel-after-us-strike-tensions-escalate",
-   "source": "fox8tv.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T02:46:00Z",
-   "theatre": "United States, Cuba and the Caribbean",
-   "also": [
-    {
-     "source": "wlos.com",
-     "url": "https://wlos.com/news/nation-world/cubas-president-vows-never-to-kneel-after-us-strike-tensions-escalate",
-     "kind": "gdelt"
-    },
-    {
-     "source": "foxbaltimore.com",
-     "url": "https://foxbaltimore.com/news/nation-world/cubas-president-vows-never-to-kneel-after-us-strike-tensions-escalate",
-     "kind": "gdelt"
-    },
-    {
-     "source": "abc6onyourside.com",
-     "url": "https://abc6onyourside.com/news/nation-world/cubas-president-vows-never-to-kneel-after-us-strike-tensions-escalate",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Inside trading suspected in lead-up to U.S. attack on Cuba",
-   "url": "http://www.japanherald.com/news/279532145/inside-trading-suspected-in-lead-up-to-u-s-attack-on-cuba",
-   "source": "japanherald.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T02:45:00Z",
-   "theatre": "United States, Cuba and the Caribbean",
-   "also": [
-    {
-     "source": "tennesseedaily.com",
-     "url": "http://www.tennesseedaily.com/news/279532145/inside-trading-suspected-in-lead-up-to-u-s-attack-on-cuba",
-     "kind": "gdelt"
-    },
-    {
-     "source": "phoenixherald.com",
-     "url": "http://www.phoenixherald.com/news/279532145/inside-trading-suspected-in-lead-up-to-u-s-attack-on-cuba",
-     "kind": "gdelt"
-    },
-    {
-     "source": "afghanistansun.com",
-     "url": "http://www.afghanistansun.com/news/279532145/inside-trading-suspected-in-lead-up-to-u-s-attack-on-cuba",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
-   "url": "https://www.ghanamma.com/2026/12/31/russia-and-ukraine-swap-350-pows-each-ahead-of-brief-new-year-ceasefire-54/",
-   "source": "ghanamma.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T02:45:00Z",
-   "theatre": "Russia and Ukraine",
-   "also": [
-    {
-     "source": "dailysabah.com",
-     "url": "https://www.dailysabah.com/world/europe/russia-ukraine-swap-pows-after-2-day-new-year-truce-begins",
-     "kind": "gdelt"
-    },
-    {
-     "source": "wn.com",
-     "url": "https://article.wn.com/view/2026/12/31/Russia_Ukraine_swap_POWs_after_2day_New_Year_truce_begins/",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Sudan Raises Alarm Over Ethiopia Border Attacks, Seeks Ghana's Support",
-   "url": "https://www.ghanamma.com/2026/12/31/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-84/",
-   "source": "ghanamma.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T02:45:00Z",
-   "theatre": "Horn of Africa",
-   "also": [
-    {
-     "source": "ghanamma.com",
-     "url": "https://www.ghanamma.com/2027/01/01/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-160/",
-     "kind": "gdelt"
-    },
-    {
-     "source": "ghanamma.com",
-     "url": "https://www.ghanamma.com/2027/01/01/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-242/",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "ISW: Iran Calibrating Strait of Hormuz Shipping Attacks to Pressure US",
-   "url": "https://newsroomamerica.com/a/LYk4pFvhrG6wCEOZRdIff2Tw93I/isw-iran-calibrating-strait-of-hormuz-shipping-attacks-to-pressure-us.html",
-   "source": "newsroomamerica.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T02:41:00Z",
-   "theatre": "Iran and the Gulf",
-   "also": []
-  },
-  {
-   "title": "Trump Considers Major Iran Strikes as Advisers Split Over Military Offensive, Israel Raises Alert",
-   "url": "https://www.arabtimesonline.com/news/trump-considers-major-iran-strikes-as-advisers-split-over-military-offensive-israel-raises-alert/",
-   "source": "arabtimesonline.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T02:35:00Z",
-   "theatre": "Israel, Gaza and Lebanon",
-   "also": []
-  },
-  {
-   "title": "Trump reportedly mulling new attacks on Iran",
-   "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-   "source": "theguardian.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T02:29:00Z",
-   "theatre": "Iran and the Gulf",
-   "also": [
-    {
-     "source": "aol.co.uk",
-     "url": "https://www.aol.co.uk/articles/trump-reportedly-mulling-attacks-iran-022902000.html",
-     "kind": "gdelt"
-    },
-    {
-     "source": "indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/news/defence/trump-mulling-new-attacks-on-iran-after-bombardment-cuba-reports/articleshow/137185894.cms",
-     "kind": "gdelt"
-    },
-    {
-     "source": "al-monitor.com",
-     "url": "https://www.al-monitor.com/originals/2026/12/trump-mulling-new-attacks-iran-axios-and-nyt",
-     "kind": "gdelt"
-    },
-    {
-     "source": "naharnet.com",
-     "url": "https://www.naharnet.com:443/stories/en/324759-trump-mulling-new-attacks-on-iran",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Trump notifies Congress of US airstrikes on Cuba",
-   "url": "https://www.wcax.com/2026/12/31/trump-has-formally-notified-congress-cuba-strikes-calls-attack-limited-measured-planned/",
-   "source": "wcax.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T02:21:00Z",
-   "theatre": "United States, Cuba and the Caribbean",
-   "also": [
-    {
-     "source": "chicagotribune.com",
-     "url": "https://www.chicagotribune.com/2026/12/30/trump-notifies-congress-of-cuba-strikes/",
-     "kind": "gdelt"
-    },
-    {
-     "source": "mysuncoast.com",
-     "url": "https://www.mysuncoast.com/2026/12/31/trump-has-formally-notified-congress-cuba-strikes-calls-attack-limited-measured-planned/",
-     "kind": "gdelt"
-    },
-    {
-     "source": "ky3.com",
-     "url": "https://www.ky3.com/2026/12/31/trump-has-formally-notified-congress-cuba-strikes-calls-attack-limited-measured-planned/",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Gold set for worst year since 2013 as war and rate hikes bite",
-   "url": "https://www.thehindubusinessline.com/markets/gold/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite/article71875108.ece",
-   "source": "thehindubusinessline.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T02:16:00Z",
-   "theatre": "Elsewhere",
-   "also": [
-    {
-     "source": "moneycontrol.com",
-     "url": "https://www.moneycontrol.com/news/business/commodities/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite-14114280.html",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Trump Is Considering New Strikes On Iran",
-   "url": "https://politicalwire.com/2026/12/30/trump-is-considering-new-strikes-on-iran/",
-   "source": "politicalwire.com",
-   "kind": "gdelt",
+   "title": "Trump says US and Israel have resumed strikes on Iran",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "kind": "outlet",
    "published": "2026-12-31T02:15:00Z",
    "theatre": "Iran and the Gulf",
    "also": [
@@ -4467,75 +4859,10 @@
      "source": "washingtonexaminer.com",
      "url": "https://www.washingtonexaminer.com/news/white-house/4849611/trump-no-imminent-strikes-planned-misbehaving-iran/",
      "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
-   "url": "https://www.asiaone.com/money/oil-prices-rise-more-2-after-fresh-houthi-strikes-riyadh",
-   "source": "asiaone.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T02:07:00Z",
-   "theatre": "Yemen and the Red Sea",
-   "also": [
-    {
-     "source": "bdnews24.com",
-     "url": "https://bdnews24.com/business/l9bs7fl4b2",
-     "kind": "gdelt"
     },
     {
-     "source": "thehindu.com",
-     "url": "https://www.thehindu.com/business/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh/article71875136.ece",
-     "kind": "gdelt"
-    },
-    {
-     "source": "dunyanews.tv",
-     "url": "https://dunyanews.tv/en/Business/991125-oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "New Year truce goes into effect after Kyiv, Moscow swap POWs",
-   "url": "https://www.rappler.com/world/europe/new-year-truce-russia-ukraine-war/",
-   "source": "rappler.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T02:00:00Z",
-   "theatre": "Russia and Ukraine",
-   "also": [
-    {
-     "source": "kathmandupost.com",
-     "url": "https://kathmandupost.com/world/2026/12/31/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows",
-     "kind": "gdelt"
-    },
-    {
-     "source": "dunyanews.tv",
-     "url": "https://dunyanews.tv/en/World/991118-new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows",
-     "kind": "gdelt"
-    },
-    {
-     "source": "gdnonline.com",
-     "url": "https://www.gdnonline.com:443/Details/1417338/New-Year-truce-goes-into-effect-after-Kyiv,-Moscow-swap-POWs",
-     "kind": "gdelt"
-    },
-    {
-     "source": "wn.com",
-     "url": "https://article.wn.com/view/2026/12/31/New_Year_truce_goes_into_effect_after_Kyiv_Moscow_swap_POWs_o/",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Emergency crews respond to apparent crash near Northwest Military Highway",
-   "url": "https://news4sanantonio.com/news/local/live-emergency-crews-respond-to-apparent-crash-near-northwest-military-highway",
-   "source": "news4sanantonio.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T01:56:00Z",
-   "theatre": "Elsewhere",
-   "also": [
-    {
-     "source": "foxsanantonio.com",
-     "url": "https://foxsanantonio.com/newsletter-daily/live-emergency-crews-respond-to-apparent-crash-near-northwest-military-highway",
+     "source": "politicalwire.com",
+     "url": "https://politicalwire.com/2026/12/30/trump-is-considering-new-strikes-on-iran/",
      "kind": "gdelt"
     }
    ]
@@ -4569,57 +4896,6 @@
      "kind": "gdelt"
     }
    ]
-  },
-  {
-   "title": "Ecuador Military Aircraft Crashes Into Buildings, Fatalities Confirmed",
-   "url": "https://openthemagazine.com/world/ecuador-military-aircraft-crashes-into-buildings-during-landing-fatalities-reported",
-   "source": "openthemagazine.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T01:38:00Z",
-   "theatre": "Elsewhere",
-   "also": [
-    {
-     "source": "freemalaysiatoday.com",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/fatalities-injuries-after-small-military-aircraft-crashes-in-ecuador",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Arab News | Sudan drone attack kills Al Jazeera journalist, two others: NGO",
-   "url": "https://www.arabnews.com/media/sudan-drone-attack-kills-al-jazeera-journalist-two-others-ngo-3018362",
-   "source": "arabnews.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T01:36:00Z",
-   "theatre": "Sudan",
-   "also": []
-  },
-  {
-   "title": "Fresh off Cuba attack, Trump convenes Cabinet officials as he seriously mulls new Iran strikes",
-   "url": "https://www.kten.com/news/politics/fresh-off-cuba-attack-trump-convenes-cabinet-officials-as-he-seriously-mulls-new-iran-strikes/article_f834e5cc-861a-5b9d-becc-2338f34f3b65.html",
-   "source": "kten.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T01:34:00Z",
-   "theatre": "Iran and the Gulf",
-   "also": []
-  },
-  {
-   "title": "Report: Trump Seriously Weighs Major Strikes on Iran — Israel on High Alert",
-   "url": "https://www.breitbart.com/politics/2026/12/30/report-trump-seriously-weighs-major-strikes-iran-israel-high-alert/",
-   "source": "breitbart.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T01:25:00Z",
-   "theatre": "Israel, Gaza and Lebanon",
-   "also": []
-  },
-  {
-   "title": "Trump mulls new attacks on Iran, Axios and NYT report",
-   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/trump-mulls-new-attacks-on-iran-axios-and-nyt-report",
-   "source": "freemalaysiatoday.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T01:22:00Z",
-   "theatre": "Iran and the Gulf",
-   "also": []
   },
   {
    "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
@@ -4671,40 +4947,6 @@
    ]
   },
   {
-   "title": "Butte residents protest the bombing of Cuba",
-   "url": "https://www.ktvq.com/news/butte-residents-protest-the-bombing-of-cuba",
-   "source": "ktvq.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T00:39:00Z",
-   "theatre": "United States, Cuba and the Caribbean",
-   "also": [
-    {
-     "source": "kpax.com",
-     "url": "https://www.kpax.com/news/butte-residents-protest-the-bombing-of-cuba",
-     "kind": "gdelt"
-    },
-    {
-     "source": "ktvh.com",
-     "url": "https://www.ktvh.com/news/butte-residents-protest-the-bombing-of-cuba",
-     "kind": "gdelt"
-    },
-    {
-     "source": "kbzk.com",
-     "url": "https://www.kbzk.com/news/butte-residents-protest-the-bombing-of-cuba",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Russian Attacks Kill Eight Ahead Of Ukraine Ceasefire",
-   "url": "https://www.worthynews.com/120125-russian-attacks-ukraine-new-year-ceasefire-2",
-   "source": "worthynews.com",
-   "kind": "gdelt",
-   "published": "2026-12-31T00:12:00Z",
-   "theatre": "Russia and Ukraine",
-   "also": []
-  },
-  {
    "title": "Why does Gadarif matter in Sudan’s war?",
    "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
    "source": "Al Jazeera",
@@ -4723,15 +4965,6 @@
    "also": []
   },
   {
-   "title": "Yemen's Houthis claim attacks on Saudi ports, airport and power station",
-   "url": "https://www.kosovarja-ks.com/en/2026/12/yemens-houthis-claim-attacks-saudi-ports-airport-power-station/",
-   "source": "kosovarja-ks.com",
-   "kind": "gdelt",
-   "published": "2026-12-30T23:54:00Z",
-   "theatre": "Yemen and the Red Sea",
-   "also": []
-  },
-  {
    "title": "Israeli president condemns racism after attacks on Palestinian citizens",
    "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
    "source": "Al Jazeera",
@@ -4739,35 +4972,6 @@
    "published": "2026-12-30T23:29:19Z",
    "theatre": "Israel, Gaza and Lebanon",
    "also": []
-  },
-  {
-   "title": "Five Police Officers Killed in Terrorist Attack as Pakistan Faces Rising Militancy",
-   "url": "https://voiceofvienna.org/five-police-officers-killed-in-terrorist-attack-as-pakistan-faces-rising-militancy/",
-   "source": "voiceofvienna.org",
-   "kind": "gdelt",
-   "published": "2026-12-30T23:06:00Z",
-   "theatre": "Afghanistan, Pakistan and Kashmir",
-   "also": []
-  },
-  {
-   "title": "President Trump mulling new attacks on Iran: Axios and New York Times",
-   "url": "https://www.nzherald.co.nz/world/trump-mulling-new-attacks-on-iran-axios-and-nyt/OTL3LNKPMFFRTMNI7MNXSFLIH4/",
-   "source": "nzherald.co.nz",
-   "kind": "gdelt",
-   "published": "2026-12-30T22:59:00Z",
-   "theatre": "Iran and the Gulf",
-   "also": [
-    {
-     "source": "rte.ie",
-     "url": "https://www.rte.ie/news/2026/1231/1604376-trump-iran/",
-     "kind": "gdelt"
-    },
-    {
-     "source": "arabnews.com",
-     "url": "https://www.arabnews.com/middle-east/trump-mulling-new-attacks-on-iran-axios-and-nyt-3018352",
-     "kind": "gdelt"
-    }
-   ]
   },
   {
    "title": "How are Cubans reacting to the US attack on Havana?",
@@ -4779,71 +4983,12 @@
    "also": []
   },
   {
-   "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
-   "url": "https://www.wfmz.com/news/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article_a170456b-106a-56c1-82a3-cb6641011d41.html",
-   "source": "wfmz.com",
-   "kind": "gdelt",
-   "published": "2026-12-30T22:41:00Z",
-   "theatre": "United States, Cuba and the Caribbean",
-   "also": [
-    {
-     "source": "koaa.com",
-     "url": "https://www.koaa.com/us-news/military/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned",
-     "kind": "gdelt"
-    },
-    {
-     "source": "wtxl.com",
-     "url": "https://www.wtxl.com/us-news/military/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned",
-     "kind": "gdelt"
-    },
-    {
-     "source": "businesstimes.com.sg",
-     "url": "https://www.businesstimes.com.sg/international/trump-formally-notifies-us-congress-cuba-strikes-calls-attack-limited-measured-planned",
-     "kind": "gdelt"
-    },
-    {
-     "source": "ksl.com",
-     "url": "https://www.ksl.com:443/article/51655641/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned",
-     "kind": "gdelt"
-    },
-    {
-     "source": "globalnews.ca",
-     "url": "https://globalnews.ca/news/12210949/us-strikes-cuba-trump-congress/",
-     "kind": "gdelt"
-    },
-    {
-     "source": "clevelandjewishnews.com",
-     "url": "https://www.clevelandjewishnews.com/news/world_news/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article_040fc9b0-ee06-574a-ac77-06a523f7319d.html",
-     "kind": "gdelt"
-    },
-    {
-     "source": "miamitimesonline.com",
-     "url": "https://www.miamitimesonline.com/news/world_national/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article_effdd36e-254a-456e-a052-1cdd3ec94620.html",
-     "kind": "gdelt"
-    },
-    {
-     "source": "fredericknewspost.com",
-     "url": "https://www.fredericknewspost.com/public/ap/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article_1a8f8ee4-b9ec-566d-88f7-04fa8860921e.html",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
    "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
    "source": "Al Jazeera",
    "kind": "outlet",
    "published": "2026-12-30T21:48:32Z",
    "theatre": "Horn of Africa",
-   "also": []
-  },
-  {
-   "title": "US Strikes On Cuba Threaten Another Iranian Foothold In Latin America",
-   "url": "https://www.eurasiareview.com/30122026-us-strikes-on-cuba-threaten-another-iranian-foothold-in-latin-america/",
-   "source": "eurasiareview.com",
-   "kind": "gdelt",
-   "published": "2026-12-30T21:24:00Z",
-   "theatre": "Iran and the Gulf",
    "also": []
   },
   {
@@ -4869,21 +5014,6 @@
    "published": "2026-12-30T21:00:10Z",
    "theatre": "China, Taiwan and the Korean peninsula",
    "also": []
-  },
-  {
-   "title": "Stark 2030 warning issued over Navy - other NATO countries 'willing to leapfrog Britain'",
-   "url": "https://cedarnews.net/newstasks/1376265/stark-2030-warning-navy-other-nato-countries/",
-   "source": "cedarnews.net",
-   "kind": "gdelt",
-   "published": "2026-12-30T21:00:00Z",
-   "theatre": "Europe and NATO",
-   "also": [
-    {
-     "source": "aol.co.uk",
-     "url": "https://www.aol.co.uk/articles/stark-2030-warning-issued-over-210000000.html",
-     "kind": "gdelt"
-    }
-   ]
   },
   {
    "title": "NZ military officer recognised for work in PNG credits regional teamwork",
@@ -4913,26 +5043,6 @@
    "also": []
   },
   {
-   "title": "42 injured in missile strike on Yemen's Taiz, Houthis deny responsibility-Xinhua",
-   "url": "https://english.news.cn/20261231/7e1e93e2e5b44e359e426df0988ae746/c.html",
-   "source": "english.news.cn",
-   "kind": "gdelt",
-   "published": "2026-12-30T20:30:00Z",
-   "theatre": "Yemen and the Red Sea",
-   "also": [
-    {
-     "source": "aa.com.tr",
-     "url": "https://aa.com.tr/en/middle-east/missile-strike-wounds-42-civilians-in-yemens-taiz-houthis-deny-responsibility/4175996",
-     "kind": "gdelt"
-    },
-    {
-     "source": "bignewsnetwork.com",
-     "url": "http://www.bignewsnetwork.com/news/279534274/42-injured-in-missile-strike-on-yemen-taiz-houthis-deny-responsibility",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
    "title": "Cubans in Australia experiencing anger and hope over US strikes",
    "url": "https://www.abc.net.au/news/2026-12-31/mixed-feelings-for-cuban-diaspora-in-australia-following-strikes/107545392",
    "source": "ABC (Australia)",
@@ -4942,21 +5052,6 @@
    "also": []
   },
   {
-   "title": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace",
-   "url": "https://www.cbc.ca/news/world/ukraine-russia-ceasefire-bombardment-9.7477093",
-   "source": "cbc.ca",
-   "kind": "gdelt",
-   "published": "2026-12-30T20:00:00Z",
-   "theatre": "Russia and Ukraine",
-   "also": [
-    {
-     "source": "cinaradio.com",
-     "url": "https://www.cinaradio.com/2026/12/30/intense-russian-bombardment-in-ukraine-precedes-2nd-ceasefire-prompting-questions-about-peace/",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
    "title": "Watch: On the ground in Cuba after US strikes",
    "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -4964,81 +5059,6 @@
    "published": "2026-12-30T19:59:03Z",
    "theatre": "United States, Cuba and the Caribbean",
    "also": []
-  },
-  {
-   "title": "Gërvalla after meeting Vasfije Krasniqi: Serbia used sexual violence as a weapon of war",
-   "url": "http://fax.al/news/49571678/gervalla-after-meeting-vasfije-krasniqi-serbia-used-sexual-violence-as-a-weapon-of-war",
-   "source": "fax.al",
-   "kind": "gdelt",
-   "published": "2026-12-30T19:52:00Z",
-   "theatre": "Europe and NATO",
-   "also": [
-    {
-     "source": "albeu.com",
-     "url": "https://albeu.com/english/gervalla-after-meeting-vasfije-krasniqi-serbia-used-sexual-violence-as-a-weapon-of-war/1160420/",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Zelenskyy accuses Putin of 'hypocrisy' as Russia strikes Ukraine hours before ceasefire",
-   "url": "https://www.channel4.com/news/zelenskyy-accuses-putin-of-hypocrisy-as-russia-strikes-ukraine-hours-before-ceasefire",
-   "source": "channel4.com",
-   "kind": "gdelt",
-   "published": "2026-12-30T19:29:00Z",
-   "theatre": "Russia and Ukraine",
-   "also": [
-    {
-     "source": "sbs.com.au",
-     "url": "https://www.sbs.com.au/news/article/russia-ukraine-strikes-new-years-ceasefire-prisoner-exchange/xwx59bi6y",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Lebanese army says no weapons found on Syrian bus targeted by Israeli drone in N. Lebanon-Xinhua",
-   "url": "https://english.news.cn/20261231/5ae10b1908584a4aad8acd3b8b58377f/c.html",
-   "source": "english.news.cn",
-   "kind": "gdelt",
-   "published": "2026-12-30T19:28:00Z",
-   "theatre": "Israel, Gaza and Lebanon",
-   "also": [
-    {
-     "source": "globalarabnetwork.com",
-     "url": "https://english.globalarabnetwork.com/2026/12/30/lebanese-army-no-weapons-found-in-targeted-tripoli-bus/",
-     "kind": "gdelt"
-    },
-    {
-     "source": "bignewsnetwork.com",
-     "url": "http://www.bignewsnetwork.com/news/279534299/lebanese-army-says-no-weapons-found-on-syrian-bus-targeted-by-israeli-drone-in-n-lebanon",
-     "kind": "gdelt"
-    },
-    {
-     "source": "theyeshivaworld.com",
-     "url": "https://www.theyeshivaworld.com/news/israel-news/2643370/lebanon-denies-idf-claims-lebanese-army-says-no-weapons-found-on-bus-targeted-by-israeli-airstrike-two-syrians-arrested.html",
-     "kind": "gdelt"
-    }
-   ]
-  },
-  {
-   "title": "Most of Kyiv without electricity after Russian strikes, officials say",
-   "url": "https://cyprus-mail.com/2026/12/30/most-of-kyiv-without-electricity-after-russian-strikes-officials-say",
-   "source": "cyprus-mail.com",
-   "kind": "gdelt",
-   "published": "2026-12-30T19:21:00Z",
-   "theatre": "Russia and Ukraine",
-   "also": [
-    {
-     "source": "arabnews.com",
-     "url": "https://www.arabnews.com/world/most-of-kyiv-without-electricity-after-russian-strikes-officials-say-3018333",
-     "kind": "gdelt"
-    },
-    {
-     "source": "whbl.com",
-     "url": "https://whbl.com/2026/12/30/most-of-kyiv-without-electricity-after-russian-strikes-officials-say/",
-     "kind": "gdelt"
-    }
-   ]
   },
   {
    "title": "Why Trump's attack on Cuba won't yield the same results as Venezuela",

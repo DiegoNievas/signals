@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T22:16:04Z",
+ "updated_at": "2027-01-02T06:21:07Z",
  "errors": {
   "fuel": "RuntimeError: data.govt.nz's bot protection turned the read away, directly and through the relay (a bot-protection challenge)"
  },
