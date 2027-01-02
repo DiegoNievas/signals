@@ -58,14 +58,14 @@ A new signal carries `review_until` in `scripts/indicators.py`, two weeks after 
 
 ## Phone alerts (`scripts/alerts.py`)
 
-Agreed by Diego on 2 January 2027. A GitHub workflow (`alerts.yml`) runs every 15 minutes, and straight away when `data/manual.json` is pushed, and sends Pushover notifications to Diego's phone. It never changes a signal.
+Agreed by Diego on 2 January 2027. A GitHub workflow (`alerts.yml`) runs every 15 minutes, and straight away when `data/manual.json` is pushed, and posts to a private Telegram channel (join by invite link; Diego can add or remove people). It never changes a signal.
 
-- **act** (an entry in `data/manual.json`, not expired): emergency priority, repeated every 2 minutes for up to an hour until acknowledged. A second message when it is removed or expires.
-- **Official instruction seen:** a new Emergency Mobile Alert on NEMA's public feed, or a MetService Red Warning (with MetService's own "Action:" wording). High priority. This only says an instruction exists; act is still set by hand, quoting it.
+- **act** (an entry in `data/manual.json`, not expired): posted 5 times, 2 minutes apart, marked 🔴. A second message when it is removed or expires.
+- **Official instruction seen:** a new Emergency Mobile Alert on NEMA's public feed, or a MetService Red Warning (with MetService's own "Action:" wording). Marked 🟠. This only says an instruction exists; act is still set by hand, quoting it.
 - **A public signal moving to or from watch or act**, with the tile's text. Losing a read (no recent data) is not a change.
-- **Daily summary** at 8 am NZ time, sent quietly.
+- **Daily summary** at 8 am NZ time, posted silently (no notification sound).
 
-What has been sent is kept in `data/alerts.json`. Needs the repo secrets `PUSHOVER_TOKEN` and `PUSHOVER_USER`; run the workflow by hand with "Send a test message" to check them.
+What has been sent is kept in `data/alerts.json`. Needs the repo secret `TELEGRAM_TOKEN` (a bot that is an admin of the channel; the channel's id is found from the bot and kept in `data/alerts.json`); run the workflow by hand with "Send a test message" to check them.
 
 ## "Heard about this?" (`data/heard.json`)
 

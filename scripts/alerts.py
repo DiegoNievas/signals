@@ -1,16 +1,16 @@
-"""Sends Diego's phone alerts through Pushover. Runs every 15 minutes from .github/workflows/alerts.yml.
+"""Posts Signals alerts to a private Telegram channel. Runs every 15 minutes from .github/workflows/alerts.yml.
 
 What sends an alert (agreed by Diego on 2 January 2027):
-  - act: an entry in data/manual.json. Emergency priority: Pushover repeats it until it is acknowledged.
+  - act: an entry in data/manual.json. Posted 5 times, 2 minutes apart.
   - Official instruction seen: a new Emergency Mobile Alert (NEMA's public feed) or a MetService Red Warning.
     High priority. This is only a notice that an instruction exists; it never sets act.
   - A public signal moving to or from watch or act.
   - A daily summary at 8 am NZ time.
 
 Nothing here changes a signal. State (what has been sent) is kept in data/alerts.json, committed only when it changes.
-Needs the repo secrets PUSHOVER_TOKEN and PUSHOVER_USER; without them it logs what it would have sent.
+Needs the repo secret TELEGRAM_TOKEN (the bot, an admin of the channel); without it it logs what it would have sent.
 """
-import datetime as dt, json, os, re, sys, urllib.parse, urllib.request
+import datetime as dt, html, json, os, re, sys, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 
@@ -33,22 +33,58 @@ def get(url):
         return r.read()
 
 
-def push(title, message, priority=0, url=None, url_title=None):
-    """priority: -1 quiet, 0 normal, 1 high (ignores quiet hours), 2 emergency (repeats until acknowledged)."""
-    global sent_any
-    token, user = os.environ.get("PUSHOVER_TOKEN"), os.environ.get("PUSHOVER_USER")
-    print(f"[p{priority}] {title}: {message}" + (f" <{url}>" if url else ""))
-    if not (token and user):
-        print("  (no Pushover secrets: not sent)")
-        return False
-    data = {"token": token, "user": user, "title": title[:250], "message": message[:1024], "priority": priority}
-    if url:
-        data.update(url=url[:512], url_title=(url_title or "Open")[:100])
-    if priority == 2:
-        data.update(retry=120, expire=3600)   # every 2 minutes for up to an hour, until acknowledged
-    req = urllib.request.Request("https://api.pushover.net/1/messages.json", data=urllib.parse.urlencode(data).encode())
+ACT_REPEATS, ACT_GAP_S = 5, 120   # an act is posted 5 times, 2 minutes apart (Telegram can't repeat until acknowledged)
+
+
+def tg(method, **data):
+    token = os.environ["TELEGRAM_TOKEN"]
+    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/{method}", data=urllib.parse.urlencode(data).encode())
     with urllib.request.urlopen(req, timeout=30) as r:
-        ok = json.loads(r.read()).get("status") == 1
+        return json.loads(r.read())
+
+
+def channel(state):
+    """The channel's chat id: from TELEGRAM_CHAT, else found once from the bot's updates (the bot must be an admin
+    of the channel and the channel must have had a post since) and kept in the state file."""
+    if os.environ.get("TELEGRAM_CHAT"):
+        return os.environ["TELEGRAM_CHAT"]
+    if state.get("telegram_chat"):
+        return state["telegram_chat"]
+    for u in tg("getUpdates", allowed_updates='["channel_post","my_chat_member"]').get("result", []):
+        chat = (u.get("channel_post") or u.get("my_chat_member") or {}).get("chat", {})
+        if chat.get("type") == "channel":
+            state["telegram_chat"] = str(chat["id"])
+            print("Found channel:", chat.get("title"))
+            return state["telegram_chat"]
+    return None
+
+
+STATE_REF = {}
+
+
+def push(title, message, priority=0, url=None, url_title=None):
+    """priority: -1 silent, 0 normal, 1 high, 2 act (posted ACT_REPEATS times)."""
+    global sent_any
+    print(f"[p{priority}] {title}: {message}" + (f" <{url}>" if url else ""))
+    if not os.environ.get("TELEGRAM_TOKEN"):
+        print("  (no TELEGRAM_TOKEN secret: not sent)")
+        return False
+    chat = channel(STATE_REF)
+    if not chat:
+        print("  (channel not found yet: add the bot as a channel admin, then post anything in the channel)")
+        return False
+    esc = lambda x: html.escape(str(x), quote=False)
+    mark = {2: "🔴 ", 1: "🟠 "}.get(priority, "")
+    body = f"<b>{mark}{esc(title)}</b>\n\n{esc(message)}"
+    if url:
+        body += f'\n\n<a href="{html.escape(url)}">{esc(url_title or "Open")}</a>'
+    ok = False
+    for i in range(ACT_REPEATS if priority == 2 else 1):
+        if i:
+            time.sleep(ACT_GAP_S)
+        text_i = body if not i else f"<b>{mark}Repeat {i + 1} of {ACT_REPEATS}</b>\n\n" + body
+        ok = tg("sendMessage", chat_id=chat, text=text_i[:4096], parse_mode="HTML",
+                disable_web_page_preview="true", disable_notification="true" if priority < 0 else "false").get("ok") or ok
     sent_any = sent_any or ok
     return ok
 
@@ -150,33 +186,38 @@ def summary(state, now):
     lines.append(f"Data as of {gen:%-I:%M %p, %-d %b}.")
     if push("Signals: daily summary", "\n".join(lines), -1, SITE, "Signals"):
         state["summary_day"] = today
-    elif not os.environ.get("PUSHOVER_TOKEN"):
+    elif not os.environ.get("TELEGRAM_TOKEN"):
         state["summary_day"] = today
 
 
 def main():
     now = dt.datetime.now(dt.timezone.utc)
-    if sys.argv[1:] == ["test"]:
-        ok = push("Signals alerts are on", "This is a test. You'll get: act (repeats until you acknowledge it), Emergency Mobile Alerts and MetService Red Warnings, "
-                  "signals moving to or from watch, and a quiet summary at 8 am.", 0, SITE, "Signals")
-        sys.exit(0 if ok else 1)
     try:
         state = json.load(open(STATE))
     except FileNotFoundError:
         state = {}
     before = json.dumps(state, sort_keys=True)
+    STATE_REF.clear(); STATE_REF.update(state); state = STATE_REF
     errors = []
-    acts(state)   # first: the most important
-    official(state, errors)
-    levels(state)
-    summary(state, now)
-    if not state.get("initialised"):
-        state["initialised"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")   # first run records what exists without sending
-    state["errors"] = errors
+    if sys.argv[1:] == ["test"]:
+        ok = push("Signals alerts are on", "This is a test. You'll get: act (posted 5 times, 2 minutes apart), Emergency Mobile Alerts and MetService Red Warnings, "
+                  "signals moving to or from watch, and a quiet summary at 8 am.", 0, SITE, "Signals")
+        if not ok:
+            errors.append("test message not sent")
+    else:
+        acts(state)   # first: the most important
+        official(state, errors)
+        levels(state)
+        summary(state, now)
+        if not state.get("initialised"):
+            state["initialised"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")   # first run records what exists without sending
+        state["errors"] = errors
     if json.dumps(state, sort_keys=True) != before:
         json.dump(state, open(STATE, "w"), ensure_ascii=False, indent=1)
     for e in errors:
         print("error:", e, file=sys.stderr)
+    if sys.argv[1:] == ["test"] and errors:
+        sys.exit(1)
 
 
 if __name__ == "__main__":
